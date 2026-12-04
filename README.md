@@ -40,6 +40,6 @@ python3 download_release.py --component s6_pi05_40000
 
 ## 许可边界
 
-原创复现代码采用Apache-2.0；第三方源码保留各自许可。π0.5衍生权重受随附Gemma条款约束，不能视为全包统一Apache许可；天机Proprietary资产已获本次公开再分发授权，但不改为Apache许可。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[NOTICE](NOTICE) 和 [LICENSE_GEMMA.txt](LICENSE_GEMMA.txt)。
+原创复现代码采用Apache-2.0；原创示教数据采用[CC BY 4.0](DATA_LICENSE.md)；第三方源码保留各自许可。π0.5衍生权重受随附Gemma条款约束，不能视为全包统一Apache许可；天机Proprietary资产已获本次公开再分发授权，但不改为Apache许可。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[NOTICE](NOTICE) 和 [LICENSE_GEMMA.txt](LICENSE_GEMMA.txt)。
 
 LeRobot是训练数据组织格式；URDF描述机器人关节与几何；H8表示每执行8个30 Hz动作重新预测一次。

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "joint_count": 54,
+  "steps": 240,
+  "physics_hz": 240,
+  "camera_hz": 30,
+  "rgb_shapes": {
+    "global": [
+      480,
+      848,
+      3
+    ],
+    "left_wrist": [
+      480,
+      848,
+      3
+    ],
+    "right_wrist": [
+      480,
+      848,
+      3
+    ]
+  },
+  "external_scene_layers": [],
+  "hardware_commands": 0,
+  "shutdown": "KIT_TIMEOUT_EXIT_AFTER_WRITES"
+}
