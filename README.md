@@ -2,6 +2,8 @@
 
 **红色方块与蓝色圆球入篮 · 天机双臂 + Wuji Hand 2 · Isaac Sim 5.1.0**
 
+![S6 simulation camera view](S6_Reproduction/validation/scene_smoke/global.png)
+
 300 条 LeRobot 示教（570,006 帧、900 个 RGB 视频），对应 π0.5 第 **40,000 步**权重，固定 **280 条训练 / 20 条验证**。
 
 > **发布进行中**：大型数据与权重正在上传到 [Releases](https://github.com/tkhniubi/s6-wuji-pi05-reproduction/releases)。天机模型标注 Proprietary，公开再分发授权仍待确认，当前源码快照不包含其几何资产，不能视为完整可运行场景。以 `PUBLICATION_STATUS.json` 为准。
