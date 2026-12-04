@@ -1,0 +1,23 @@
+{
+  "schema": "chopsticks.sim_input.v1",
+  "kind": "tracker",
+  "side": "right",
+  "source": "synthetic-example-not-apk",
+  "session_id": "example-run-001",
+  "space_epoch": 0,
+  "seq": 0,
+  "source_time_s": 0.0,
+  "tracking_valid": true,
+  "frame": "sim_world_rh_zup",
+  "position_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "quaternion_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ]
+}

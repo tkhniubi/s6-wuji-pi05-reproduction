@@ -1,0 +1,136 @@
+{
+  "schema": "chopsticks.sapg_scene_snapshot.v1",
+  "source_checkout": "/home/dm/xhs/video_chopsticks",
+  "source_commit": "81e73b1f6c6e3d3e628a0b2affb30ed40b8161af",
+  "copied_on": "2026-09-17",
+  "scope": "SCENE_AND_INITIAL_POSE_ONLY_NOT_TRAINING_OR_POLICY",
+  "composite_transforms_identical": true,
+  "files": [
+    {
+      "source": "source/video_chopsticks_lab/video_chopsticks_lab/scene/isaac_scene.py",
+      "destination": "source/sapg_scene_snapshot/sapg_scene_snapshot/scene/isaac_scene.py",
+      "source_sha256": "189f57ebf22514a04c1d9a6368df127250deef2f6f7701aea9c4ca76284c2e01",
+      "destination_sha256": "a60cd20ad0719753036717d08a2839e150741901d07066c667d603041a56e541",
+      "bytes_identical": false
+    },
+    {
+      "source": "source/video_chopsticks_lab/video_chopsticks_lab/scene/source_boundary.py",
+      "destination": "source/sapg_scene_snapshot/sapg_scene_snapshot/scene/source_boundary.py",
+      "source_sha256": "55770b468685c1af530453c3b20dba477be7e971567b049bbdb6b83ef2283139",
+      "destination_sha256": "1c3a8e2915e97d6cd856924d4fabf4b17df2457229f01b07a99dea515cad8e68",
+      "bytes_identical": false
+    },
+    {
+      "source": "source/video_chopsticks_lab/video_chopsticks_lab/scene/geometry.py",
+      "destination": "source/sapg_scene_snapshot/sapg_scene_snapshot/scene/geometry.py",
+      "source_sha256": "630d15bd7a25ec40604e502ac8cae43c941dbec1c8d0d22f46f3546bfb89adfd",
+      "destination_sha256": "cff1c078343af4860662253b82e66ba2e1851d0b685bbf77948058ec848717cc",
+      "bytes_identical": false
+    },
+    {
+      "source": "source/video_chopsticks_lab/video_chopsticks_lab/scene/tabletop_workcell.py",
+      "destination": "source/sapg_scene_snapshot/sapg_scene_snapshot/scene/tabletop_workcell.py",
+      "source_sha256": "13365ac61e62acef7365dc44f14f4b9933c63d4f8720f4e698938bea8dcbbb39",
+      "destination_sha256": "47e0e780d86f2ca6f1703ca5db0d0bc8f6e4a4097b0796e661f37de3b5705a83",
+      "bytes_identical": false
+    },
+    {
+      "source": "source/video_chopsticks_lab/video_chopsticks_lab/scene/local_contact_materials.py",
+      "destination": "source/sapg_scene_snapshot/sapg_scene_snapshot/scene/local_contact_materials.py",
+      "source_sha256": "28dcf834e93a4d1e1e87d9f3f2120283c93b276b95490141b11bddea3a1dcd2a",
+      "destination_sha256": "01d705e98a0ac1629db45e8367eac9dcb6d37811c8bda20575fc8e3339c2f6bb",
+      "bytes_identical": false
+    },
+    {
+      "source": "source/video_chopsticks_lab/video_chopsticks_lab/scene/physics_contract.py",
+      "destination": "source/sapg_scene_snapshot/sapg_scene_snapshot/scene/physics_contract.py",
+      "source_sha256": "c9af4023e6ee1378a77d0535645994caec00bc4b7751e71761112936267fd4bb",
+      "destination_sha256": "04dfd8918f5163413d6c036e90bb4ff9f535429ce467a461ee4ccc249022f5d9",
+      "bytes_identical": false
+    },
+    {
+      "source": "configs/video_chopsticks/tabletop_pregrasp_v1.json",
+      "destination": "configs/teleop/sapg_snapshot/tabletop_pregrasp_v1.json",
+      "source_sha256": "398c8202d6082fa0c6823891e3a0e00a0a42982f4e4a4f4ab88fdae6af9dabe4",
+      "destination_sha256": "398c8202d6082fa0c6823891e3a0e00a0a42982f4e4a4f4ab88fdae6af9dabe4",
+      "bytes_identical": true
+    },
+    {
+      "source": "configs/video_chopsticks/tabletop_sapg_object_goals_v1.json",
+      "destination": "configs/teleop/sapg_snapshot/tabletop_sapg_object_goals_v1.json",
+      "source_sha256": "05d0660ca0fdc561f4005e9620a77e33853788b825160a81f8605e272bd2b20a",
+      "destination_sha256": "05d0660ca0fdc561f4005e9620a77e33853788b825160a81f8605e272bd2b20a",
+      "bytes_identical": true
+    },
+    {
+      "source": ".local/models/wuji-description/hand2/hand2_beta2/body/urdf/right_with_mount.urdf",
+      "destination": ".local/models/wuji-description/hand2/hand2_beta2/body/urdf/right_with_mount.urdf",
+      "source_sha256": "909e73b29a20b2169db23d7e8033730e220eab69013b0d8732a214fc24ed2748",
+      "destination_sha256": "97f6f84465b4b327020e08d289fe479df81a22dace076cc3a76c27b3eece0daf",
+      "bytes_identical": false
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/config.yaml",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/config.yaml",
+      "source_sha256": "87ec9ee4f2a2b9005cc2e45e5128505019555a2d8450e23182889d399a6bc0cf",
+      "destination_sha256": "87ec9ee4f2a2b9005cc2e45e5128505019555a2d8450e23182889d399a6bc0cf",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd",
+      "source_sha256": "d77125ac82069c2b6003e86b5c53d523da634d969df13d71a11a5713a1839734",
+      "destination_sha256": "d77125ac82069c2b6003e86b5c53d523da634d969df13d71a11a5713a1839734",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/.asset_hash",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/.asset_hash",
+      "source_sha256": "bae9ec01853acbd37ffaca17ba001ec6dc12c1768365f0b905fb8f8dd0cda669",
+      "destination_sha256": "bae9ec01853acbd37ffaca17ba001ec6dc12c1768365f0b905fb8f8dd0cda669",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/textures/wuji_logo_official_hires.png",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/textures/wuji_logo_official_hires.png",
+      "source_sha256": "367455d13ec66b223c6c2225f56cb306b8cc9f5bbe229e3d498c339df54e828f",
+      "destination_sha256": "367455d13ec66b223c6c2225f56cb306b8cc9f5bbe229e3d498c339df54e828f",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_sensor.usd",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_sensor.usd",
+      "source_sha256": "fc86bb0469e9c3b9f61b2ba9f6786787981460681fa921f6703f9e539e8cb18b",
+      "destination_sha256": "fc86bb0469e9c3b9f61b2ba9f6786787981460681fa921f6703f9e539e8cb18b",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_base.usd",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_base.usd",
+      "source_sha256": "9536e428c60cb26accc7c601385aaa4bcbb719504d4582c8d7c4a0f71dc75d1f",
+      "destination_sha256": "9536e428c60cb26accc7c601385aaa4bcbb719504d4582c8d7c4a0f71dc75d1f",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_robot.usd",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_robot.usd",
+      "source_sha256": "6baec8af4bcfc9e8b122ea5db299d8747c7b83a8ad83734262eeb8d6a8bba51c",
+      "destination_sha256": "6baec8af4bcfc9e8b122ea5db299d8747c7b83a8ad83734262eeb8d6a8bba51c",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_physics.usd",
+      "destination": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_physics.usd",
+      "source_sha256": "55a32fc5fa3c30577fb3a2057084415b0a70d077f6da462565adfdf38f0e8159",
+      "destination_sha256": "55a32fc5fa3c30577fb3a2057084415b0a70d077f6da462565adfdf38f0e8159",
+      "bytes_identical": true
+    },
+    {
+      "source": "assets/usd/generated/tianji_fx_lite_dual_5kg_no_ee_visual.usd",
+      "destination": "assets/usd/generated/tianji_fx_lite_dual_5kg_no_ee_visual.usd",
+      "source_sha256": "0491c59c37cc8e9edc03d59ad5e40a1030c664246da16c9a66c8df4a94fb2dff",
+      "destination_sha256": "0491c59c37cc8e9edc03d59ad5e40a1030c664246da16c9a66c8df4a94fb2dff",
+      "bytes_identical": true
+    }
+  ]
+}

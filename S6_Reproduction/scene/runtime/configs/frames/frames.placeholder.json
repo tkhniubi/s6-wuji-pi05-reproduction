@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "units": {
+    "length": "m",
+    "angle": "rad"
+  },
+  "convention": "right_handed",
+  "frames": [
+    {
+      "name": "Link7_R",
+      "parent": "Tianji articulation",
+      "status": "verified_from_local_URDF"
+    },
+    {
+      "name": "ee_link_R",
+      "parent": "Link7_R",
+      "translation": [
+        0.0,
+        -0.087,
+        0.0
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "verified_from_local_URDF"
+    },
+    {
+      "name": "adapter",
+      "parent": "ee_link_R",
+      "translation": null,
+      "rpy": null,
+      "status": "blocked_until_tianji_flange_drawing_and_adapter_CAD"
+    },
+    {
+      "name": "r_mount",
+      "parent": "adapter",
+      "translation": null,
+      "rpy": null,
+      "status": "blocked_until_adapter_CAD"
+    },
+    {
+      "name": "d405_mount",
+      "parent": "adapter",
+      "translation": null,
+      "rpy": null,
+      "status": "blocked_until_adapter_CAD"
+    },
+    {
+      "name": "d405_color_optical_frame",
+      "parent": "d405_mount",
+      "translation": null,
+      "rpy": null,
+      "status": "blocked_until_camera_intrinsics_extrinsics_and_hand_eye_calibration"
+    },
+    {
+      "name": "chopstick_tcp",
+      "parent": "r_wrist",
+      "translation": null,
+      "rpy": null,
+      "status": "blocked_until_grasp_fixture_and_calibration"
+    }
+  ]
+}

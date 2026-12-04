@@ -1,0 +1,52 @@
+{
+  "schema": "dex_collection.v1",
+  "sampler_version": 2,
+  "seed": 20261030,
+  "quotas": {
+    "A": 30,
+    "B": 90,
+    "C": 60,
+    "D": 60,
+    "E": 60
+  },
+  "small_jitter_m": 0.012,
+  "layout_jitter_m": 0.018,
+  "target_slots": [
+    "red_cube",
+    "blue_sphere",
+    "yellow_cylinder"
+  ],
+  "cube_yaw_deg": [
+    -45,
+    45
+  ],
+  "basket_xy_jitter_m": [
+    0.025,
+    0.035
+  ],
+  "basket_yaw_deg": [
+    -10,
+    10
+  ],
+  "light_intensity_scale": [
+    0.8,
+    1.2
+  ],
+  "minimum_surface_gap_m": 0.035,
+  "table_xy_bounds_m": [
+    [
+      -0.82,
+      0.24
+    ],
+    [
+      0.23,
+      0.8
+    ]
+  ],
+  "near_duplicate_position_rms_m": 0.006,
+  "near_duplicate_yaw_deg": 8,
+  "max_candidate_attempts": 256,
+  "settle_steps": 120,
+  "baseline_id": "s7_red_cube_operator_20261030",
+  "task_id": "s7_red_cube"
+}

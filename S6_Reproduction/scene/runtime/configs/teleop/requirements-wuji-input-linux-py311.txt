@@ -1,0 +1,4 @@
+# Isolated input venv only. Do not install into Isaac Sim or its Conda env.
+# Exact Linux x86_64 CPython 3.11 wheel hashes; SDK verified from PyPI 2026-10-14.
+wuji-sdk==2026.10.12 --hash=sha256:89947371d60011d9016e6c49bae6fa862898080f758647e655b510d099d8f5bd
+numpy==1.26.4 --hash=sha256:666dbfb6ec68962c033a450943ded891bed2d54e6755e35e5835d63f4f6931d5

@@ -1,0 +1,104 @@
+{
+  "schema": "chopsticks.teleop_rgb_camera_profile.v1",
+  "profile": "realsense-rgb-v1",
+  "mount_status": "RESEARCH_PHOTO_APPROXIMATION_NOT_CALIBRATED",
+  "head_parent_body": "Link_Stand",
+  "head_bottom_screw_translation_m": [
+    0.035,
+    0.0,
+    0.6
+  ],
+  "head_camera_link_rpy_deg": [
+    0.0,
+    48.0,
+    -35.0
+  ],
+  "head_screw_to_camera_link_translation_m": [
+    0.01115,
+    0.0475,
+    0.0145
+  ],
+  "head_visual_status": "VIRTUAL_SENSOR_ONLY_NO_D455_HOUSING_OR_SUPPORT_MODEL",
+  "clipping_range_m": [
+    0.01,
+    10.0
+  ],
+  "reference_resolution": [
+    848,
+    480
+  ],
+  "projection_status": "CENTERED_SQUARE_PIXEL_IDEAL_PINHOLE_SCALED_FROM_HISTORICAL_FX_NOT_EXACT_HISTORICAL_K",
+  "provenance": {
+    "research_mount_config": "/home/dm/xhs/video_chopsticks/configs/video_chopsticks/camera_rig_v1.json",
+    "intrinsics_source_sha256": "9469bc09aba2e8c4963b96b23455cd5681bc11e46f0e22515395d3b5ec231ca2",
+    "intrinsics_source_started_utc": "2026-09-05T06:33:54.010730+00:00",
+    "internal_tf_source_sha256": "f91a174132ced7e3c6a9db2374cacf9e50e5ae6c4826ca789f4aed858ca9d156",
+    "internal_tf_archive_campaign_date": "2026-09-05",
+    "internal_tf_exact_acquisition_timestamp": null,
+    "status": "HISTORICAL_DEVICE_INTERNAL_PARAMETERS_NOT_NEW_HARDWARE_OR_HAND_EYE_CALIBRATION"
+  },
+  "cameras": {
+    "D405": {
+      "historical_color_K": [
+        436.14251708984375,
+        0.0,
+        425.96807861328125,
+        0.0,
+        435.647705078125,
+        237.69268798828125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "historical_color_D": [
+        -0.0517464317381382,
+        0.06302157044410706,
+        -0.0005329131381586194,
+        0.0006362480926327407,
+        -0.021984826773405075
+      ],
+      "depth_optical_from_color_translation_m": [
+        8.943977263697887e-06,
+        -9.979305104934612e-06,
+        -9.93701360130217e-06
+      ],
+      "depth_optical_from_color_quaternion_wxyz": [
+        0.9999935424492359,
+        -0.00021000464865880697,
+        -0.003303900025427353,
+        0.0013982855566671837
+      ]
+    },
+    "D455": {
+      "historical_color_K": [
+        426.6594543457031,
+        0.0,
+        428.23773193359375,
+        0.0,
+        425.6778869628906,
+        234.69248962402344,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "historical_color_D": [
+        -0.05212617293000221,
+        0.05629323795437813,
+        -0.00026893321773968637,
+        9.434435924049467e-06,
+        -0.017693066969513893
+      ],
+      "depth_optical_from_color_translation_m": [
+        0.059214942157268524,
+        3.8464575482066714e-05,
+        -2.024428977166687e-05
+      ],
+      "depth_optical_from_color_quaternion_wxyz": [
+        0.9999975689519897,
+        0.0001642507871122967,
+        0.0013944392735873448,
+        -0.0017001914309917046
+      ]
+    }
+  }
+}

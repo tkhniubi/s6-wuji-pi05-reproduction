@@ -1,0 +1,181 @@
+{
+  "schema": "video_chopsticks.tabletop_preview/1.0",
+  "scope": "NEAR_TABLE_UNGRASPED_BUNDLE_PICKUP_V1",
+  "wrist_camera_enabled": false,
+  "dimensions_measured_from_photo": false,
+  "notes": "26 cm rods retained from Wuji workspace adaptation; lengths, diameters, table layout and camera mounts are configurable assumptions. Original supported scene remains separate.",
+  "workspace_parameters": {
+    "schema": "video_chopsticks.tabletop_workcell/1.0",
+    "tabletop_z_m": 0.8,
+    "table_center_xy_m": [
+      -0.1,
+      0.76
+    ],
+    "table_size_xy_m": [
+      1.2,
+      0.7
+    ],
+    "table_thickness_m": 0.04,
+    "stick_center_xy_m": [
+      -0.2,
+      0.56
+    ],
+    "stick_yaw_rad": 0.0,
+    "stick_length_m": 0.26,
+    "proximal_diameter_m": 0.01,
+    "distal_diameter_m": 0.006,
+    "stick_surface_gap_m": 0.003,
+    "initial_clearance_m": 0.0001
+  },
+  "global_physics_configuration": {
+    "physics_dt_s": 0.004166666666666667,
+    "source": "ACTIVE_SIMULATION_CONTEXT_CFG_NOT_ENGINE_ATTRIBUTE_READBACK",
+    "physx": {
+      "solver_type": 1,
+      "min_position_iteration_count": 1,
+      "max_position_iteration_count": 255,
+      "min_velocity_iteration_count": 1,
+      "max_velocity_iteration_count": 4,
+      "enable_external_forces_every_iteration": true,
+      "enable_stabilization": false,
+      "friction_offset_threshold": 0.04,
+      "friction_correlation_distance": 0.025
+    }
+  },
+  "joint_position_rad_by_name": {
+    "Joint1_L": 0.0,
+    "Joint1_R": -0.9364442825317383,
+    "Joint2_L": 0.0,
+    "Joint2_R": -1.1033811569213867,
+    "Joint3_L": 0.0,
+    "Joint3_R": 0.8804520964622498,
+    "Joint4_L": 0.0,
+    "Joint4_R": -0.5000881552696228,
+    "Joint5_L": 0.0,
+    "Joint5_R": -2.2500972747802734,
+    "Joint6_L": 0.0,
+    "Joint6_R": 0.550801694393158,
+    "Joint7_L": 0.0,
+    "Joint7_R": -0.6219990849494934,
+    "r_index_finger_mcp_flex": 0.42812711000442505,
+    "r_middle_finger_mcp_flex": 0.5094477534294128,
+    "r_pinky_mcp_flex": 0.2811748053354478,
+    "r_ring_finger_mcp_flex": 0.2964617511636879,
+    "r_thumb_cmc_flex": 0.5894914269447327,
+    "r_index_finger_mcp_abd": 0.08897166699171066,
+    "r_middle_finger_mcp_abd": 0.1413707137107849,
+    "r_pinky_mcp_abd": -0.0035293563439384892,
+    "r_ring_finger_mcp_abd": -0.0005839092747512362,
+    "r_thumb_cmc_abd": -0.2116301953792572,
+    "r_index_finger_pip": 0.8847087621688843,
+    "r_middle_finger_pip": 1.0843214988708496,
+    "r_pinky_pip": 0.49477041173443687,
+    "r_ring_finger_pip": 0.5015768914161007,
+    "r_thumb_mcp": 0.09740269929170609,
+    "r_index_finger_dip": 0.523766815662384,
+    "r_middle_finger_dip": 0.6008631587028503,
+    "r_pinky_dip": 0.26045237226969054,
+    "r_ring_finger_dip": 0.26364513588498134,
+    "r_thumb_ip": 0.04861065000295639
+  },
+  "solve_initial_arm_pose": false,
+  "approach": {
+    "mount_position_world_m": [
+      -0.06,
+      0.44,
+      0.91
+    ],
+    "finger_forward_world": [
+      -0.65,
+      0.76,
+      0.0
+    ]
+  },
+  "views": {
+    "close": {
+      "eye": [
+        0.22,
+        0.9900000000000001,
+        1.08
+      ],
+      "target": [
+        -0.12,
+        0.55,
+        0.84
+      ]
+    },
+    "wide": {
+      "eye": [
+        1.7,
+        2.2,
+        2.5
+      ],
+      "target": [
+        -0.1,
+        0.45,
+        1.0
+      ]
+    }
+  },
+  "initial_pose_fit_evidence": {
+    "position_error_m": 4.214684778958144e-08,
+    "orientation_error_rad": 1.6380030274376622e-06,
+    "physical_ticks_advanced": 0,
+    "dynamic_initialization_verified": false
+  },
+  "pregrasp": {
+    "pad_patches": [
+      {
+        "body": "r_thumb_tip_sensor_frame",
+        "point_body_m": [
+          0.0019559227856783914,
+          0.00851879625891646,
+          -0.01812150670836347
+        ],
+        "normal_body": [
+          0.28709422824110337,
+          0.8970634665458461,
+          -0.33593755535723424
+        ]
+      },
+      {
+        "body": "r_index_finger_tip_sensor_frame",
+        "point_body_m": [
+          0.0006838661114064358,
+          0.005687940400093766,
+          -0.018202844386299336
+        ],
+        "normal_body": [
+          0.0947294108665026,
+          0.8534144829526459,
+          -0.5125524939004331
+        ]
+      },
+      {
+        "body": "r_middle_finger_tip_sensor_frame",
+        "point_body_m": [
+          0.0006838661114062136,
+          0.005687940400093788,
+          -0.01820284438629956
+        ],
+        "normal_body": [
+          0.09472941086650258,
+          0.8534144829526459,
+          -0.5125524939004331
+        ]
+      }
+    ],
+    "allowed_initial_aabb_overlap_bodies": [
+      "r_thumb_tip_sensor_frame",
+      "r_index_finger_tip_sensor_frame",
+      "r_middle_finger_tip_sensor_frame"
+    ],
+    "source_geometry_proposal": "/home/dm/xhs/video_chopsticks/outputs/tabletop_pregrasp_20260915/geometry/proposal_rest65.json",
+    "workspace_y_offset_m": -0.08,
+    "reference_surface_not_measured_contact": true,
+    "initialization_gate": "PHYSICAL_SETTLING_REQUIRED; NOT_AN_ALREADY_HELD_RESET",
+    "initial_finger_table_contact": "SELECTED_DISTAL_TIP_AND_SIDE_TOUCH_ALLOWED_WITH_FORCE_BUDGET",
+    "rest_finger_scale": 0.65,
+    "rest_finger_scope": "RING_AND_PINKY_CLEAR_OF_TABLE_DURING_TEMPORARY_THUMB_INDEX_MIDDLE_BUNDLE_PICKUP"
+  }
+}

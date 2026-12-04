@@ -1,0 +1,22 @@
+{
+  "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/collection.py": {
+    "recorded_sha256": [
+      "98de62aa06c982d3239ebe0b186f462c439f7879dc57d0dcc592e2702271e893"
+    ],
+    "current_sha256": "879d4f43a67210a5fb007c7f0fab6084df40949ece3e842825e3becd28124a87",
+    "reason": "Collection progress/accepted-record reconciliation only; policy runtime never instantiates Campaign. Runtime physical scene, assets, camera configuration and drives are compared separately."
+  },
+  "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/collection_records.py": {
+    "recorded_sha256": [
+      "1891541af70af257dfa57f3e9aa7f525ae9942f939ee97f41fb352da600af8e4"
+    ],
+    "current_sha256": "6c06bb5e524fcd27d2e084de204b6ec818870ee05052e167f61058000a3bec16",
+    "reason": "Collection progress/accepted-record reconciliation only; policy runtime never instantiates Campaign. Runtime physical scene, assets, camera configuration and drives are compared separately."
+  },
+  "allowed_current_only": {
+    "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/lerobot_merge.py": {
+      "sha256": "2c2ef50366c896d53ef3d920d9666de715c4149f83bdbcfd33818e380118782a",
+      "reason": "Reviewed offline dataset merge module. Only imported by export CLI; no scene or runtime execution."
+    }
+  }
+}

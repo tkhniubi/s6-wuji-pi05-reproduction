@@ -1,0 +1,7 @@
+{
+  "schema": "chopsticks.pickup_glove_local.v1",
+  "glove_sn": "WG1KA06260807538",
+  "device_ip": "192.0.2.1",
+  "host_ip": "192.0.2.1",
+  "allow_broadcast": true
+}

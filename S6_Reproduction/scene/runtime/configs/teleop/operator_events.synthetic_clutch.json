@@ -1,0 +1,71 @@
+{
+  "schema": "chopsticks.sim_operator_events.v1",
+  "data_origin": "synthetic",
+  "events": [
+    {
+      "step": 120,
+      "key": "C",
+      "edge": "press"
+    },
+    {
+      "step": 360,
+      "key": "C",
+      "edge": "release"
+    },
+    {
+      "step": 400,
+      "key": "SPACE",
+      "edge": "press"
+    },
+    {
+      "step": 480,
+      "key": "C",
+      "edge": "press"
+    },
+    {
+      "step": 600,
+      "key": "R",
+      "edge": "press"
+    },
+    {
+      "step": 720,
+      "key": "C",
+      "edge": "release"
+    },
+    {
+      "step": 800,
+      "key": "R",
+      "edge": "press"
+    },
+    {
+      "step": 840,
+      "key": "C",
+      "edge": "press"
+    },
+    {
+      "step": 960,
+      "key": "SPACE",
+      "edge": "press"
+    },
+    {
+      "step": 980,
+      "key": "C",
+      "edge": "press"
+    },
+    {
+      "step": 1000,
+      "key": "C",
+      "edge": "release"
+    },
+    {
+      "step": 1020,
+      "key": "C",
+      "edge": "press"
+    },
+    {
+      "step": 1080,
+      "key": "C",
+      "edge": "release"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "chopsticks.tracker_calibration.v1",
+  "configuration_id": "tracker-origin-uncalibrated-sim-only-v1",
+  "control_body": "r_mount",
+  "input_frame": "unity_lh_yup",
+  "offset_frame": "tracker_local_rh_forward_left_up_after_unity_conversion",
+  "alignment_frame": "converted_tracker_world_to_sim_world",
+  "alignment_quaternion_xyzw": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "tracker_to_control_position_m": [
+    0,
+    0,
+    0
+  ],
+  "tracker_to_control_quaternion_xyzw": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "translation_scale": 0.25,
+  "calibration_status": "UNCALIBRATED_TRACKER_ORIGIN",
+  "confidence_status": "UNVERIFIED",
+  "measurement": {
+    "tracker_offset_measured": false,
+    "alignment_measured": false,
+    "evidence_id": null
+  }
+}

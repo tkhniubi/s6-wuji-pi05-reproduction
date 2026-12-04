@@ -1,0 +1,18 @@
+{
+  "schema": "dex_task_config.v1",
+  "task_id": "b5_marker_cap",
+  "title": "双手：粗记号笔拔帽与回套",
+  "parameters": {
+    "center_xy": [
+      -0.35,
+      0.52
+    ],
+    "friction_static": 0.8,
+    "friction_dynamic": 0.6,
+    "restitution": 0.0,
+    "clearance_m": 0.002,
+    "table_top_z_m": 0.94,
+    "scale": 1.2,
+    "yaw_deg": 0
+  }
+}

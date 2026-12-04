@@ -1,0 +1,20 @@
+{
+  "scope": "SIM_ONLY_NEAR_TABLE_CLEARANCE_START",
+  "table_toward_robot_m": 0.08,
+  "tcp_position_m": [
+    -0.04808694837962917,
+    0.38224317278659403,
+    0.9301015161775965
+  ],
+  "right_arm_rad": [
+    -1.3561787048848217,
+    -0.6753105426938529,
+    0.9492450407158239,
+    -1.403460132894289,
+    -2.204401166481406,
+    0.38217081157204325,
+    -0.22612542704539546
+  ],
+  "offline_solver": "scripts/teleop/solve_sapg_clearance.py",
+  "physical_robot_use": false
+}

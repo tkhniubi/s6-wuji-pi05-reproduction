@@ -1,0 +1,1287 @@
+{
+  "status": "PASS",
+  "task": "s6_sorting",
+  "physics_hz": 240,
+  "camera_hz": 30,
+  "hardware_commands": 0,
+  "weights_included": true,
+  "execution_horizon": 8,
+  "episode_index": 5,
+  "policy_requests": 0,
+  "reset_errors": {
+    "joints_rad": 0.0,
+    "velocity_rad_s": 0.0,
+    "objects_m": 0.0
+  },
+  "joint_count": 54,
+  "objects": [
+    "basket",
+    "red_cube",
+    "blue_sphere",
+    "blue_cube",
+    "yellow_cylinder",
+    "green_cube"
+  ],
+  "scene_metadata": {
+    "topology": {
+      "left_hand_colliders": 27,
+      "right_hand_colliders": 27,
+      "arm_colliders": 18,
+      "revolute_joints": 54,
+      "articulation_roots": 1,
+      "world_fixed_joints": 1,
+      "filtered_adjacent_pairs": 83
+    },
+    "self_collision": true,
+    "joint_neighbours_filtered": true,
+    "task": {
+      "schema": "dex_task.v3",
+      "task_id": "s6_sorting",
+      "title": "单手：红色方块与蓝色圆球入篮（含颜色/形状干扰物）",
+      "parameters": {
+        "center_xy": [
+          -0.25,
+          0.52
+        ],
+        "friction_static": 0.8,
+        "friction_dynamic": 0.6,
+        "restitution": 0.0,
+        "clearance_m": 0.002,
+        "table_top_z_m": 0.94,
+        "scale": 1.0,
+        "yaw_deg": 0,
+        "loose_body_xy_m": {
+          "basket": [
+            -0.553458,
+            0.447046
+          ],
+          "red_cube": [
+            -0.0508708,
+            0.413179
+          ],
+          "blue_sphere": [
+            0.001725,
+            0.56
+          ],
+          "blue_cube": [
+            -0.3382422,
+            0.5756905
+          ],
+          "yellow_cylinder": [
+            -0.1530347,
+            0.5954892
+          ],
+          "green_cube": [
+            -0.33318,
+            0.3599999
+          ]
+        },
+        "loose_body_yaw_deg": {
+          "blue_cube": 0.0088937
+        },
+        "excluded_bodies": [
+          "red_sphere",
+          "orange_cylinder"
+        ]
+      },
+      "bodies": [
+        {
+          "name": "basket",
+          "position": [
+            -0.553458,
+            0.447046,
+            0.9844999999999999
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mass_kg": 0.65,
+          "fixed": false,
+          "shapes": [
+            {
+              "shape": "box",
+              "size": [
+                0.24,
+                0.18,
+                0.007
+              ],
+              "position": [
+                0.0,
+                0.0,
+                -0.039
+              ],
+              "color": [
+                0.82,
+                0.74,
+                0.59
+              ]
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.007,
+                0.18,
+                0.085
+              ],
+              "position": [
+                -0.11649999999999999,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.82,
+                0.74,
+                0.59
+              ]
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.007,
+                0.18,
+                0.085
+              ],
+              "position": [
+                0.11649999999999999,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.82,
+                0.74,
+                0.59
+              ]
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.22599999999999998,
+                0.007,
+                0.085
+              ],
+              "position": [
+                0.0,
+                -0.0865,
+                0.0
+              ],
+              "color": [
+                0.82,
+                0.74,
+                0.59
+              ]
+            },
+            {
+              "shape": "box",
+              "size": [
+                0.22599999999999998,
+                0.007,
+                0.085
+              ],
+              "position": [
+                0.0,
+                0.0865,
+                0.0
+              ],
+              "color": [
+                0.82,
+                0.74,
+                0.59
+              ]
+            }
+          ]
+        },
+        {
+          "name": "red_cube",
+          "position": [
+            -0.0508708,
+            0.413179,
+            0.9694999999999999
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mass_kg": 0.09,
+          "fixed": false,
+          "shapes": [
+            {
+              "shape": "box",
+              "size": [
+                0.055,
+                0.055,
+                0.055
+              ],
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.72,
+                0.025,
+                0.035
+              ]
+            }
+          ],
+          "role": "target"
+        },
+        {
+          "name": "blue_sphere",
+          "position": [
+            0.001725,
+            0.56,
+            0.972
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mass_kg": 0.075,
+          "fixed": false,
+          "shapes": [
+            {
+              "shape": "sphere",
+              "radius": 0.03,
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.025,
+                0.19,
+                0.8
+              ]
+            }
+          ],
+          "role": "target"
+        },
+        {
+          "name": "blue_cube",
+          "position": [
+            -0.3382422,
+            0.5756905,
+            0.968
+          ],
+          "orientation": [
+            0.9999999969881752,
+            0.0,
+            0.0,
+            7.761217376439175e-05
+          ],
+          "mass_kg": 0.08,
+          "fixed": false,
+          "shapes": [
+            {
+              "shape": "box",
+              "size": [
+                0.052,
+                0.052,
+                0.052
+              ],
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.025,
+                0.19,
+                0.8
+              ]
+            }
+          ],
+          "role": "distractor"
+        },
+        {
+          "name": "yellow_cylinder",
+          "position": [
+            -0.1530347,
+            0.5954892,
+            0.972
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mass_kg": 0.075,
+          "fixed": false,
+          "shapes": [
+            {
+              "shape": "cylinder",
+              "radius": 0.026,
+              "height": 0.06,
+              "axis": "Z",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.91,
+                0.58,
+                0.025
+              ]
+            }
+          ],
+          "role": "distractor"
+        },
+        {
+          "name": "green_cube",
+          "position": [
+            -0.33318,
+            0.3599999,
+            0.967
+          ],
+          "orientation": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mass_kg": 0.07,
+          "fixed": false,
+          "shapes": [
+            {
+              "shape": "box",
+              "size": [
+                0.05,
+                0.05,
+                0.05
+              ],
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "color": [
+                0.035,
+                0.49,
+                0.19
+              ]
+            }
+          ],
+          "role": "distractor"
+        }
+      ],
+      "joints": [],
+      "dimensions": {
+        "red_cube_side_mm": 55.0,
+        "blue_sphere_diameter_mm": 60.0,
+        "basket_outer_mm": [
+          240.0,
+          180.0,
+          85.0
+        ],
+        "basket_inner_mm": [
+          226.0,
+          166.0,
+          78.0
+        ]
+      },
+      "limitations": [
+        "篮筐为有底、四面实体围壁的开口容器；无吸附或自动搬运。",
+        "篮筐为可移动刚体，可被接触推动或抓取；抓取分拣可用夹爪完成，不属于灵巧手独有能力。",
+        "目标颜色和形状均需正确；其余保留物体是干扰物。"
+      ],
+      "sources": [
+        "LOCAL_METRIC_PARAMETRIC_SORTING_WORKCELL"
+      ],
+      "required_hands": [
+        "right"
+      ],
+      "task_success": "NOT_TESTED",
+      "hardware_output": false,
+      "layout_version": "ergonomic_v4",
+      "layout": {
+        "table_top_z_m": 0.94,
+        "uniform_scale": 1.0,
+        "yaw_deg": 0,
+        "dimensions_apply_to_collision": true,
+        "home_joints_changed": false
+      },
+      "goal": {
+        "target_objects": [
+          "red_cube",
+          "blue_sphere"
+        ],
+        "receptacle": "basket",
+        "distractors": [
+          "blue_cube",
+          "yellow_cylinder",
+          "green_cube"
+        ],
+        "instruction": "Pick up the red cube and the blue sphere with the right hand and put both into the basket. Leave the other objects on the table.",
+        "completion": "Both targets fully inside the inner basket volume, released and settled; no distractors in basket.",
+        "automatic_success": "NOT_IMPLEMENTED_OPERATOR_LABEL_REQUIRES_REVIEW"
+      },
+      "baseline_id": "operator_baseline_20261021",
+      "config_file": "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/runtime/configs/scenes/dex_tasks/s6_sorting.json",
+      "body_paths": {
+        "basket": "/World/Workcell/DexTask/basket",
+        "red_cube": "/World/Workcell/DexTask/red_cube",
+        "blue_sphere": "/World/Workcell/DexTask/blue_sphere",
+        "blue_cube": "/World/Workcell/DexTask/blue_cube",
+        "yellow_cylinder": "/World/Workcell/DexTask/yellow_cylinder",
+        "green_cube": "/World/Workcell/DexTask/green_cube"
+      },
+      "local_bounds_corners": {
+        "basket": [
+          [
+            -0.12,
+            -0.09,
+            -0.0425
+          ],
+          [
+            -0.12,
+            -0.09,
+            0.0425
+          ],
+          [
+            -0.12,
+            0.09,
+            -0.0425
+          ],
+          [
+            -0.12,
+            0.09,
+            0.0425
+          ],
+          [
+            0.12,
+            -0.09,
+            -0.0425
+          ],
+          [
+            0.12,
+            -0.09,
+            0.0425
+          ],
+          [
+            0.12,
+            0.09,
+            -0.0425
+          ],
+          [
+            0.12,
+            0.09,
+            0.0425
+          ]
+        ],
+        "red_cube": [
+          [
+            -0.0275,
+            -0.0275,
+            -0.0275
+          ],
+          [
+            -0.0275,
+            -0.0275,
+            0.0275
+          ],
+          [
+            -0.0275,
+            0.0275,
+            -0.0275
+          ],
+          [
+            -0.0275,
+            0.0275,
+            0.0275
+          ],
+          [
+            0.0275,
+            -0.0275,
+            -0.0275
+          ],
+          [
+            0.0275,
+            -0.0275,
+            0.0275
+          ],
+          [
+            0.0275,
+            0.0275,
+            -0.0275
+          ],
+          [
+            0.0275,
+            0.0275,
+            0.0275
+          ]
+        ],
+        "blue_sphere": [
+          [
+            -0.03,
+            -0.03,
+            -0.03
+          ],
+          [
+            -0.03,
+            -0.03,
+            0.03
+          ],
+          [
+            -0.03,
+            0.03,
+            -0.03
+          ],
+          [
+            -0.03,
+            0.03,
+            0.03
+          ],
+          [
+            0.03,
+            -0.03,
+            -0.03
+          ],
+          [
+            0.03,
+            -0.03,
+            0.03
+          ],
+          [
+            0.03,
+            0.03,
+            -0.03
+          ],
+          [
+            0.03,
+            0.03,
+            0.03
+          ]
+        ],
+        "blue_cube": [
+          [
+            -0.026,
+            -0.026,
+            -0.026
+          ],
+          [
+            -0.026,
+            -0.026,
+            0.026
+          ],
+          [
+            -0.026,
+            0.026,
+            -0.026
+          ],
+          [
+            -0.026,
+            0.026,
+            0.026
+          ],
+          [
+            0.026,
+            -0.026,
+            -0.026
+          ],
+          [
+            0.026,
+            -0.026,
+            0.026
+          ],
+          [
+            0.026,
+            0.026,
+            -0.026
+          ],
+          [
+            0.026,
+            0.026,
+            0.026
+          ]
+        ],
+        "yellow_cylinder": [
+          [
+            -0.026,
+            -0.026,
+            -0.03
+          ],
+          [
+            -0.026,
+            -0.026,
+            0.03
+          ],
+          [
+            -0.026,
+            0.026,
+            -0.03
+          ],
+          [
+            -0.026,
+            0.026,
+            0.03
+          ],
+          [
+            0.026,
+            -0.026,
+            -0.03
+          ],
+          [
+            0.026,
+            -0.026,
+            0.03
+          ],
+          [
+            0.026,
+            0.026,
+            -0.03
+          ],
+          [
+            0.026,
+            0.026,
+            0.03
+          ]
+        ],
+        "green_cube": [
+          [
+            -0.025,
+            -0.025,
+            -0.025
+          ],
+          [
+            -0.025,
+            -0.025,
+            0.025
+          ],
+          [
+            -0.025,
+            0.025,
+            -0.025
+          ],
+          [
+            -0.025,
+            0.025,
+            0.025
+          ],
+          [
+            0.025,
+            -0.025,
+            -0.025
+          ],
+          [
+            0.025,
+            -0.025,
+            0.025
+          ],
+          [
+            0.025,
+            0.025,
+            -0.025
+          ],
+          [
+            0.025,
+            0.025,
+            0.025
+          ]
+        ]
+      },
+      "physics": "PASSIVE_RIGID_BODIES_AND_JOINTS_NO_SCRIPTED_OBJECT_MOTION",
+      "contact_detection": {
+        "ccd": true,
+        "contact_offset_m": 0.004,
+        "rest_offset_m": 0.0,
+        "body_overrides": {}
+      },
+      "render_profile": {
+        "profile": "LAB_PBR_CAD_V2",
+        "geometry": "POMDAR_SYRINGE_DEXJOCO_TONGS_SCISSORBOT_BLADES; GRIPS_AND_OTHER_TOOLS_METRIC_PARAMETRIC_CAD",
+        "bevel_cut_inset_max_m": 0.001,
+        "small_render_details_max_m": 0.0015,
+        "contact_and_visual_policy": "same rigid parent; imported mesh collisions use convex decomposition; analytic primitives remain conservative"
+      }
+    },
+    "table_top_z_m": 0.94,
+    "removed_inherited_cross_finger_filters": [
+      [
+        "/World/Workcell/Tianji/Wuji_right/r_pinky_proximal",
+        "/World/Workcell/Tianji/Wuji_right/r_ring_finger_proximal_abd"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_right/r_pinky_proximal",
+        "/World/Workcell/Tianji/Wuji_right/r_ring_finger_proximal"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_right/r_pinky_proximal_abd",
+        "/World/Workcell/Tianji/Wuji_right/r_ring_finger_proximal_abd"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_right/r_pinky_middle",
+        "/World/Workcell/Tianji/Wuji_right/r_ring_finger_middle"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_left/l_pinky_proximal",
+        "/World/Workcell/Tianji/Wuji_left/l_ring_finger_proximal_abd"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_left/l_pinky_proximal",
+        "/World/Workcell/Tianji/Wuji_left/l_ring_finger_proximal"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_left/l_pinky_proximal_abd",
+        "/World/Workcell/Tianji/Wuji_left/l_ring_finger_proximal_abd"
+      ],
+      [
+        "/World/Workcell/Tianji/Wuji_left/l_pinky_middle",
+        "/World/Workcell/Tianji/Wuji_left/l_ring_finger_middle"
+      ]
+    ],
+    "filter_policy": "DIRECT_JOINT_NEIGHBOURS_PLUS_INHERITED_WITHIN_FINGER_HOUSING_EXCEPTIONS; CROSS_FINGER_ENABLED",
+    "collision_geometry": "HAND_MESH_HULL_ARM_HULL_WRIST5_7_SHRINKWRAP256_0_15MM_SKIN",
+    "wrist_collision_profile": {
+      "max_convex_hulls": 256,
+      "hull_vertex_limit": 128,
+      "voxel_resolution": 8000000,
+      "error_percentage": 0.01,
+      "min_thickness_m": 1e-05,
+      "shrink_wrap": true,
+      "rest_offset_m": 0.00015,
+      "contact_offset_m": 0.001
+    },
+    "articulation_solver_iterations": [
+      16,
+      4
+    ],
+    "hand_mounts": "18mm_ADAPTER_PROVISIONAL_NOT_MEASURED",
+    "adapter_visuals": {
+      "paths": [
+        "/World/Workcell/Tianji/Wuji_left/l_mount/CameraBracket/SteppedFlange",
+        "/World/Workcell/Tianji/Wuji_right/r_mount/CameraBracket/SteppedFlange"
+      ],
+      "thickness_m": 0.018,
+      "physics": "PROVISIONAL_CAMERA_FLANGE_COLLIDER_ON_EXISTING_MOUNT_BODY",
+      "dimensions_measured": false
+    },
+    "hand_motor_reflected_inertia_kg_m2": 0.001,
+    "actuator_calibration": "SIMULATION_STARTING_PARAMETERS_NOT_IDENTIFIED_ON_HARDWARE",
+    "object_initialization": "TABLETOP_PLUS_2MM_SETTLING_CLEARANCE_CAPSULE_HORIZONTAL; ORIGINAL_PREVIEW_AND_RL_CONFIG_UNCHANGED",
+    "cameras": {
+      "config": {
+        "schema": "dual_realsense_rgbd.v1",
+        "resolution": [
+          848,
+          480
+        ],
+        "rate_hz": 30,
+        "hardware_record_commit": "9612ab8d3e50ea1201ed684b85f59aeca0db89a5",
+        "mount_status": "SIMULATION_CANDIDATE_NOT_HAND_EYE_CALIBRATED",
+        "projection_status": "RECTIFIED_IDEAL_CENTERED_SQUARE_PIXEL_FROM_MEASURED_FX",
+        "intrinsics_source": {
+          "path": "/home/dm/tianji/realsense/results/acceptance_steps123_20261014_1113/01_queue50/tianji.events.jsonl",
+          "sha256": "51d4e071c1207f51425ef79960b4bcf6a032fca03a9b09a79c0aba5e74d080fa",
+          "date": "2026-10-14"
+        },
+        "streams": {
+          "global": {
+            "model": "D455",
+            "reference_serial": "262422300802",
+            "reference_color_K": [
+              425.96295166015625,
+              0.0,
+              428.23773193359375,
+              0.0,
+              424.9830017089844,
+              234.69248962402344,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "reference_color_D_not_applied": [
+              -0.05212617293000221,
+              0.05629323795437813,
+              -0.00026893321773968637,
+              9.434435924049467e-06,
+              -0.017693066969513893
+            ],
+            "depth_valid_range_m": [
+              0.6,
+              6.0
+            ],
+            "body_size_m": [
+              0.026,
+              0.124,
+              0.029
+            ],
+            "parent": "Link_Stand",
+            "eye_m": [
+              0.085,
+              -0.0115,
+              0.56701165929953
+            ],
+            "target_m": [
+              0.6149192642332049,
+              -0.0115,
+              -0.28103643685689594
+            ],
+            "up": [
+              0,
+              0,
+              1
+            ],
+            "mount_design": "CENTRAL_BASE_UPRIGHT_LOCKED_TILT_VIDEO6",
+            "mount_visible": false,
+            "base_top_in_parent_m": 0.2,
+            "pitch_down_deg": 58.0,
+            "mount_reference": "User video(6).mp4: central fixed base, upright, forward top, lockable pitch; geometry dimensions unmeasured"
+          },
+          "left_wrist": {
+            "model": "D405",
+            "reference_serial": "262422271869",
+            "reference_color_K": [
+              435.1689453125,
+              0.0,
+              424.1580810546875,
+              0.0,
+              434.353515625,
+              243.94961547851562,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "reference_color_D_not_applied": [
+              -0.05048852041363716,
+              0.051330648362636566,
+              0.0002910982584580779,
+              3.819220728473738e-05,
+              -0.016569703817367554
+            ],
+            "depth_valid_range_m": [
+              0.07,
+              0.5
+            ],
+            "body_size_m": [
+              0.023,
+              0.042,
+              0.042
+            ],
+            "parent": "l_mount",
+            "eye_m": [
+              0,
+              -0.085,
+              0.032
+            ],
+            "target_m": [
+              0.015,
+              -0.01,
+              -0.13
+            ],
+            "up": [
+              0,
+              -1,
+              0
+            ],
+            "palm_sign": -1,
+            "physical_side_verified": false,
+            "intrinsics_date": "2026-10-14"
+          },
+          "right_wrist": {
+            "model": "D405",
+            "reference_serial": "335122270658",
+            "reference_color_K": [
+              436.14251708984375,
+              0.0,
+              425.96807861328125,
+              0.0,
+              435.647705078125,
+              237.69268798828125,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "reference_color_D_not_applied": [
+              -0.0517464317381382,
+              0.06302157044410706,
+              -0.0005329131381586194,
+              0.0006362480926327407,
+              -0.021984826773405075
+            ],
+            "depth_valid_range_m": [
+              0.07,
+              0.5
+            ],
+            "body_size_m": [
+              0.023,
+              0.042,
+              0.042
+            ],
+            "parent": "r_mount",
+            "eye_m": [
+              0,
+              0.085,
+              0.032
+            ],
+            "target_m": [
+              0.015,
+              0.01,
+              -0.13
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "palm_sign": 1,
+            "physical_side_verified": true,
+            "intrinsics_date": "2026-09-05"
+          }
+        },
+        "mount_design": "USER_VIDEO_STEPPED_FLANGE_SHORT_FORK_LOCKED_TILT_V2",
+        "global_mount_status": "USER_VIDEO6_STRUCTURE_SIMULATION_DIMENSIONS_NOT_SURVEYED",
+        "default_capture_modalities": [
+          "rgb"
+        ],
+        "optional_diagnostic_mode": "--camera-mode rgbd",
+        "render_backend": "tiled",
+        "record_resolution_and_rate_note": "848x480 RGB, 30 simulated Hz. Wall-clock rate is measured, not assumed."
+      },
+      "streams": {
+        "global": {
+          "model": "D455",
+          "reference_serial": "262422300802",
+          "reference_color_K": [
+            425.96295166015625,
+            0.0,
+            428.23773193359375,
+            0.0,
+            424.9830017089844,
+            234.69248962402344,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "reference_color_D_not_applied": [
+            -0.05212617293000221,
+            0.05629323795437813,
+            -0.00026893321773968637,
+            9.434435924049467e-06,
+            -0.017693066969513893
+          ],
+          "depth_valid_range_m": [
+            0.6,
+            6.0
+          ],
+          "body_size_m": [
+            0.026,
+            0.124,
+            0.029
+          ],
+          "parent": "Link_Stand",
+          "eye_m": [
+            0.085,
+            -0.0115,
+            0.56701165929953
+          ],
+          "target_m": [
+            0.6149192642332049,
+            -0.0115,
+            -0.28103643685689594
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "mount_design": "CENTRAL_BASE_UPRIGHT_LOCKED_TILT_VIDEO6",
+          "mount_visible": false,
+          "base_top_in_parent_m": 0.2,
+          "pitch_down_deg": 58.0,
+          "mount_reference": "User video(6).mp4: central fixed base, upright, forward top, lockable pitch; geometry dimensions unmeasured",
+          "prim_path": "/World/Workcell/Tianji/Link_Stand/HeadD455/Camera",
+          "parent_body": "Link_Stand",
+          "parent_to_optical_wxyz": [
+            0.08500000000000005,
+            -0.011499999999999998,
+            0.56701165929953,
+            0.19490504344652934,
+            -0.6797146636928665,
+            0.6797146636928666,
+            -0.19490504344652937
+          ],
+          "render_K": [
+            425.96295166015625,
+            0,
+            424.0,
+            0,
+            425.96295166015625,
+            240.0,
+            0,
+            0,
+            1
+          ],
+          "output_D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width": 848,
+          "height": 480,
+          "collision_envelope": true
+        },
+        "left_wrist": {
+          "model": "D405",
+          "reference_serial": "262422271869",
+          "reference_color_K": [
+            435.1689453125,
+            0.0,
+            424.1580810546875,
+            0.0,
+            434.353515625,
+            243.94961547851562,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "reference_color_D_not_applied": [
+            -0.05048852041363716,
+            0.051330648362636566,
+            0.0002910982584580779,
+            3.819220728473738e-05,
+            -0.016569703817367554
+          ],
+          "depth_valid_range_m": [
+            0.07,
+            0.5
+          ],
+          "body_size_m": [
+            0.023,
+            0.042,
+            0.042
+          ],
+          "parent": "l_mount",
+          "eye_m": [
+            0,
+            -0.085,
+            0.032
+          ],
+          "target_m": [
+            0.015,
+            -0.01,
+            -0.13
+          ],
+          "up": [
+            0,
+            -1,
+            0
+          ],
+          "palm_sign": -1,
+          "physical_side_verified": false,
+          "intrinsics_date": "2026-10-14",
+          "prim_path": "/World/Workcell/Tianji/Wuji_left/l_mount/D405/Camera",
+          "parent_body": "l_mount",
+          "parent_to_optical_wxyz": [
+            -4.336808689942018e-19,
+            -0.085,
+            0.03200000000000001,
+            0.045076119424915774,
+            -0.009889713323226048,
+            0.975726583171007,
+            0.21407468771764496
+          ],
+          "render_K": [
+            435.1689453125,
+            0,
+            424.0,
+            0,
+            435.1689453125,
+            240.0,
+            0,
+            0,
+            1
+          ],
+          "output_D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width": 848,
+          "height": 480,
+          "collision_envelope": true
+        },
+        "right_wrist": {
+          "model": "D405",
+          "reference_serial": "335122270658",
+          "reference_color_K": [
+            436.14251708984375,
+            0.0,
+            425.96807861328125,
+            0.0,
+            435.647705078125,
+            237.69268798828125,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "reference_color_D_not_applied": [
+            -0.0517464317381382,
+            0.06302157044410706,
+            -0.0005329131381586194,
+            0.0006362480926327407,
+            -0.021984826773405075
+          ],
+          "depth_valid_range_m": [
+            0.07,
+            0.5
+          ],
+          "body_size_m": [
+            0.023,
+            0.042,
+            0.042
+          ],
+          "parent": "r_mount",
+          "eye_m": [
+            0,
+            0.085,
+            0.032
+          ],
+          "target_m": [
+            0.015,
+            0.01,
+            -0.13
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "palm_sign": 1,
+          "physical_side_verified": true,
+          "intrinsics_date": "2026-09-05",
+          "prim_path": "/World/Workcell/Tianji/Wuji_right/r_mount/D405/Camera",
+          "parent_body": "r_mount",
+          "parent_to_optical_wxyz": [
+            -4.336808689942018e-19,
+            0.085,
+            0.03200000000000001,
+            0.21407468771764498,
+            0.9757265831710071,
+            -0.009889713323226048,
+            0.04507611942491587
+          ],
+          "render_K": [
+            436.14251708984375,
+            0,
+            424.0,
+            0,
+            436.14251708984375,
+            240.0,
+            0,
+            0,
+            1
+          ],
+          "output_D": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width": 848,
+          "height": 480,
+          "collision_envelope": true
+        }
+      },
+      "mount_calibrated": false,
+      "depth_model": "IDEAL_RGB_ALIGNED_OPTICAL_Z_WITH_RANGE_MASK_NOT_STEREO",
+      "mass_model": "EXISTING_MOUNT_INERTIA_UNCHANGED_CAMERA_PAYLOAD_NOT_IDENTIFIED",
+      "active_modalities": [
+        "rgb"
+      ],
+      "render_backend": "tiled"
+    },
+    "physics_hz": 240,
+    "robot_output": "ISAAC_ARTICULATION_ONLY",
+    "real_hardware_command_count": 0,
+    "left_asset": "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/runtime/assets/generated/dual_teleop/left_with_mount/wujihand2_beta2.usd",
+    "right_asset": "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/runtime/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd"
+  },
+  "external_scene_layers": [],
+  "rgb_shapes": {
+    "global": [
+      480,
+      848,
+      3
+    ],
+    "left_wrist": [
+      480,
+      848,
+      3
+    ],
+    "right_wrist": [
+      480,
+      848,
+      3
+    ]
+  },
+  "task_result": {
+    "status": "FAIL",
+    "targets_inside": false,
+    "final": {
+      "red_cube": {
+        "inside": false,
+        "center_in_basket_m": [
+          0.5002103284854956,
+          -0.02374645034857892,
+          -0.014999924660621899
+        ],
+        "bottom_in_basket_m": -0.04249993413974598,
+        "center_below_rim": true,
+        "stack_support_objects": [],
+        "linear_velocity_world_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "blue_sphere": {
+        "inside": false,
+        "center_in_basket_m": [
+          0.5465067201019491,
+          0.11617193762494249,
+          -0.012499864768979449
+        ],
+        "bottom_in_basket_m": -0.04249986476897945,
+        "center_below_rim": true,
+        "stack_support_objects": [],
+        "linear_velocity_world_m_s": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "criterion": "both_targets_inside_or_supported_stack.v3",
+    "scope": "Both horizontal centers inside; centers below rim or geometrically supported by an in-basket object; no speed, duration or distractor restriction",
+    "interior_lower_m": [
+      -0.113,
+      -0.083,
+      -0.0355
+    ],
+    "interior_upper_m": [
+      0.113,
+      0.083,
+      0.0425
+    ]
+  },
+  "steps": 240,
+  "sim_seconds": 1.0,
+  "wall_seconds": 0.6871365789999686,
+  "policy_execution_tested": false,
+  "task_success_tested": false,
+  "shutdown": "KIT_TIMEOUT_EXIT_AFTER_WRITES"
+}

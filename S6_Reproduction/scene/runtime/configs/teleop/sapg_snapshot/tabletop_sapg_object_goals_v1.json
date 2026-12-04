@@ -1,0 +1,217 @@
+{
+  "schema": "video_chopsticks.tabletop_sapg/1.0",
+  "baseline_manifest": "configs/video_chopsticks/pre_sapg_baseline_manifest.json",
+  "scene_config": "configs/video_chopsticks/tabletop_pregrasp_v1.json",
+  "task": {
+    "decimation": 4,
+    "episode_seconds": 15.0,
+    "warmup_seconds": 0.3,
+    "max_arm_rate_rad_s": 0.3,
+    "max_hand_rate_rad_s": 0.5,
+    "max_arm_accel_rad_s2": 0.8,
+    "max_hand_accel_rad_s2": 3.0,
+    "arm_excursion_rad": 0.45,
+    "goal_clearance_m": 0.03,
+    "hold_seconds": 5.0,
+    "randomization": {
+      "mass_scale": [
+        0.8,
+        1.2
+      ],
+      "static_friction": [
+        0.4,
+        0.8
+      ],
+      "hand_gain_scale": [
+        0.9,
+        1.1
+      ],
+      "xy_jitter_m": 0.002,
+      "yaw_jitter_rad": 0.015
+    },
+    "hand_task_bounds_rad": {
+      "r_index_finger_mcp_flex": [
+        0.0,
+        1.2
+      ],
+      "r_middle_finger_mcp_flex": [
+        0.0,
+        1.2
+      ],
+      "r_pinky_mcp_flex": [
+        0.1611748053354478,
+        0.4011748053354478
+      ],
+      "r_ring_finger_mcp_flex": [
+        0.1764617511636879,
+        0.4164617511636879
+      ],
+      "r_thumb_cmc_flex": [
+        0.2,
+        1.25
+      ],
+      "r_index_finger_mcp_abd": [
+        -0.25,
+        0.25
+      ],
+      "r_middle_finger_mcp_abd": [
+        -0.25,
+        0.25
+      ],
+      "r_pinky_mcp_abd": [
+        -0.08352935634393849,
+        0.07647064365606152
+      ],
+      "r_ring_finger_mcp_abd": [
+        -0.08058390927475123,
+        0.07941609072524877
+      ],
+      "r_thumb_cmc_abd": [
+        -0.6,
+        0.6
+      ],
+      "r_index_finger_pip": [
+        0.05,
+        1.7
+      ],
+      "r_middle_finger_pip": [
+        0.05,
+        1.7
+      ],
+      "r_pinky_pip": [
+        0.37477041173443687,
+        0.6147704117344368
+      ],
+      "r_ring_finger_pip": [
+        0.38157689141610074,
+        0.6215768914161007
+      ],
+      "r_thumb_mcp": [
+        0.0,
+        1.2
+      ],
+      "r_index_finger_dip": [
+        0.0,
+        1.2
+      ],
+      "r_middle_finger_dip": [
+        0.0,
+        1.2
+      ],
+      "r_pinky_dip": [
+        0.14045237226969054,
+        0.38045237226969053
+      ],
+      "r_ring_finger_dip": [
+        0.14364513588498135,
+        0.38364513588498134
+      ],
+      "r_thumb_ip": [
+        0.0,
+        1.2
+      ]
+    },
+    "pregrasp": {
+      "preload_seconds": 0.12,
+      "airborne_settle_seconds": 0.12,
+      "minimum_opposing_force_n": 0.02,
+      "opposing_cosine_min": 0.25,
+      "force_saturation_n": 0.25,
+      "reach_scale_m": 0.025,
+      "grasp_axial_fraction": 0.74,
+      "grasp_axial_half_width": 0.16,
+      "max_relative_linear_speed_m_s": 0.04,
+      "max_relative_angular_speed_rad_s": 0.6,
+      "allowed_table_soft_n": 1.0,
+      "allowed_table_sustained_n": 6.0,
+      "allowed_table_peak_n": 15.0,
+      "allowed_table_overload_seconds": 0.08,
+      "forbidden_table_soft_n": 0.1,
+      "forbidden_table_hard_n": 2.0,
+      "hold_table_force_max_n": 0.02,
+      "geometry_rate": 0.0,
+      "preload_rate": 0.0,
+      "lift_rate": 0.0,
+      "relative_motion_rate": 0.0,
+      "stable_rate": 0.0,
+      "drift_cost_rate": 2.0,
+      "allowed_table_cost_rate": 0.5,
+      "forbidden_table_cost_rate": 2.0,
+      "posture_cost_rate": 0.1,
+      "allowed_table_bodies": [
+        "r_thumb_tip_sensor_frame",
+        "r_thumb_distal",
+        "r_index_finger_tip_sensor_frame",
+        "r_index_finger_distal",
+        "r_middle_finger_tip_sensor_frame",
+        "r_middle_finger_distal",
+        "r_ring_finger_tip_sensor_frame",
+        "r_ring_finger_distal",
+        "r_pinky_tip_sensor_frame",
+        "r_pinky_distal"
+      ]
+    },
+    "reward": {
+      "reach_weight": 0.0,
+      "contact_weight": 0.0,
+      "lift_weight": 0.0,
+      "stable_rate": 0.0,
+      "hand_table_force_rate": 0.0,
+      "success_bonus": 100.0,
+      "gamma": 0.998
+    },
+    "object_goals": {},
+    "detailed_episode_logs": false
+  },
+  "default_num_envs": 2048,
+  "upstream": {
+    "root": "/home/dm/xhs/simtoolreal",
+    "commit": "313d5aea1f507c6cfe097b672b62945d7b0bbff5"
+  },
+  "sapg": {
+    "groups": 4,
+    "horizon_length": 32,
+    "seq_length": 16,
+    "minibatch_size": 8192,
+    "mini_epochs": 2,
+    "learning_rate": 0.0001,
+    "gamma": 0.998,
+    "tau": 0.95,
+    "e_clip": 0.1,
+    "kl_threshold": 0.016,
+    "entropy_coefficient_scale": 0.002,
+    "lstm_units": 128,
+    "mlp_units": [
+      256,
+      128
+    ],
+    "critic_units": [
+      256,
+      256,
+      128
+    ],
+    "embedding_size": 32,
+    "initial_action_std": 0.15,
+    "reward_scale": 0.01,
+    "off_policy_ratio": 1.0,
+    "initial_mu_gain": 0.01,
+    "learning_rate_min": 1e-06,
+    "learning_rate_max": 0.0003
+  },
+  "campaign": {
+    "max_transitions": 5000000000,
+    "eval_interval_updates": 100,
+    "first_eval_updates": 5,
+    "validation_episodes": 20,
+    "usable_episodes": 20,
+    "validation_seed": 1000000,
+    "usable_seed": 2000000,
+    "success_fraction": 0.8,
+    "longest_success_streak": 10,
+    "pause_on_no_progress": false,
+    "max_wall_hours": null,
+    "minimum_available_ram_mib": 4096,
+    "minimum_free_gpu_mib": 1536,
+    "success_scope": "BOTH_RODS_CLEAR_TABLE_3CM_AND_HOLD_5S_TEMPORARY_BUNDLE_ONLY"
+  }
+}

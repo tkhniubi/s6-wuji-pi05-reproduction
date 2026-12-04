@@ -1,0 +1,28 @@
+{
+  "movies": [
+    {
+      "filename": "01_cube_rgb_and_joints.mp4",
+      "episodes": [
+        {
+          "episode": "logs/direct_cube_v2_rgb_01",
+          "title": "A：双RGB与自身关节",
+          "audited_task_result": "NOT_ACHIEVED",
+          "result_label": "未完成720度：安装座接触前净转角96.70度",
+          "limitation": "固定基座；原始双视角决策节点回放，非连续物理录像。"
+        }
+      ]
+    },
+    {
+      "filename": "02_cube_privileged_state.mp4",
+      "episodes": [
+        {
+          "episode": "logs/direct_cube_v2_privileged_01",
+          "title": "B：增加物体、接触与任务进度真值",
+          "audited_task_result": "NOT_ACHIEVED",
+          "result_label": "未完成720度：安装座接触前净转角91.77度",
+          "limitation": "固定基座；原始双视角决策节点回放，非连续物理录像。"
+        }
+      ]
+    }
+  ]
+}

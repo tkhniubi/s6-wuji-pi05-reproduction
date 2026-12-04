@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "scope": "SIMULATION_ONLY_UNCALIBRATED_MOUNTS",
+  "arm_positions_rad": {
+    "left": [
+      0.856005757154399,
+      -1.1924583827639015,
+      -1.2167338301023403,
+      -1.4174943882337678,
+      -2.0144586070601282,
+      -0.2651186185665518,
+      0.43286640714119307
+    ],
+    "right": [
+      1.0040143351521194,
+      -0.927049209998124,
+      -1.2373642729748033,
+      -2.0703083756755865,
+      1.0825029213438329,
+      0.5436815570848472,
+      -0.29191658141461807
+    ]
+  },
+  "tracker_rotation_base_from_w_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "gloves": "REDACTED_FOR_PORTABLE_SCENE",
+  "left_startup_fk_residual": 1.0414126653219598e-08,
+  "task_parameters": {
+    "center_xy": [
+      -0.13,
+      0.53
+    ],
+    "friction_static": 0.8,
+    "friction_dynamic": 0.6,
+    "restitution": 0.0,
+    "clearance_m": 0.002,
+    "table_top_z_m": 0.94,
+    "scale": 1.15,
+    "yaw_deg": 180,
+    "loose_body_xy_m": {}
+  },
+  "task_layout_version": "ergonomic_v4",
+  "task_layout_signature": "fa4362b4b9134c2bcbe317aff58feb19b3bff1ef7df34f2a7046b2b5180d85c4"
+}

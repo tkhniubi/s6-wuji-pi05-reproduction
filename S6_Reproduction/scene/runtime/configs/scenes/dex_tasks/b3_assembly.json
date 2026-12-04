@@ -1,0 +1,32 @@
+{
+  "schema": "dex_task_config.v1",
+  "task_id": "b3_assembly",
+  "title": "双手：粗销、孔座与套环装配",
+  "parameters": {
+    "center_xy": [
+      -0.35,
+      0.54
+    ],
+    "friction_static": 0.8,
+    "friction_dynamic": 0.6,
+    "restitution": 0.0,
+    "clearance_m": 0.002,
+    "table_top_z_m": 0.94,
+    "scale": 1.25,
+    "yaw_deg": 0,
+    "loose_body_xy_m": {
+      "socket": [
+        -0.54,
+        0.53
+      ],
+      "peg": [
+        -0.12,
+        0.52
+      ],
+      "ring": [
+        -0.34,
+        0.66
+      ]
+    }
+  }
+}

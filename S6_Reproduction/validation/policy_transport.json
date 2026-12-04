@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "shape": [
+    100,
+    27
+  ],
+  "direct_vs_http_max_abs_rad": 1.1858763748762158e-07,
+  "checkpoint_step": 40000,
+  "checkpoint_sha256": "6c4ecafa34044a261520443275657e41e221c1764db543b0208b8537f1187500",
+  "roundtrip_seconds": 0.280072046999976
+}

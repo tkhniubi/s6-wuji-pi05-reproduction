@@ -1,0 +1,307 @@
+{
+  "schema": "operator_presentation.v1",
+  "baseline_id": "operator_baseline_20261021",
+  "reference_logical_size": [
+    1793.6,
+    900.0
+  ],
+  "workspace": [
+    {
+      "dock_id": 3358485147,
+      "children": [
+        {
+          "dock_id": 1,
+          "position": "LEFT",
+          "children": [
+            {
+              "dock_id": 5,
+              "position": "TOP",
+              "children": [
+                {
+                  "dock_id": 9,
+                  "position": "LEFT",
+                  "children": [
+                    {
+                      "title": "Main ToolBar",
+                      "width": 42.400001525878906,
+                      "height": 588.0,
+                      "position_x": 0.0,
+                      "position_y": 24.80000114440918,
+                      "dock_id": 9,
+                      "visible": true,
+                      "selected_in_dock": false
+                    }
+                  ]
+                },
+                {
+                  "dock_id": 10,
+                  "position": "RIGHT",
+                  "children": [
+                    {
+                      "title": "Viewport",
+                      "width": 1378.4000244140625,
+                      "height": 588.0,
+                      "position_x": 45.60000228881836,
+                      "position_y": 24.80000114440918,
+                      "dock_id": 10,
+                      "visible": true,
+                      "selected_in_dock": true,
+                      "dock_tab_bar_visible": false,
+                      "dock_tab_bar_enabled": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "dock_id": 6,
+              "position": "BOTTOM",
+              "children": [
+                {
+                  "title": "Content",
+                  "width": 1424.800048828125,
+                  "height": 252.8000030517578,
+                  "position_x": 0.0,
+                  "position_y": 616.0,
+                  "dock_id": 6,
+                  "visible": true,
+                  "selected_in_dock": true,
+                  "dock_tab_bar_visible": true,
+                  "dock_tab_bar_enabled": true
+                },
+                {
+                  "title": "Console",
+                  "width": 1424.800048828125,
+                  "height": 252.8000030517578,
+                  "position_x": 0.0,
+                  "position_y": 610.4000244140625,
+                  "dock_id": 6,
+                  "visible": true,
+                  "selected_in_dock": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "dock_id": 2,
+          "position": "RIGHT",
+          "children": [
+            {
+              "dock_id": 3,
+              "position": "TOP",
+              "children": [
+                {
+                  "title": "Stage",
+                  "width": 365.6000061035156,
+                  "height": 420.0,
+                  "position_x": 1428.0,
+                  "position_y": 24.80000114440918,
+                  "dock_id": 3,
+                  "visible": true,
+                  "selected_in_dock": true,
+                  "dock_tab_bar_visible": true,
+                  "dock_tab_bar_enabled": true
+                },
+                {
+                  "title": "Layer",
+                  "width": 365.6000061035156,
+                  "height": 420.0,
+                  "position_x": 48.0,
+                  "position_y": 48.0,
+                  "dock_id": 3,
+                  "visible": true,
+                  "selected_in_dock": false
+                },
+                {
+                  "title": "Render Settings",
+                  "width": 365.6000061035156,
+                  "height": 420.0,
+                  "position_x": 48.0,
+                  "position_y": 48.0,
+                  "dock_id": 3,
+                  "visible": true,
+                  "selected_in_dock": false
+                }
+              ]
+            },
+            {
+              "dock_id": 4,
+              "position": "BOTTOM",
+              "children": [
+                {
+                  "title": "Property",
+                  "width": 365.6000061035156,
+                  "height": 420.8000183105469,
+                  "position_x": 1428.0,
+                  "position_y": 448.0,
+                  "dock_id": 4,
+                  "visible": true,
+                  "selected_in_dock": true,
+                  "dock_tab_bar_visible": true,
+                  "dock_tab_bar_enabled": true
+                },
+                {
+                  "title": "Semantics Schema Editor",
+                  "width": 365.6000061035156,
+                  "height": 420.8000183105469,
+                  "position_x": 48.0,
+                  "position_y": 48.0,
+                  "dock_id": 4,
+                  "visible": true,
+                  "selected_in_dock": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "__OPERATOR_PANEL__",
+      "width": 553.6000366210938,
+      "height": 682.4000244140625,
+      "position_x": 1212.800048828125,
+      "position_y": 178.40000915527344,
+      "dock_id": 0,
+      "visible": true,
+      "selected_in_dock": false
+    },
+    {
+      "title": "RealSense | global + palm-side wrists | simulation",
+      "width": 789.6000366210938,
+      "height": 292.0,
+      "position_x": 68.0,
+      "position_y": 576.7999877929688,
+      "dock_id": 0,
+      "visible": true,
+      "selected_in_dock": false
+    },
+    {
+      "title": "Simulation Settings",
+      "width": 400.0,
+      "height": 600.0,
+      "position_x": 55.0,
+      "position_y": 100.0,
+      "dock_id": 0,
+      "visible": false,
+      "selected_in_dock": false
+    }
+  ],
+  "viewport": {
+    "camera_path": "/OmniverseKit_Persp",
+    "view": [
+      [
+        0.9269350016100253,
+        0.26084327805697455,
+        -0.26972631885434073,
+        0.0
+      ],
+      [
+        -0.375221938044968,
+        0.6443780063220345,
+        -0.6663223560546485,
+        0.0
+      ],
+      [
+        1.665334536937734e-16,
+        0.7188447462845727,
+        0.6951706486461208,
+        -0.0
+      ],
+      [
+        0.44226032046848457,
+        -0.9325546487226875,
+        -2.0103047862879424,
+        1.0
+      ]
+    ],
+    "projection": [
+      [
+        1.3036034968556556,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        3.079201363262497,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.000000002,
+        -1.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.019999999572965162,
+        0.0
+      ]
+    ],
+    "world_matrix": [
+      [
+        0.9269350016100256,
+        -0.375221938044968,
+        2.775557704837786e-16,
+        0.0
+      ],
+      [
+        0.26084327805697477,
+        0.6443780063220346,
+        0.7188447462845727,
+        0.0
+      ],
+      [
+        -0.26972631885434084,
+        -0.6663223560546487,
+        0.6951706486461208,
+        0.0
+      ],
+      [
+        -0.708928069106118,
+        -0.5726475416904754,
+        2.067866892117749,
+        1.0
+      ]
+    ],
+    "resolution": [
+      960,
+      540
+    ],
+    "fill_frame": false,
+    "focal_length": 18.14756202697754,
+    "horizontal_aperture": 20.954999923706055,
+    "vertical_aperture": 15.290800094604492,
+    "clipping_range": [
+      0.009999999776482582,
+      10000000.0
+    ],
+    "center_of_interest": [
+      2.683069087137611e-16,
+      0.0,
+      -1.6285472570945712
+    ]
+  },
+  "preview": {
+    "selected_streams": [
+      "global",
+      "left_wrist",
+      "right_wrist"
+    ],
+    "zoom": 1.0,
+    "fill_mode": "fill"
+  },
+  "source_reference": "logs/operator_baseline_20261021",
+  "app_size_px": [
+    2242,
+    1125
+  ],
+  "app_position_px": [
+    82,
+    71
+  ]
+}

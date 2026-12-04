@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "data": "300 episodes / 570006 frames / 900 RGB videos; all upstream payload hashes match",
+  "robot_models": "12 URDFs; every mesh resolves inside package",
+  "scene": "54 joints, three RGB cameras, 240 physics steps, no external scene layers",
+  "policy": "40000 checkpoint GPU restore; direct-vs-HTTP error 1.19e-7 rad",
+  "closed_loop_smoke": "1 simulated second, 4 model requests, H8, 240 physics steps",
+  "training": "frozen 280/20 split and 27D normalization config checked; no training run",
+  "not_verified": [
+    "clean-machine install",
+    "full-task success rate of this new launcher",
+    "all 300 original simulator reset states"
+  ],
+  "shutdown": "Kit report and image writes completed; bounded 15s cleanup used process exit fallback"
+}

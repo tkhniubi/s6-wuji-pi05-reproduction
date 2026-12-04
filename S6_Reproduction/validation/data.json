@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "episodes": 300,
+  "frames": 570006,
+  "videos": 900,
+  "train": 280,
+  "val": 20,
+  "hash_checked_files": 1210,
+  "video_check": "container frame count and first RGB frame of all 900 streams; not full decode",
+  "seconds": 18.687686971999995
+}

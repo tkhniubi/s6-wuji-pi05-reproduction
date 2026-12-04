@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "scope": "SIMULATION_ONLY_UNCALIBRATED_MOUNTS",
+  "arm_positions_rad": {
+    "left": [
+      0.856005757154399,
+      -1.1924583827639015,
+      -1.2167338301023403,
+      -1.4174943882337678,
+      -2.0144586070601282,
+      -0.2651186185665518,
+      0.43286640714119307
+    ],
+    "right": [
+      -0.18528935986456743,
+      0.21414123100494958,
+      0.23733670309739435,
+      -1.6076088167052796,
+      0.050722387644306886,
+      -0.17129785178073434,
+      0.57908071683637
+    ]
+  },
+  "tracker_rotation_base_from_w_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "gloves": "REDACTED_FOR_PORTABLE_SCENE",
+  "left_startup_fk_residual": 1.0414126653219598e-08,
+  "task_parameters": {
+    "center_xy": [
+      -0.25,
+      0.62
+    ],
+    "friction_static": 0.8,
+    "friction_dynamic": 0.6,
+    "restitution": 0.0,
+    "clearance_m": 0.002,
+    "table_top_z_m": 0.94,
+    "scale": 1.0,
+    "yaw_deg": 0,
+    "loose_body_xy_m": {
+      "basket": [
+        -0.37,
+        0.62
+      ],
+      "red_cube": [
+        0.17,
+        0.45
+      ],
+      "blue_sphere": [
+        0.05,
+        0.66
+      ],
+      "blue_cube": [
+        -0.7,
+        0.7
+      ],
+      "red_sphere": [
+        -0.46,
+        0.89
+      ],
+      "yellow_cylinder": [
+        -0.18,
+        0.88
+      ],
+      "green_cube": [
+        -0.72,
+        0.44
+      ],
+      "orange_cylinder": [
+        0.1,
+        0.88
+      ]
+    }
+  },
+  "task_layout_version": "ergonomic_v4",
+  "task_layout_signature": "b50d0010e4a5ffadd4332dbcece4e60299d921c21e4f72d14c0461be95f7b5c2"
+}

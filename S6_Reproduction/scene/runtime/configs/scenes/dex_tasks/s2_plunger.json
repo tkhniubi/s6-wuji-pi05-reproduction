@@ -1,0 +1,18 @@
+{
+  "schema": "dex_task_config.v1",
+  "task_id": "s2_plunger",
+  "title": "单手：有支架的注射器式推杆",
+  "parameters": {
+    "center_xy": [
+      -0.13,
+      0.53
+    ],
+    "friction_static": 0.8,
+    "friction_dynamic": 0.6,
+    "restitution": 0.0,
+    "clearance_m": 0.002,
+    "table_top_z_m": 0.94,
+    "scale": 1.25,
+    "yaw_deg": 90
+  }
+}

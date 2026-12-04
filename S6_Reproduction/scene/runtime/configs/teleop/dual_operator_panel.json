@@ -1,0 +1,13 @@
+{
+  "schema": "dual_operator_panel.v1",
+  "scope": "SIMULATION_ONLY",
+  "shared_repository": "/home/dm/tianji/project-context",
+  "tracker_bind": "0.0.0.0",
+  "tracker_port": 9002,
+  "glove_port": 8768,
+  "glove_python": "/home/dm/.local/share/chopsticks/venvs/wuji-input/bin/python",
+  "glove_bindings_config": "configs/teleop/dual_glove_bindings.json",
+  "camera_config": "configs/teleop/dual_realsense_rgbd.json",
+  "default_start": "home",
+  "control_policy": "LOCAL_GUI_TOGGLES_1_2_ARMS_3_4_HANDS"
+}

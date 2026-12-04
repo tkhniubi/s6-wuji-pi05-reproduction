@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "design_id": "tianji_wuji2_d405_adapter_concept_v0",
+  "revision": "0.1-CONCEPT-NOT-FOR-FABRICATION",
+  "units": "mm",
+  "manufacturing_release": false,
+  "architecture": {
+    "load_path": "Tianji flange -> structural adapter -> Wuji2 mount",
+    "camera_path": "structural adapter -> replaceable angle wedge -> D405 saddle",
+    "camera_must_not_carry_hand_load": true,
+    "preferred_structural_material": "6061-T6 aluminum, pending strength review",
+    "preferred_camera_cradle": "PA12-CF prototype or 6061-T6 final, pending thermal and stiffness review"
+  },
+  "tianji_interface": {
+    "source": "local_Link7_R_STL_cross_check_only",
+    "status": "not_manufacturing_authority",
+    "observed_outer_diameter": 62.4,
+    "observed_center_opening_diameter": 31.9,
+    "observed_bolt_circle_diameter": 50.0,
+    "observed_hole_count": 4,
+    "observed_mesh_hole_diameter": 6.6,
+    "required_before_release": [
+      "vendor flange drawing or native CAD",
+      "thread specification and effective depth",
+      "datum and locating feature tolerances",
+      "allowed screw engagement and torque"
+    ]
+  },
+  "wuji2_beta2_right_interface": {
+    "source": "wuji-technology/wuji-description@4c1073d0a3ad1daaf6546d219db751d8448d3888",
+    "status": "official_CAD_and_A3_drawing_available",
+    "physical_hardware_match": "not_verified",
+    "threads": [
+      "1x M3x0.5-6H",
+      "2x M4x0.5-6H"
+    ],
+    "exact_locations": "use_official_STEP_not_transcription"
+  },
+  "d405_interface": {
+    "source": "RealSense D400 datasheet and official D405_Solid.SLDPRT",
+    "body_envelope": [
+      42.0,
+      42.0,
+      23.0
+    ],
+    "nominal_mass_g": 60.0,
+    "preferred_mount": "2x M3 rear mounting points",
+    "required_before_release": [
+      "confirm exact hole spacing from official CAD",
+      "confirm maximum screw insertion depth",
+      "confirm connector and cable bend envelope"
+    ]
+  },
+  "adjustment": {
+    "camera_pitch_candidates_deg": [
+      20.0,
+      30.0,
+      40.0
+    ],
+    "candidate_angle_status": "legacy_wedge_options_not_the_current_hand_relative_preview_angle",
+    "preview_pose_source": "configs/scenes/composite_preview_v0.json",
+    "preview_mount_side": "hand_back_centerline_minus_Y_in_r_mount",
+    "preview_finger_axis_palmward_tilt_deg": 15.0,
+    "selection_status": "simulation_visibility_study_required",
+    "anti_rotation_datum_required": true,
+    "repeatable_camera_mount_required": true
+  }
+}

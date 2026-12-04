@@ -1,0 +1,19 @@
+[package]
+version = "0.1.0"
+category = "isaaclab"
+title = "Tianji Wuji2 Chopsticks Lab"
+author = "Daimon Robotics"
+maintainer = "Daimon Robotics"
+description = "Hardware-independent Isaac Lab scenes for the Tianji and Wuji2 chopsticks project."
+repository = ""
+keywords = ["isaaclab", "manipulation", "digital-twin", "chopsticks"]
+
+[dependencies]
+"isaaclab" = {}
+
+[[python.module]]
+name = "chopsticks_lab"
+
+[isaac_lab_settings]
+# This extension intentionally declares no ROS workspace and no apt dependencies.
+

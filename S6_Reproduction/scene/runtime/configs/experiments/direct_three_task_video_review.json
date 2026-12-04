@@ -1,0 +1,54 @@
+{
+  "movies": [
+    {
+      "filename": "01_pen_reorientation.mp4",
+      "episodes": [
+        {
+          "episode": "/home/dm/Project/chopsticks/logs/direct_ordered_03_full_model",
+          "title": "01 转笔实验：腕壳辅助的掌内换向",
+          "audited_task_result": "PASS",
+          "result_label": "原判据 PASS：稳定5秒 → 换向31.04° → 保持2秒；不是360°连续转笔",
+          "limitation": "末段存在腕壳承托；初始预放笔，不包含桌面取笔。仅仿真，非真机验收。"
+        }
+      ]
+    },
+    {
+      "filename": "02_cube_720_attempts.mp4",
+      "episodes": [
+        {
+          "episode": "/home/dm/Project/chopsticks/logs/direct_cube_720_01",
+          "title": "02 魔方整块旋转：第1次尝试（目标720°，不是拧层）",
+          "audited_task_result": "NOT_ACHIEVED",
+          "result_label": "未完成：净转角27.09°；因当时逐步转轴偏离判据停止，不能标成成功",
+          "limitation": "停止时仍有手部支撑；不是已经掉落。保留原判据和原结果，不重跑仿真。"
+        },
+        {
+          "episode": "/home/dm/Project/chopsticks/logs/direct_cube_720_02",
+          "title": "02 魔方整块旋转：第2次独立尝试（目标720°）",
+          "audited_task_result": "NOT_ACHIEVED",
+          "result_label": "未完成：净转角31.15°；因当时逐步转轴偏离判据停止",
+          "limitation": "这是一次重新初始化的独立试验，不是第1次的连续动作，也不是完成两圈。"
+        }
+      ]
+    },
+    {
+      "filename": "03_tabletop_cube_and_cup.mp4",
+      "episodes": [
+        {
+          "episode": "/home/dm/Project/chopsticks/logs/direct_grasp_cube_03",
+          "title": "03 桌面抓取：立方体（独立六自由度可动手底座）",
+          "audited_task_result": "PASS",
+          "result_label": "PASS：最低点离桌56.38毫米，至少两组手指接触，连续稳定2秒",
+          "limitation": "27次逐轮模型决策；没有物体吸附或瞬移。不是天机全臂或实物抓取验收。"
+        },
+        {
+          "episode": "/home/dm/Project/chopsticks/logs/direct_grasp_cup_01",
+          "title": "03 桌面抓取：中空无把手杯（独立试验）",
+          "audited_task_result": "PASS",
+          "result_label": "PASS：最低点离桌56.61毫米，至少两组手指接触，连续稳定2秒",
+          "limitation": "24次逐轮模型决策；这是单次仿真实例，不代表多次成功率或真机可行性。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2981 @@
+{
+  "schema": "dex_teleop_raw.v1",
+  "status": "COMPLETE",
+  "created_utc": "2026-10-26T02:24:21.842691+00:00",
+  "data_origin": "simulation",
+  "input_mode": "live",
+  "task_id": "s6_sorting",
+  "task": {
+    "schema": "dex_task.v3",
+    "task_id": "s6_sorting",
+    "title": "单手：红色方块与蓝色圆球入篮（含颜色/形状干扰物）",
+    "parameters": {
+      "center_xy": [
+        -0.25,
+        0.52
+      ],
+      "friction_static": 0.8,
+      "friction_dynamic": 0.6,
+      "restitution": 0.0,
+      "clearance_m": 0.002,
+      "table_top_z_m": 0.94,
+      "scale": 1.0,
+      "yaw_deg": 0,
+      "loose_body_xy_m": {
+        "basket": [
+          -0.553458,
+          0.447046
+        ],
+        "red_cube": [
+          -0.0508708,
+          0.413179
+        ],
+        "blue_sphere": [
+          0.001725,
+          0.56
+        ],
+        "blue_cube": [
+          -0.3382422,
+          0.5756905
+        ],
+        "yellow_cylinder": [
+          -0.1530347,
+          0.5954892
+        ],
+        "green_cube": [
+          -0.33318,
+          0.3599999
+        ]
+      },
+      "loose_body_yaw_deg": {
+        "blue_cube": 0.0088937
+      },
+      "excluded_bodies": [
+        "red_sphere",
+        "orange_cylinder"
+      ]
+    },
+    "bodies": [
+      {
+        "name": "basket",
+        "position": [
+          -0.553458,
+          0.447046,
+          0.9844999999999999
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.65,
+        "fixed": false,
+        "shapes": [
+          {
+            "shape": "box",
+            "size": [
+              0.24,
+              0.18,
+              0.007
+            ],
+            "position": [
+              0.0,
+              0.0,
+              -0.039
+            ],
+            "color": [
+              0.82,
+              0.74,
+              0.59
+            ]
+          },
+          {
+            "shape": "box",
+            "size": [
+              0.007,
+              0.18,
+              0.085
+            ],
+            "position": [
+              -0.11649999999999999,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.82,
+              0.74,
+              0.59
+            ]
+          },
+          {
+            "shape": "box",
+            "size": [
+              0.007,
+              0.18,
+              0.085
+            ],
+            "position": [
+              0.11649999999999999,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.82,
+              0.74,
+              0.59
+            ]
+          },
+          {
+            "shape": "box",
+            "size": [
+              0.22599999999999998,
+              0.007,
+              0.085
+            ],
+            "position": [
+              0.0,
+              -0.0865,
+              0.0
+            ],
+            "color": [
+              0.82,
+              0.74,
+              0.59
+            ]
+          },
+          {
+            "shape": "box",
+            "size": [
+              0.22599999999999998,
+              0.007,
+              0.085
+            ],
+            "position": [
+              0.0,
+              0.0865,
+              0.0
+            ],
+            "color": [
+              0.82,
+              0.74,
+              0.59
+            ]
+          }
+        ]
+      },
+      {
+        "name": "red_cube",
+        "position": [
+          -0.0508708,
+          0.413179,
+          0.9694999999999999
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.09,
+        "fixed": false,
+        "shapes": [
+          {
+            "shape": "box",
+            "size": [
+              0.055,
+              0.055,
+              0.055
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.72,
+              0.025,
+              0.035
+            ]
+          }
+        ],
+        "role": "target"
+      },
+      {
+        "name": "blue_sphere",
+        "position": [
+          0.001725,
+          0.56,
+          0.972
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.075,
+        "fixed": false,
+        "shapes": [
+          {
+            "shape": "sphere",
+            "radius": 0.03,
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.025,
+              0.19,
+              0.8
+            ]
+          }
+        ],
+        "role": "target"
+      },
+      {
+        "name": "blue_cube",
+        "position": [
+          -0.3382422,
+          0.5756905,
+          0.968
+        ],
+        "orientation": [
+          0.9999999969881752,
+          0.0,
+          0.0,
+          7.761217376439175e-05
+        ],
+        "mass_kg": 0.08,
+        "fixed": false,
+        "shapes": [
+          {
+            "shape": "box",
+            "size": [
+              0.052,
+              0.052,
+              0.052
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.025,
+              0.19,
+              0.8
+            ]
+          }
+        ],
+        "role": "distractor"
+      },
+      {
+        "name": "yellow_cylinder",
+        "position": [
+          -0.1530347,
+          0.5954892,
+          0.972
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.075,
+        "fixed": false,
+        "shapes": [
+          {
+            "shape": "cylinder",
+            "radius": 0.026,
+            "height": 0.06,
+            "axis": "Z",
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.91,
+              0.58,
+              0.025
+            ]
+          }
+        ],
+        "role": "distractor"
+      },
+      {
+        "name": "green_cube",
+        "position": [
+          -0.33318,
+          0.3599999,
+          0.967
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.07,
+        "fixed": false,
+        "shapes": [
+          {
+            "shape": "box",
+            "size": [
+              0.05,
+              0.05,
+              0.05
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "color": [
+              0.035,
+              0.49,
+              0.19
+            ]
+          }
+        ],
+        "role": "distractor"
+      }
+    ],
+    "joints": [],
+    "dimensions": {
+      "red_cube_side_mm": 55.0,
+      "blue_sphere_diameter_mm": 60.0,
+      "basket_outer_mm": [
+        240.0,
+        180.0,
+        85.0
+      ],
+      "basket_inner_mm": [
+        226.0,
+        166.0,
+        78.0
+      ]
+    },
+    "limitations": [
+      "篮筐为有底、四面实体围壁的开口容器；无吸附或自动搬运。",
+      "篮筐为可移动刚体，可被接触推动或抓取；抓取分拣可用夹爪完成，不属于灵巧手独有能力。",
+      "目标颜色和形状均需正确；其余保留物体是干扰物。"
+    ],
+    "sources": [
+      "LOCAL_METRIC_PARAMETRIC_SORTING_WORKCELL"
+    ],
+    "required_hands": [
+      "right"
+    ],
+    "task_success": "NOT_TESTED",
+    "hardware_output": false,
+    "layout_version": "ergonomic_v4",
+    "layout": {
+      "table_top_z_m": 0.94,
+      "uniform_scale": 1.0,
+      "yaw_deg": 0,
+      "dimensions_apply_to_collision": true,
+      "home_joints_changed": false
+    },
+    "goal": {
+      "target_objects": [
+        "red_cube",
+        "blue_sphere"
+      ],
+      "receptacle": "basket",
+      "distractors": [
+        "blue_cube",
+        "yellow_cylinder",
+        "green_cube"
+      ],
+      "instruction": "Pick up the red cube and the blue sphere with the right hand and put both into the basket. Leave the other objects on the table.",
+      "completion": "Both targets fully inside the inner basket volume, released and settled; no distractors in basket.",
+      "automatic_success": "NOT_IMPLEMENTED_OPERATOR_LABEL_REQUIRES_REVIEW"
+    },
+    "baseline_id": "operator_baseline_20261021",
+    "config_file": "/home/dm/Project/chopsticks/configs/scenes/dex_tasks/s6_sorting.json",
+    "body_paths": {
+      "basket": "/World/Workcell/DexTask/basket",
+      "red_cube": "/World/Workcell/DexTask/red_cube",
+      "blue_sphere": "/World/Workcell/DexTask/blue_sphere",
+      "blue_cube": "/World/Workcell/DexTask/blue_cube",
+      "yellow_cylinder": "/World/Workcell/DexTask/yellow_cylinder",
+      "green_cube": "/World/Workcell/DexTask/green_cube"
+    },
+    "local_bounds_corners": {
+      "basket": [
+        [
+          -0.12,
+          -0.09,
+          -0.0425
+        ],
+        [
+          -0.12,
+          -0.09,
+          0.0425
+        ],
+        [
+          -0.12,
+          0.09,
+          -0.0425
+        ],
+        [
+          -0.12,
+          0.09,
+          0.0425
+        ],
+        [
+          0.12,
+          -0.09,
+          -0.0425
+        ],
+        [
+          0.12,
+          -0.09,
+          0.0425
+        ],
+        [
+          0.12,
+          0.09,
+          -0.0425
+        ],
+        [
+          0.12,
+          0.09,
+          0.0425
+        ]
+      ],
+      "red_cube": [
+        [
+          -0.0275,
+          -0.0275,
+          -0.0275
+        ],
+        [
+          -0.0275,
+          -0.0275,
+          0.0275
+        ],
+        [
+          -0.0275,
+          0.0275,
+          -0.0275
+        ],
+        [
+          -0.0275,
+          0.0275,
+          0.0275
+        ],
+        [
+          0.0275,
+          -0.0275,
+          -0.0275
+        ],
+        [
+          0.0275,
+          -0.0275,
+          0.0275
+        ],
+        [
+          0.0275,
+          0.0275,
+          -0.0275
+        ],
+        [
+          0.0275,
+          0.0275,
+          0.0275
+        ]
+      ],
+      "blue_sphere": [
+        [
+          -0.03,
+          -0.03,
+          -0.03
+        ],
+        [
+          -0.03,
+          -0.03,
+          0.03
+        ],
+        [
+          -0.03,
+          0.03,
+          -0.03
+        ],
+        [
+          -0.03,
+          0.03,
+          0.03
+        ],
+        [
+          0.03,
+          -0.03,
+          -0.03
+        ],
+        [
+          0.03,
+          -0.03,
+          0.03
+        ],
+        [
+          0.03,
+          0.03,
+          -0.03
+        ],
+        [
+          0.03,
+          0.03,
+          0.03
+        ]
+      ],
+      "blue_cube": [
+        [
+          -0.026,
+          -0.026,
+          -0.026
+        ],
+        [
+          -0.026,
+          -0.026,
+          0.026
+        ],
+        [
+          -0.026,
+          0.026,
+          -0.026
+        ],
+        [
+          -0.026,
+          0.026,
+          0.026
+        ],
+        [
+          0.026,
+          -0.026,
+          -0.026
+        ],
+        [
+          0.026,
+          -0.026,
+          0.026
+        ],
+        [
+          0.026,
+          0.026,
+          -0.026
+        ],
+        [
+          0.026,
+          0.026,
+          0.026
+        ]
+      ],
+      "yellow_cylinder": [
+        [
+          -0.026,
+          -0.026,
+          -0.03
+        ],
+        [
+          -0.026,
+          -0.026,
+          0.03
+        ],
+        [
+          -0.026,
+          0.026,
+          -0.03
+        ],
+        [
+          -0.026,
+          0.026,
+          0.03
+        ],
+        [
+          0.026,
+          -0.026,
+          -0.03
+        ],
+        [
+          0.026,
+          -0.026,
+          0.03
+        ],
+        [
+          0.026,
+          0.026,
+          -0.03
+        ],
+        [
+          0.026,
+          0.026,
+          0.03
+        ]
+      ],
+      "green_cube": [
+        [
+          -0.025,
+          -0.025,
+          -0.025
+        ],
+        [
+          -0.025,
+          -0.025,
+          0.025
+        ],
+        [
+          -0.025,
+          0.025,
+          -0.025
+        ],
+        [
+          -0.025,
+          0.025,
+          0.025
+        ],
+        [
+          0.025,
+          -0.025,
+          -0.025
+        ],
+        [
+          0.025,
+          -0.025,
+          0.025
+        ],
+        [
+          0.025,
+          0.025,
+          -0.025
+        ],
+        [
+          0.025,
+          0.025,
+          0.025
+        ]
+      ]
+    },
+    "physics": "PASSIVE_RIGID_BODIES_AND_JOINTS_NO_SCRIPTED_OBJECT_MOTION",
+    "contact_detection": {
+      "ccd": true,
+      "contact_offset_m": 0.004,
+      "rest_offset_m": 0.0,
+      "body_overrides": {}
+    },
+    "render_profile": {
+      "profile": "LAB_PBR_CAD_V2",
+      "geometry": "POMDAR_SYRINGE_DEXJOCO_TONGS_SCISSORBOT_BLADES; GRIPS_AND_OTHER_TOOLS_METRIC_PARAMETRIC_CAD",
+      "bevel_cut_inset_max_m": 0.001,
+      "small_render_details_max_m": 0.0015,
+      "contact_and_visual_policy": "same rigid parent; imported mesh collisions use convex decomposition; analytic primitives remain conservative"
+    }
+  },
+  "joints_native": [
+    "Joint1_L",
+    "Joint1_R",
+    "Joint2_L",
+    "Joint2_R",
+    "Joint3_L",
+    "Joint3_R",
+    "Joint4_L",
+    "Joint4_R",
+    "Joint5_L",
+    "Joint5_R",
+    "Joint6_L",
+    "Joint6_R",
+    "Joint7_L",
+    "Joint7_R",
+    "l_index_finger_mcp_flex",
+    "l_middle_finger_mcp_flex",
+    "l_pinky_mcp_flex",
+    "l_ring_finger_mcp_flex",
+    "l_thumb_cmc_flex",
+    "r_index_finger_mcp_flex",
+    "r_middle_finger_mcp_flex",
+    "r_pinky_mcp_flex",
+    "r_ring_finger_mcp_flex",
+    "r_thumb_cmc_flex",
+    "l_index_finger_mcp_abd",
+    "l_middle_finger_mcp_abd",
+    "l_pinky_mcp_abd",
+    "l_ring_finger_mcp_abd",
+    "l_thumb_cmc_abd",
+    "r_index_finger_mcp_abd",
+    "r_middle_finger_mcp_abd",
+    "r_pinky_mcp_abd",
+    "r_ring_finger_mcp_abd",
+    "r_thumb_cmc_abd",
+    "l_index_finger_pip",
+    "l_middle_finger_pip",
+    "l_pinky_pip",
+    "l_ring_finger_pip",
+    "l_thumb_mcp",
+    "r_index_finger_pip",
+    "r_middle_finger_pip",
+    "r_pinky_pip",
+    "r_ring_finger_pip",
+    "r_thumb_mcp",
+    "l_index_finger_dip",
+    "l_middle_finger_dip",
+    "l_pinky_dip",
+    "l_ring_finger_dip",
+    "l_thumb_ip",
+    "r_index_finger_dip",
+    "r_middle_finger_dip",
+    "r_pinky_dip",
+    "r_ring_finger_dip",
+    "r_thumb_ip"
+  ],
+  "canonical_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    18,
+    28,
+    38,
+    48,
+    14,
+    24,
+    34,
+    44,
+    15,
+    25,
+    35,
+    45,
+    17,
+    27,
+    37,
+    47,
+    16,
+    26,
+    36,
+    46,
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    23,
+    33,
+    43,
+    53,
+    19,
+    29,
+    39,
+    49,
+    20,
+    30,
+    40,
+    50,
+    22,
+    32,
+    42,
+    52,
+    21,
+    31,
+    41,
+    51
+  ],
+  "joints_canonical": [
+    "Joint1_L",
+    "Joint2_L",
+    "Joint3_L",
+    "Joint4_L",
+    "Joint5_L",
+    "Joint6_L",
+    "Joint7_L",
+    "l_thumb_cmc_flex",
+    "l_thumb_cmc_abd",
+    "l_thumb_mcp",
+    "l_thumb_ip",
+    "l_index_finger_mcp_flex",
+    "l_index_finger_mcp_abd",
+    "l_index_finger_pip",
+    "l_index_finger_dip",
+    "l_middle_finger_mcp_flex",
+    "l_middle_finger_mcp_abd",
+    "l_middle_finger_pip",
+    "l_middle_finger_dip",
+    "l_ring_finger_mcp_flex",
+    "l_ring_finger_mcp_abd",
+    "l_ring_finger_pip",
+    "l_ring_finger_dip",
+    "l_pinky_mcp_flex",
+    "l_pinky_mcp_abd",
+    "l_pinky_pip",
+    "l_pinky_dip",
+    "Joint1_R",
+    "Joint2_R",
+    "Joint3_R",
+    "Joint4_R",
+    "Joint5_R",
+    "Joint6_R",
+    "Joint7_R",
+    "r_thumb_cmc_flex",
+    "r_thumb_cmc_abd",
+    "r_thumb_mcp",
+    "r_thumb_ip",
+    "r_index_finger_mcp_flex",
+    "r_index_finger_mcp_abd",
+    "r_index_finger_pip",
+    "r_index_finger_dip",
+    "r_middle_finger_mcp_flex",
+    "r_middle_finger_mcp_abd",
+    "r_middle_finger_pip",
+    "r_middle_finger_dip",
+    "r_ring_finger_mcp_flex",
+    "r_ring_finger_mcp_abd",
+    "r_ring_finger_pip",
+    "r_ring_finger_dip",
+    "r_pinky_mcp_flex",
+    "r_pinky_mcp_abd",
+    "r_pinky_pip",
+    "r_pinky_dip"
+  ],
+  "joint_limits_canonical_rad": [
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.059499740600586,
+      2.059499740600586
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.5306997299194336,
+      0.7853999733924866
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -1.0471998453140259,
+      1.0471998453140259
+    ],
+    [
+      -1.5707999467849731,
+      1.5707999467849731
+    ],
+    [
+      -1.1869999170303345,
+      1.2910000085830688
+    ],
+    [
+      -1.4839998483657837,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.059499740600586,
+      2.059499740600586
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.5306997299194336,
+      0.7853999733924866
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -1.0471998453140259,
+      1.0471998453140259
+    ],
+    [
+      -1.5707999467849731,
+      1.5707999467849731
+    ],
+    [
+      -1.1869999170303345,
+      1.2910000085830688
+    ],
+    [
+      -1.4839998483657837,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ]
+  ],
+  "control_config": {
+    "schema": 1,
+    "scope": "SIMULATION_ONLY_UNCALIBRATED_MOUNTS",
+    "startup_profile": "operator_baseline_palms_down_20261022",
+    "source_reference": "logs/operator_baseline_20261021/live_scene.json",
+    "startup_description": "Shared simulation home: left arm mirrors the operator-captured right arm across the robot sagittal plane. Right arm, both hand shapes, camera poses and UI layout are retained. Tracking and recording always start OFF.",
+    "arm_positions_rad": {
+      "left": [
+        0.688230037689209,
+        -0.7258005738258362,
+        -1.0400440692901611,
+        -1.1388098001480103,
+        -1.0515276511583826,
+        0.35474327179064014,
+        -0.04406624298263009
+      ],
+      "right": [
+        -0.688230037689209,
+        -0.7258005738258362,
+        1.0400440692901611,
+        -1.1388098001480103,
+        -2.0900650024414062,
+        -0.35475796461105347,
+        -0.044058896601200104
+      ]
+    },
+    "tracker_rotation_base_from_w_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "gloves": {
+      "left": "WG1JA06260808052",
+      "right": "WG1KA06260808556"
+    },
+    "presentation_profile": "configs/teleop/operator_baseline_ui.json",
+    "hand_positions_rad": {
+      "left": [
+        -2.7383451062235054e-10,
+        5.175087580688853e-10,
+        -5.5828220518749916e-11,
+        2.8103908089605056e-11,
+        5.717636433755224e-12,
+        4.419808269373604e-11,
+        -1.902310947654584e-11,
+        8.255905507847938e-12,
+        -1.8809859919644012e-11,
+        6.696738996669893e-11,
+        -1.4141805781964223e-11,
+        -1.0206221853987021e-14,
+        -3.8948639452529576e-11,
+        2.6459936672273976e-11,
+        -6.37441271642003e-12,
+        -2.717399655988162e-12,
+        2.7038529401557376e-11,
+        1.2367527835177583e-10,
+        8.172045505572267e-12,
+        8.482901013573407e-12
+      ],
+      "right": [
+        0.2916333079338074,
+        0.014627757482230663,
+        0.07846783101558685,
+        0.5136984586715698,
+        0.2370244860649109,
+        -0.06397705525159836,
+        0.22359611093997955,
+        0.23069187998771667,
+        0.237370565533638,
+        -0.12120892852544785,
+        0.2753225564956665,
+        0.09145074337720871,
+        0.11288375407457352,
+        -0.24676360189914703,
+        0.3034482002258301,
+        0.17870357632637024,
+        0.09081979840993881,
+        -0.13427285850048065,
+        0.00010405905777588487,
+        0.43793219327926636
+      ]
+    },
+    "arm_mirror": {
+      "source_side": "right",
+      "target_side": "left",
+      "joint_signs": [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "robot_frame_reflection": "y=0",
+      "world_frame_reflection": "x=-0.35 m (current fixed base transform)",
+      "source_capture": "logs/operator_baseline_20261021/live_scene.json",
+      "verification": "logs/left_arm_mirror_20261022/kinematics.json",
+      "scope": "SIMULATION_ONLY",
+      "palm_correction": {
+        "reason": "Left hand palm normal is -mount Y, right is +mount Y; arm-only reflection inverted the left palm.",
+        "preserved": "Shoulder, elbow and hand mount position; right arm and both finger configurations.",
+        "left_wrist_roll_rad": 3.141592653589793,
+        "verification": "logs/operator_clip_ui_20261022/palm_kinematics.json"
+      }
+    },
+    "glove_binding": {
+      "path": "/home/dm/Project/chopsticks/configs/teleop/dual_glove_bindings.json",
+      "sha256": "44760b73ed9d42e96d33a3a1a5243a1294485aef22c4dd2fc25e7cf1e2f85edb",
+      "sdk_version": "2026.10.12",
+      "devices": {
+        "left": {
+          "serial": "WG1JA06260808052",
+          "side": "left",
+          "firmware": "1.0.0",
+          "identity_basis": "Existing reviewed binding; not connected in the 2026-10-20 right replacement test"
+        },
+        "right": {
+          "serial": "WG1KA06260808556",
+          "side": "right",
+          "firmware": "1.0.0",
+          "replaces": "WG1KA06260807538",
+          "identity_basis": "GET sn/hand_side/version and 60 second worn GET/SUB capture",
+          "evidence": "logs/implementation/new_right_glove_20261020_203539/capture_01/report.json"
+        }
+      }
+    },
+    "simulation_runtime": {
+      "physics_hz": 240,
+      "control_hz": 60,
+      "camera_hz": 30,
+      "camera_mode": "rgb",
+      "camera_backend": "tiled",
+      "rendering_mode": "performance",
+      "diagnostic_contact_hz": 30,
+      "privileged_hz": 30,
+      "solver_iterations": [
+        16,
+        4
+      ],
+      "viewport_hz": 30,
+      "viewport_resolution": [
+        960,
+        540
+      ],
+      "display_vsync": false,
+      "wrist_posture_bias": 0.04,
+      "tracker_protocol": "sat1",
+      "control_side": "right",
+      "glove_sides": [
+        "right"
+      ],
+      "ik_solver": "constrained_body_qp",
+      "arm_velocity_feedforward": true,
+      "arm_drive": {
+        "stiffness": 400.0,
+        "damping": 40.0,
+        "velocity_limit_sim": 2.4,
+        "velocity_source": "accepted_240Hz_position_segment_derivative"
+      }
+    },
+    "sat1_mapping": {
+      "schema": "sat1_sim.v1",
+      "scope": "SIMULATION_ONLY",
+      "protocol_version": 2,
+      "app_build": 3,
+      "udp_port": 9012,
+      "control_side_default": "right",
+      "glove_confidence_policy": "record",
+      "glove_min_confidence": 0.9,
+      "position_scale": 1.2,
+      "rotation_scale": 1.0,
+      "base_from_world_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "upper_reference": "relative_world_rotation_at_takeover_applied_to_robot_upper_link_orientation",
+      "mapping_ready": {
+        "left": true,
+        "right": true
+      },
+      "mapping_status": "RELATIVE_SIMULATION_MAPPING_SELECTED_PHYSICAL_AXES_NOT_VERIFIED",
+      "shoulder_links": {
+        "left": "Link2_L",
+        "right": "Link2_R"
+      },
+      "elbow_links": {
+        "left": "Link4_L",
+        "right": "Link4_R"
+      },
+      "upper_weight": 0.2,
+      "filter_tau_s": 0.04,
+      "max_joint_speed_rad_s": 2.0,
+      "ik_hz_sim": 60,
+      "physical_hardware_commands": false,
+      "upper_orientation_links": {
+        "left": "Link3_L",
+        "right": "Link3_R"
+      },
+      "max_joint_acceleration_rad_s2": 10.0,
+      "arm_velocity_feedforward": true,
+      "controller_revision": "adaptive_input_boundary_braking_qp_20261022",
+      "validation_status": "CAPTURED_GOAL_PHYSX_AB_PASS_LIVE_HUMAN_ACCEPTANCE_PENDING",
+      "validation_evidence": [
+        "logs/performance_follow_20261022/physx_ab_02/report.json",
+        "logs/performance_follow_20261022/regression_final.log",
+        "logs/performance_follow_20261022/sat1_rgb_integration/summary.json"
+      ],
+      "joint_reference_weight": 0.2,
+      "task_policy": "weighted_body",
+      "task_gain_per_s": 20.0,
+      "position_weight": 4.0,
+      "arm_drive_velocity_limit_rad_s": 2.4,
+      "boundary_braking": true,
+      "velocity_change_weight": 0.1,
+      "max_tracking_distance_m": 0.35,
+      "adaptive_pose_filter": {
+        "min_cutoff_hz": 3.0,
+        "position_beta": 6.0,
+        "rotation_beta": 1.5,
+        "derivative_cutoff_hz": 1.0
+      }
+    }
+  },
+  "canonical_order": "left_arm7,left_hand20,right_arm7,right_hand20",
+  "physics_hz": 240,
+  "camera_hz_sim": 30,
+  "units": "meters_radians_seconds",
+  "quaternion": "WXYZ",
+  "action": "absolute_joint_position_target_after_limits_and_slew_rate",
+  "auxiliary_action": "dq_target: actual implicit-drive velocity feedforward, rad/s; q_target remains the 54D learning action",
+  "input_control": "LOCAL_GUI_TOGGLES_1_2_ARMS_3_4_HANDS",
+  "active_semantics": "active=arm_tracker_gate; hand_active=per_hand_fresh_glove_and_enabled",
+  "timing": "control[k]: observation before step k, action applied during k -> k+1; camera.completed_step k aligns observation[k], NEVER action[k-1]",
+  "force_source": "SIMULATED_ACTUATOR_TORQUE_AND_CONTACT_IMPULSE_NOT_REAL_SENSOR",
+  "contact_log_hz_sim": 30,
+  "contact_sampling": "ONE_PHYSICS_SUBSTEP_AT_LOG_TIME_NOT_INTEGRATED_FORCE",
+  "privileged_hz_sim": 30,
+  "privileged_files": [
+    "privileged.jsonl",
+    "contacts.jsonl"
+  ],
+  "camera_arrays": "cameras/sample_*.npz (RGB uint8; optional depth_m float32, depth_valid bool)",
+  "camera_modalities": [
+    "rgb"
+  ],
+  "camera_index": "cameras/frames.jsonl",
+  "episode_boundary": "reset_id changes; never train across reset",
+  "task_success_verified": false,
+  "real_hardware_command_count": 0,
+  "provenance": {
+    "scene_metadata": {
+      "topology": {
+        "left_hand_colliders": 27,
+        "right_hand_colliders": 27,
+        "arm_colliders": 18,
+        "revolute_joints": 54,
+        "articulation_roots": 1,
+        "world_fixed_joints": 1,
+        "filtered_adjacent_pairs": 83
+      },
+      "self_collision": true,
+      "joint_neighbours_filtered": true,
+      "task": {
+        "schema": "dex_task.v3",
+        "task_id": "s6_sorting",
+        "title": "单手：红色方块与蓝色圆球入篮（含颜色/形状干扰物）",
+        "parameters": {
+          "center_xy": [
+            -0.25,
+            0.52
+          ],
+          "friction_static": 0.8,
+          "friction_dynamic": 0.6,
+          "restitution": 0.0,
+          "clearance_m": 0.002,
+          "table_top_z_m": 0.94,
+          "scale": 1.0,
+          "yaw_deg": 0,
+          "loose_body_xy_m": {
+            "basket": [
+              -0.553458,
+              0.447046
+            ],
+            "red_cube": [
+              -0.0508708,
+              0.413179
+            ],
+            "blue_sphere": [
+              0.001725,
+              0.56
+            ],
+            "blue_cube": [
+              -0.3382422,
+              0.5756905
+            ],
+            "yellow_cylinder": [
+              -0.1530347,
+              0.5954892
+            ],
+            "green_cube": [
+              -0.33318,
+              0.3599999
+            ]
+          },
+          "loose_body_yaw_deg": {
+            "blue_cube": 0.0088937
+          },
+          "excluded_bodies": [
+            "red_sphere",
+            "orange_cylinder"
+          ]
+        },
+        "bodies": [
+          {
+            "name": "basket",
+            "position": [
+              -0.553458,
+              0.447046,
+              0.9844999999999999
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mass_kg": 0.65,
+            "fixed": false,
+            "shapes": [
+              {
+                "shape": "box",
+                "size": [
+                  0.24,
+                  0.18,
+                  0.007
+                ],
+                "position": [
+                  0.0,
+                  0.0,
+                  -0.039
+                ],
+                "color": [
+                  0.82,
+                  0.74,
+                  0.59
+                ]
+              },
+              {
+                "shape": "box",
+                "size": [
+                  0.007,
+                  0.18,
+                  0.085
+                ],
+                "position": [
+                  -0.11649999999999999,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.82,
+                  0.74,
+                  0.59
+                ]
+              },
+              {
+                "shape": "box",
+                "size": [
+                  0.007,
+                  0.18,
+                  0.085
+                ],
+                "position": [
+                  0.11649999999999999,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.82,
+                  0.74,
+                  0.59
+                ]
+              },
+              {
+                "shape": "box",
+                "size": [
+                  0.22599999999999998,
+                  0.007,
+                  0.085
+                ],
+                "position": [
+                  0.0,
+                  -0.0865,
+                  0.0
+                ],
+                "color": [
+                  0.82,
+                  0.74,
+                  0.59
+                ]
+              },
+              {
+                "shape": "box",
+                "size": [
+                  0.22599999999999998,
+                  0.007,
+                  0.085
+                ],
+                "position": [
+                  0.0,
+                  0.0865,
+                  0.0
+                ],
+                "color": [
+                  0.82,
+                  0.74,
+                  0.59
+                ]
+              }
+            ]
+          },
+          {
+            "name": "red_cube",
+            "position": [
+              -0.0508708,
+              0.413179,
+              0.9694999999999999
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mass_kg": 0.09,
+            "fixed": false,
+            "shapes": [
+              {
+                "shape": "box",
+                "size": [
+                  0.055,
+                  0.055,
+                  0.055
+                ],
+                "position": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.72,
+                  0.025,
+                  0.035
+                ]
+              }
+            ],
+            "role": "target"
+          },
+          {
+            "name": "blue_sphere",
+            "position": [
+              0.001725,
+              0.56,
+              0.972
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mass_kg": 0.075,
+            "fixed": false,
+            "shapes": [
+              {
+                "shape": "sphere",
+                "radius": 0.03,
+                "position": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.025,
+                  0.19,
+                  0.8
+                ]
+              }
+            ],
+            "role": "target"
+          },
+          {
+            "name": "blue_cube",
+            "position": [
+              -0.3382422,
+              0.5756905,
+              0.968
+            ],
+            "orientation": [
+              0.9999999969881752,
+              0.0,
+              0.0,
+              7.761217376439175e-05
+            ],
+            "mass_kg": 0.08,
+            "fixed": false,
+            "shapes": [
+              {
+                "shape": "box",
+                "size": [
+                  0.052,
+                  0.052,
+                  0.052
+                ],
+                "position": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.025,
+                  0.19,
+                  0.8
+                ]
+              }
+            ],
+            "role": "distractor"
+          },
+          {
+            "name": "yellow_cylinder",
+            "position": [
+              -0.1530347,
+              0.5954892,
+              0.972
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mass_kg": 0.075,
+            "fixed": false,
+            "shapes": [
+              {
+                "shape": "cylinder",
+                "radius": 0.026,
+                "height": 0.06,
+                "axis": "Z",
+                "position": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.91,
+                  0.58,
+                  0.025
+                ]
+              }
+            ],
+            "role": "distractor"
+          },
+          {
+            "name": "green_cube",
+            "position": [
+              -0.33318,
+              0.3599999,
+              0.967
+            ],
+            "orientation": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mass_kg": 0.07,
+            "fixed": false,
+            "shapes": [
+              {
+                "shape": "box",
+                "size": [
+                  0.05,
+                  0.05,
+                  0.05
+                ],
+                "position": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "color": [
+                  0.035,
+                  0.49,
+                  0.19
+                ]
+              }
+            ],
+            "role": "distractor"
+          }
+        ],
+        "joints": [],
+        "dimensions": {
+          "red_cube_side_mm": 55.0,
+          "blue_sphere_diameter_mm": 60.0,
+          "basket_outer_mm": [
+            240.0,
+            180.0,
+            85.0
+          ],
+          "basket_inner_mm": [
+            226.0,
+            166.0,
+            78.0
+          ]
+        },
+        "limitations": [
+          "篮筐为有底、四面实体围壁的开口容器；无吸附或自动搬运。",
+          "篮筐为可移动刚体，可被接触推动或抓取；抓取分拣可用夹爪完成，不属于灵巧手独有能力。",
+          "目标颜色和形状均需正确；其余保留物体是干扰物。"
+        ],
+        "sources": [
+          "LOCAL_METRIC_PARAMETRIC_SORTING_WORKCELL"
+        ],
+        "required_hands": [
+          "right"
+        ],
+        "task_success": "NOT_TESTED",
+        "hardware_output": false,
+        "layout_version": "ergonomic_v4",
+        "layout": {
+          "table_top_z_m": 0.94,
+          "uniform_scale": 1.0,
+          "yaw_deg": 0,
+          "dimensions_apply_to_collision": true,
+          "home_joints_changed": false
+        },
+        "goal": {
+          "target_objects": [
+            "red_cube",
+            "blue_sphere"
+          ],
+          "receptacle": "basket",
+          "distractors": [
+            "blue_cube",
+            "yellow_cylinder",
+            "green_cube"
+          ],
+          "instruction": "Pick up the red cube and the blue sphere with the right hand and put both into the basket. Leave the other objects on the table.",
+          "completion": "Both targets fully inside the inner basket volume, released and settled; no distractors in basket.",
+          "automatic_success": "NOT_IMPLEMENTED_OPERATOR_LABEL_REQUIRES_REVIEW"
+        },
+        "baseline_id": "operator_baseline_20261021",
+        "config_file": "/home/dm/Project/chopsticks/configs/scenes/dex_tasks/s6_sorting.json",
+        "body_paths": {
+          "basket": "/World/Workcell/DexTask/basket",
+          "red_cube": "/World/Workcell/DexTask/red_cube",
+          "blue_sphere": "/World/Workcell/DexTask/blue_sphere",
+          "blue_cube": "/World/Workcell/DexTask/blue_cube",
+          "yellow_cylinder": "/World/Workcell/DexTask/yellow_cylinder",
+          "green_cube": "/World/Workcell/DexTask/green_cube"
+        },
+        "local_bounds_corners": {
+          "basket": [
+            [
+              -0.12,
+              -0.09,
+              -0.0425
+            ],
+            [
+              -0.12,
+              -0.09,
+              0.0425
+            ],
+            [
+              -0.12,
+              0.09,
+              -0.0425
+            ],
+            [
+              -0.12,
+              0.09,
+              0.0425
+            ],
+            [
+              0.12,
+              -0.09,
+              -0.0425
+            ],
+            [
+              0.12,
+              -0.09,
+              0.0425
+            ],
+            [
+              0.12,
+              0.09,
+              -0.0425
+            ],
+            [
+              0.12,
+              0.09,
+              0.0425
+            ]
+          ],
+          "red_cube": [
+            [
+              -0.0275,
+              -0.0275,
+              -0.0275
+            ],
+            [
+              -0.0275,
+              -0.0275,
+              0.0275
+            ],
+            [
+              -0.0275,
+              0.0275,
+              -0.0275
+            ],
+            [
+              -0.0275,
+              0.0275,
+              0.0275
+            ],
+            [
+              0.0275,
+              -0.0275,
+              -0.0275
+            ],
+            [
+              0.0275,
+              -0.0275,
+              0.0275
+            ],
+            [
+              0.0275,
+              0.0275,
+              -0.0275
+            ],
+            [
+              0.0275,
+              0.0275,
+              0.0275
+            ]
+          ],
+          "blue_sphere": [
+            [
+              -0.03,
+              -0.03,
+              -0.03
+            ],
+            [
+              -0.03,
+              -0.03,
+              0.03
+            ],
+            [
+              -0.03,
+              0.03,
+              -0.03
+            ],
+            [
+              -0.03,
+              0.03,
+              0.03
+            ],
+            [
+              0.03,
+              -0.03,
+              -0.03
+            ],
+            [
+              0.03,
+              -0.03,
+              0.03
+            ],
+            [
+              0.03,
+              0.03,
+              -0.03
+            ],
+            [
+              0.03,
+              0.03,
+              0.03
+            ]
+          ],
+          "blue_cube": [
+            [
+              -0.026,
+              -0.026,
+              -0.026
+            ],
+            [
+              -0.026,
+              -0.026,
+              0.026
+            ],
+            [
+              -0.026,
+              0.026,
+              -0.026
+            ],
+            [
+              -0.026,
+              0.026,
+              0.026
+            ],
+            [
+              0.026,
+              -0.026,
+              -0.026
+            ],
+            [
+              0.026,
+              -0.026,
+              0.026
+            ],
+            [
+              0.026,
+              0.026,
+              -0.026
+            ],
+            [
+              0.026,
+              0.026,
+              0.026
+            ]
+          ],
+          "yellow_cylinder": [
+            [
+              -0.026,
+              -0.026,
+              -0.03
+            ],
+            [
+              -0.026,
+              -0.026,
+              0.03
+            ],
+            [
+              -0.026,
+              0.026,
+              -0.03
+            ],
+            [
+              -0.026,
+              0.026,
+              0.03
+            ],
+            [
+              0.026,
+              -0.026,
+              -0.03
+            ],
+            [
+              0.026,
+              -0.026,
+              0.03
+            ],
+            [
+              0.026,
+              0.026,
+              -0.03
+            ],
+            [
+              0.026,
+              0.026,
+              0.03
+            ]
+          ],
+          "green_cube": [
+            [
+              -0.025,
+              -0.025,
+              -0.025
+            ],
+            [
+              -0.025,
+              -0.025,
+              0.025
+            ],
+            [
+              -0.025,
+              0.025,
+              -0.025
+            ],
+            [
+              -0.025,
+              0.025,
+              0.025
+            ],
+            [
+              0.025,
+              -0.025,
+              -0.025
+            ],
+            [
+              0.025,
+              -0.025,
+              0.025
+            ],
+            [
+              0.025,
+              0.025,
+              -0.025
+            ],
+            [
+              0.025,
+              0.025,
+              0.025
+            ]
+          ]
+        },
+        "physics": "PASSIVE_RIGID_BODIES_AND_JOINTS_NO_SCRIPTED_OBJECT_MOTION",
+        "contact_detection": {
+          "ccd": true,
+          "contact_offset_m": 0.004,
+          "rest_offset_m": 0.0,
+          "body_overrides": {}
+        },
+        "render_profile": {
+          "profile": "LAB_PBR_CAD_V2",
+          "geometry": "POMDAR_SYRINGE_DEXJOCO_TONGS_SCISSORBOT_BLADES; GRIPS_AND_OTHER_TOOLS_METRIC_PARAMETRIC_CAD",
+          "bevel_cut_inset_max_m": 0.001,
+          "small_render_details_max_m": 0.0015,
+          "contact_and_visual_policy": "same rigid parent; imported mesh collisions use convex decomposition; analytic primitives remain conservative"
+        }
+      },
+      "table_top_z_m": 0.94,
+      "removed_inherited_cross_finger_filters": [
+        [
+          "/World/Workcell/Tianji/Wuji_right/r_pinky_proximal",
+          "/World/Workcell/Tianji/Wuji_right/r_ring_finger_proximal_abd"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_right/r_pinky_proximal",
+          "/World/Workcell/Tianji/Wuji_right/r_ring_finger_proximal"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_right/r_pinky_proximal_abd",
+          "/World/Workcell/Tianji/Wuji_right/r_ring_finger_proximal_abd"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_right/r_pinky_middle",
+          "/World/Workcell/Tianji/Wuji_right/r_ring_finger_middle"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_left/l_pinky_proximal",
+          "/World/Workcell/Tianji/Wuji_left/l_ring_finger_proximal_abd"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_left/l_pinky_proximal",
+          "/World/Workcell/Tianji/Wuji_left/l_ring_finger_proximal"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_left/l_pinky_proximal_abd",
+          "/World/Workcell/Tianji/Wuji_left/l_ring_finger_proximal_abd"
+        ],
+        [
+          "/World/Workcell/Tianji/Wuji_left/l_pinky_middle",
+          "/World/Workcell/Tianji/Wuji_left/l_ring_finger_middle"
+        ]
+      ],
+      "filter_policy": "DIRECT_JOINT_NEIGHBOURS_PLUS_INHERITED_WITHIN_FINGER_HOUSING_EXCEPTIONS; CROSS_FINGER_ENABLED",
+      "collision_geometry": "HAND_MESH_HULL_ARM_HULL_WRIST5_7_SHRINKWRAP256_0_15MM_SKIN",
+      "wrist_collision_profile": {
+        "max_convex_hulls": 256,
+        "hull_vertex_limit": 128,
+        "voxel_resolution": 8000000,
+        "error_percentage": 0.01,
+        "min_thickness_m": 1e-05,
+        "shrink_wrap": true,
+        "rest_offset_m": 0.00015,
+        "contact_offset_m": 0.001
+      },
+      "articulation_solver_iterations": [
+        16,
+        4
+      ],
+      "hand_mounts": "18mm_ADAPTER_PROVISIONAL_NOT_MEASURED",
+      "adapter_visuals": {
+        "paths": [
+          "/World/Workcell/Tianji/Wuji_left/l_mount/CameraBracket/SteppedFlange",
+          "/World/Workcell/Tianji/Wuji_right/r_mount/CameraBracket/SteppedFlange"
+        ],
+        "thickness_m": 0.018,
+        "physics": "PROVISIONAL_CAMERA_FLANGE_COLLIDER_ON_EXISTING_MOUNT_BODY",
+        "dimensions_measured": false
+      },
+      "hand_motor_reflected_inertia_kg_m2": 0.001,
+      "actuator_calibration": "SIMULATION_STARTING_PARAMETERS_NOT_IDENTIFIED_ON_HARDWARE",
+      "object_initialization": "TABLETOP_PLUS_2MM_SETTLING_CLEARANCE_CAPSULE_HORIZONTAL; ORIGINAL_PREVIEW_AND_RL_CONFIG_UNCHANGED",
+      "cameras": {
+        "config": {
+          "schema": "dual_realsense_rgbd.v1",
+          "resolution": [
+            848,
+            480
+          ],
+          "rate_hz": 30,
+          "hardware_record_commit": "9612ab8d3e50ea1201ed684b85f59aeca0db89a5",
+          "mount_status": "SIMULATION_CANDIDATE_NOT_HAND_EYE_CALIBRATED",
+          "projection_status": "RECTIFIED_IDEAL_CENTERED_SQUARE_PIXEL_FROM_MEASURED_FX",
+          "intrinsics_source": {
+            "path": "/home/dm/tianji/realsense/results/acceptance_steps123_20261014_1113/01_queue50/tianji.events.jsonl",
+            "sha256": "51d4e071c1207f51425ef79960b4bcf6a032fca03a9b09a79c0aba5e74d080fa",
+            "date": "2026-10-14"
+          },
+          "streams": {
+            "global": {
+              "model": "D455",
+              "reference_serial": "262422300802",
+              "reference_color_K": [
+                425.96295166015625,
+                0.0,
+                428.23773193359375,
+                0.0,
+                424.9830017089844,
+                234.69248962402344,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "reference_color_D_not_applied": [
+                -0.05212617293000221,
+                0.05629323795437813,
+                -0.00026893321773968637,
+                9.434435924049467e-06,
+                -0.017693066969513893
+              ],
+              "depth_valid_range_m": [
+                0.6,
+                6.0
+              ],
+              "body_size_m": [
+                0.026,
+                0.124,
+                0.029
+              ],
+              "parent": "Link_Stand",
+              "eye_m": [
+                0.085,
+                -0.0115,
+                0.56701165929953
+              ],
+              "target_m": [
+                0.6149192642332049,
+                -0.0115,
+                -0.28103643685689594
+              ],
+              "up": [
+                0,
+                0,
+                1
+              ],
+              "mount_design": "CENTRAL_BASE_UPRIGHT_LOCKED_TILT_VIDEO6",
+              "mount_visible": false,
+              "base_top_in_parent_m": 0.2,
+              "pitch_down_deg": 58.0,
+              "mount_reference": "User video(6).mp4: central fixed base, upright, forward top, lockable pitch; geometry dimensions unmeasured"
+            },
+            "left_wrist": {
+              "model": "D405",
+              "reference_serial": "262422271869",
+              "reference_color_K": [
+                435.1689453125,
+                0.0,
+                424.1580810546875,
+                0.0,
+                434.353515625,
+                243.94961547851562,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "reference_color_D_not_applied": [
+                -0.05048852041363716,
+                0.051330648362636566,
+                0.0002910982584580779,
+                3.819220728473738e-05,
+                -0.016569703817367554
+              ],
+              "depth_valid_range_m": [
+                0.07,
+                0.5
+              ],
+              "body_size_m": [
+                0.023,
+                0.042,
+                0.042
+              ],
+              "parent": "l_mount",
+              "eye_m": [
+                0,
+                -0.085,
+                0.032
+              ],
+              "target_m": [
+                0.015,
+                -0.01,
+                -0.13
+              ],
+              "up": [
+                0,
+                -1,
+                0
+              ],
+              "palm_sign": -1,
+              "physical_side_verified": false,
+              "intrinsics_date": "2026-10-14"
+            },
+            "right_wrist": {
+              "model": "D405",
+              "reference_serial": "335122270658",
+              "reference_color_K": [
+                436.14251708984375,
+                0.0,
+                425.96807861328125,
+                0.0,
+                435.647705078125,
+                237.69268798828125,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "reference_color_D_not_applied": [
+                -0.0517464317381382,
+                0.06302157044410706,
+                -0.0005329131381586194,
+                0.0006362480926327407,
+                -0.021984826773405075
+              ],
+              "depth_valid_range_m": [
+                0.07,
+                0.5
+              ],
+              "body_size_m": [
+                0.023,
+                0.042,
+                0.042
+              ],
+              "parent": "r_mount",
+              "eye_m": [
+                0,
+                0.085,
+                0.032
+              ],
+              "target_m": [
+                0.015,
+                0.01,
+                -0.13
+              ],
+              "up": [
+                0,
+                1,
+                0
+              ],
+              "palm_sign": 1,
+              "physical_side_verified": true,
+              "intrinsics_date": "2026-09-05"
+            }
+          },
+          "mount_design": "USER_VIDEO_STEPPED_FLANGE_SHORT_FORK_LOCKED_TILT_V2",
+          "global_mount_status": "USER_VIDEO6_STRUCTURE_SIMULATION_DIMENSIONS_NOT_SURVEYED",
+          "default_capture_modalities": [
+            "rgb"
+          ],
+          "optional_diagnostic_mode": "--camera-mode rgbd",
+          "render_backend": "tiled",
+          "record_resolution_and_rate_note": "848x480 RGB, 30 simulated Hz. Wall-clock rate is measured, not assumed."
+        },
+        "streams": {
+          "global": {
+            "model": "D455",
+            "reference_serial": "262422300802",
+            "reference_color_K": [
+              425.96295166015625,
+              0.0,
+              428.23773193359375,
+              0.0,
+              424.9830017089844,
+              234.69248962402344,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "reference_color_D_not_applied": [
+              -0.05212617293000221,
+              0.05629323795437813,
+              -0.00026893321773968637,
+              9.434435924049467e-06,
+              -0.017693066969513893
+            ],
+            "depth_valid_range_m": [
+              0.6,
+              6.0
+            ],
+            "body_size_m": [
+              0.026,
+              0.124,
+              0.029
+            ],
+            "parent": "Link_Stand",
+            "eye_m": [
+              0.085,
+              -0.0115,
+              0.56701165929953
+            ],
+            "target_m": [
+              0.6149192642332049,
+              -0.0115,
+              -0.28103643685689594
+            ],
+            "up": [
+              0,
+              0,
+              1
+            ],
+            "mount_design": "CENTRAL_BASE_UPRIGHT_LOCKED_TILT_VIDEO6",
+            "mount_visible": false,
+            "base_top_in_parent_m": 0.2,
+            "pitch_down_deg": 58.0,
+            "mount_reference": "User video(6).mp4: central fixed base, upright, forward top, lockable pitch; geometry dimensions unmeasured",
+            "prim_path": "/World/Workcell/Tianji/Link_Stand/HeadD455/Camera",
+            "parent_body": "Link_Stand",
+            "parent_to_optical_wxyz": [
+              0.08500000000000005,
+              -0.011499999999999998,
+              0.56701165929953,
+              0.19490504344652934,
+              -0.6797146636928665,
+              0.6797146636928666,
+              -0.19490504344652937
+            ],
+            "render_K": [
+              425.96295166015625,
+              0,
+              424.0,
+              0,
+              425.96295166015625,
+              240.0,
+              0,
+              0,
+              1
+            ],
+            "output_D": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "width": 848,
+            "height": 480,
+            "collision_envelope": true
+          },
+          "left_wrist": {
+            "model": "D405",
+            "reference_serial": "262422271869",
+            "reference_color_K": [
+              435.1689453125,
+              0.0,
+              424.1580810546875,
+              0.0,
+              434.353515625,
+              243.94961547851562,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "reference_color_D_not_applied": [
+              -0.05048852041363716,
+              0.051330648362636566,
+              0.0002910982584580779,
+              3.819220728473738e-05,
+              -0.016569703817367554
+            ],
+            "depth_valid_range_m": [
+              0.07,
+              0.5
+            ],
+            "body_size_m": [
+              0.023,
+              0.042,
+              0.042
+            ],
+            "parent": "l_mount",
+            "eye_m": [
+              0,
+              -0.085,
+              0.032
+            ],
+            "target_m": [
+              0.015,
+              -0.01,
+              -0.13
+            ],
+            "up": [
+              0,
+              -1,
+              0
+            ],
+            "palm_sign": -1,
+            "physical_side_verified": false,
+            "intrinsics_date": "2026-10-14",
+            "prim_path": "/World/Workcell/Tianji/Wuji_left/l_mount/D405/Camera",
+            "parent_body": "l_mount",
+            "parent_to_optical_wxyz": [
+              -4.336808689942018e-19,
+              -0.085,
+              0.03200000000000001,
+              0.045076119424915774,
+              -0.009889713323226048,
+              0.975726583171007,
+              0.21407468771764496
+            ],
+            "render_K": [
+              435.1689453125,
+              0,
+              424.0,
+              0,
+              435.1689453125,
+              240.0,
+              0,
+              0,
+              1
+            ],
+            "output_D": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "width": 848,
+            "height": 480,
+            "collision_envelope": true
+          },
+          "right_wrist": {
+            "model": "D405",
+            "reference_serial": "335122270658",
+            "reference_color_K": [
+              436.14251708984375,
+              0.0,
+              425.96807861328125,
+              0.0,
+              435.647705078125,
+              237.69268798828125,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "reference_color_D_not_applied": [
+              -0.0517464317381382,
+              0.06302157044410706,
+              -0.0005329131381586194,
+              0.0006362480926327407,
+              -0.021984826773405075
+            ],
+            "depth_valid_range_m": [
+              0.07,
+              0.5
+            ],
+            "body_size_m": [
+              0.023,
+              0.042,
+              0.042
+            ],
+            "parent": "r_mount",
+            "eye_m": [
+              0,
+              0.085,
+              0.032
+            ],
+            "target_m": [
+              0.015,
+              0.01,
+              -0.13
+            ],
+            "up": [
+              0,
+              1,
+              0
+            ],
+            "palm_sign": 1,
+            "physical_side_verified": true,
+            "intrinsics_date": "2026-09-05",
+            "prim_path": "/World/Workcell/Tianji/Wuji_right/r_mount/D405/Camera",
+            "parent_body": "r_mount",
+            "parent_to_optical_wxyz": [
+              -4.336808689942018e-19,
+              0.085,
+              0.03200000000000001,
+              0.21407468771764498,
+              0.9757265831710071,
+              -0.009889713323226048,
+              0.04507611942491587
+            ],
+            "render_K": [
+              436.14251708984375,
+              0,
+              424.0,
+              0,
+              436.14251708984375,
+              240.0,
+              0,
+              0,
+              1
+            ],
+            "output_D": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "width": 848,
+            "height": 480,
+            "collision_envelope": true
+          }
+        },
+        "mount_calibrated": false,
+        "depth_model": "IDEAL_RGB_ALIGNED_OPTICAL_Z_WITH_RANGE_MASK_NOT_STEREO",
+        "mass_model": "EXISTING_MOUNT_INERTIA_UNCHANGED_CAMERA_PAYLOAD_NOT_IDENTIFIED",
+        "active_modalities": [
+          "rgb"
+        ],
+        "render_backend": "tiled"
+      },
+      "physics_hz": 240,
+      "robot_output": "ISAAC_ARTICULATION_ONLY",
+      "real_hardware_command_count": 0,
+      "left_asset": "/home/dm/Project/chopsticks/assets/generated/dual_teleop/left_with_mount/wujihand2_beta2.usd",
+      "right_asset": "/home/dm/Project/chopsticks/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd"
+    },
+    "loaded_usd_layers": [
+      {
+        "path": "/home/dm/Project/chopsticks/assets/generated/dual_teleop/left_with_mount/wujihand2_beta2.usd",
+        "bytes": 1474,
+        "sha256": "7d13386f6f2ce28300bc4c210dd3b45c8045a4a91c79b4ad7235f895472cbc94"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/usd/generated/d405_visual.usd",
+        "bytes": 398965,
+        "sha256": "24f7b2419fa8adaedf4b3cbf87524f1e946593506aa9d31c6268b04177a80979"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_physics.usd",
+        "bytes": 5442,
+        "sha256": "c779e1035cc66972aea71d1fdf58af78e2ba1c00d862678011499baceeb6bd65"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_robot.usd",
+        "bytes": 2314,
+        "sha256": "fc2a98aedb1452271d0a2272c49b62ef5583e92326afc02ff9889b925c151942"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_sensor.usd",
+        "bytes": 681,
+        "sha256": "fc2b69afc1ca146c97574434b7da833679daa684911d466a57f6d18818a7f5d8"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_base.usd",
+        "bytes": 42395092,
+        "sha256": "540348658ad343103ca28fddb908b240345affb23a29d3b2b71f8767839355d2"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/usd/generated/tianji_fx_lite_dual_5kg_no_ee_visual.usd",
+        "bytes": 2168,
+        "sha256": "0491c59c37cc8e9edc03d59ad5e40a1030c664246da16c9a66c8df4a94fb2dff"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd",
+        "bytes": 1475,
+        "sha256": "d77125ac82069c2b6003e86b5c53d523da634d969df13d71a11a5713a1839734"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/generated/dual_teleop/left_with_mount/configuration/wujihand2_beta2_base.usd",
+        "bytes": 8314739,
+        "sha256": "1236a1c1615fb4f799ccc3b85752238ea30da760c3b140b064681ad1fef63edf"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/generated/dual_teleop/left_with_mount/configuration/wujihand2_beta2_physics.usd",
+        "bytes": 14326,
+        "sha256": "8538f804a262bfecf6b82ad32bace575e535c856de799de5e7b5211658689be2"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/generated/dual_teleop/left_with_mount/configuration/wujihand2_beta2_sensor.usd",
+        "bytes": 666,
+        "sha256": "033665c8f282d7bfcc301e80ec02b333c4c4cb9d4f7239fb06fcf28ae5af2ffd"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/generated/dual_teleop/left_with_mount/configuration/wujihand2_beta2_robot.usd",
+        "bytes": 2654,
+        "sha256": "acc26b3a378a1fa1b1fdac04917dc407d0abc7da26d4d94c2c8e6d2c3f05937c"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_physics.usd",
+        "bytes": 14323,
+        "sha256": "55a32fc5fa3c30577fb3a2057084415b0a70d077f6da462565adfdf38f0e8159"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_base.usd",
+        "bytes": 8188448,
+        "sha256": "9536e428c60cb26accc7c601385aaa4bcbb719504d4582c8d7c4a0f71dc75d1f"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_robot.usd",
+        "bytes": 2657,
+        "sha256": "6baec8af4bcfc9e8b122ea5db299d8747c7b83a8ad83734262eeb8d6a8bba51c"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/configuration/wujihand2_beta2_sensor.usd",
+        "bytes": 667,
+        "sha256": "fc86bb0469e9c3b9f61b2ba9f6786787981460681fa921f6703f9e539e8cb18b"
+      }
+    ],
+    "builder_files": [
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/__init__.py",
+        "bytes": 81,
+        "sha256": "25d8b9d7fd40f11b0232ce4b6766d2bf53fd2dd3bde4016bac76e93deec199de"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/audit.py",
+        "bytes": 4364,
+        "sha256": "d1782c71e9f1b28e5f33198fa1ce8b535e3b768a27adfeb423c7f6127a5b1664"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/build.py",
+        "bytes": 8914,
+        "sha256": "7b8dacd35b61527f178cc5cade94df0458627f4d5a0d76ead6dfa023085abf84"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/camera_writer.py",
+        "bytes": 5427,
+        "sha256": "c3a8fce4b8849d4b599dfb991e1f8611e30734627c2fc3a96b6b8ecb487b5f09"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/catalog.py",
+        "bytes": 21804,
+        "sha256": "d08e14c6028fe2e94834942142a3bcfb32aa0efc0a99bf6d5734804e14aaecf1"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/clip_library.py",
+        "bytes": 6981,
+        "sha256": "0ee514e7d279f2a4d939bd322f69e4a29f16509fd647680c2060edd27465e03c"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/collection.py",
+        "bytes": 14764,
+        "sha256": "98de62aa06c982d3239ebe0b186f462c439f7879dc57d0dcc592e2702271e893"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/collection_records.py",
+        "bytes": 6892,
+        "sha256": "1891541af70af257dfa57f3e9aa7f525ae9942f939ee97f41fb352da600af8e4"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/container_check.py",
+        "bytes": 1394,
+        "sha256": "a39e207b19dbcf5c7c01f58be2730107bcfe6e4722b18d4b41ce3c589c9e00f4"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/dataset.py",
+        "bytes": 8681,
+        "sha256": "2693ee3a43cf6cc8338a0ae747cf039d5520756dae76d93bfdb9fa1b952fecf0"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/json_writer.py",
+        "bytes": 2498,
+        "sha256": "2bcd0172502290a477689b9590cb98786d0493650f705ecc855fa1a4f3a69349"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/layout.py",
+        "bytes": 3878,
+        "sha256": "782b98467efdf7adf665e19d4fa40fd1ba9d284a82626f0eed4b34737b0adfda"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/recording.py",
+        "bytes": 10154,
+        "sha256": "75de2c5b673299dda25d81a64ac55e9089db57ceb0cb9ea5cd415b8141f76453"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/replay.py",
+        "bytes": 12055,
+        "sha256": "c589e3a7ac7e579e89a7128a46fef0b2468910dafba59a37e63cd5be078a45ff"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/scene_state.py",
+        "bytes": 6886,
+        "sha256": "381af0e612cbe0b6a1c4fd0c5097489aefe530248b84085a866ee90b9b95f07b"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/scissors_runtime.py",
+        "bytes": 11836,
+        "sha256": "4af353f45f59f346bcd29e20cf19c991baa0dff7b2a47b73dde789085fee8df1"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/scissors_task.py",
+        "bytes": 8316,
+        "sha256": "e46bc3a53d2b6c22a75c78b4951698a5b0c10c5508f7dac71e92f68a1ef59f6a"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/startup.py",
+        "bytes": 446,
+        "sha256": "c0909ec814deb7cb4956b1ef351352372ef6636963317d0b98dbc0a03d3ac455"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/visuals.py",
+        "bytes": 15183,
+        "sha256": "69e29ebb51d410a67a2c936a57ca1b90e55d9ffcac5869548c8a21d224337db0"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/workflow.py",
+        "bytes": 10700,
+        "sha256": "5ba342c740a16d8ee5252d8d970aafa1f49e8eda6156d52eaf4aefe394336108"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dex_tasks/workflow_test.py",
+        "bytes": 15868,
+        "sha256": "34a49594d594a2cd101ca161cb40abf3e0b857b47b1752f26ff4b9fdcb16d3eb"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/__init__.py",
+        "bytes": 73,
+        "sha256": "b343a3c767e477be22547c3ab21bd655bb5d97d46569f44e0e0b9965e5f19bdf"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/cameras.py",
+        "bytes": 36126,
+        "sha256": "227aeb4f07bfb6762828b85c08c68f30c3413e01232388a750d9fe5f917e6a8d"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/constrained_ik.py",
+        "bytes": 34910,
+        "sha256": "31b881c1528c8eefd0292403b6d16e4fa184c0106383de4ee97bd2d9f6d4ce52"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/diagnostics.py",
+        "bytes": 3345,
+        "sha256": "0965b05880567cc96c1f77127715884ad11505fad456e80723630d0d893a2128"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/glove_config.py",
+        "bytes": 2301,
+        "sha256": "fdf11c843485e2c6270dab60639e7ecd676fa1948ad0ede635d09042d52f15ce"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/input.py",
+        "bytes": 13845,
+        "sha256": "5bbecdfc72093f0e0ab85c758a4fa10bb90b43172722ada859899c82224d6b08"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/mounts.py",
+        "bytes": 11327,
+        "sha256": "ade893b2bed98ce95c8a36c6f469ecbcbaf0119ed67f50ddf6f6edb7a312b230"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/operator_panel.py",
+        "bytes": 22208,
+        "sha256": "5b0eed1322efb158cbdbed398d1d60f64596f5e6da948e4d7bda26c5d1992fd5"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/operator_settings.py",
+        "bytes": 5082,
+        "sha256": "2fcdf8867f705375c4793ee19046ee0aaf97a65bf9fe5f74c83a0706914b9795"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/performance.py",
+        "bytes": 2997,
+        "sha256": "7ca861d22a74938b9d4324a6eedf57b28733514ed4bca044bf24e8b10675eab9"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/pose_filter.py",
+        "bytes": 2288,
+        "sha256": "8d6d05c37c5b8752e5425b4580b1cd38aa0872137b8b0c74a826d0f1086456da"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/presentation.py",
+        "bytes": 6281,
+        "sha256": "7c23d2456e76861a57784d6d6f31eeb128af424a4764ff967bf763bf1f541aca"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/reset.py",
+        "bytes": 2901,
+        "sha256": "d6523657d8481b09e4363c831caea47f6b1af9261321055aa20635dfc2091cac"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/review_writer.py",
+        "bytes": 2229,
+        "sha256": "8433b0a8e18fd11934787430983ba80e9a82e67096c8683c36d8c3d0c4245be5"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/sat1_adapter.py",
+        "bytes": 7744,
+        "sha256": "4fb3bcab2482bdf88493c201b83c8a64d3a57cffcc696cb2357a0a3981a6ac87"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/sat1_coordinator.py",
+        "bytes": 29776,
+        "sha256": "4cc8b67c93e136bad77a47343ee81afdc51e0d74b537a5a9a79cdcf2e811b02f"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/sat1_protocol.py",
+        "bytes": 17964,
+        "sha256": "80c14db9e9765595daf79d6f3390b787412629bf7f01ee265f6aafe9bddf621f"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/scene.py",
+        "bytes": 16503,
+        "sha256": "a0f0e82a6d3abc54f0c929d9ef2360fd3c486cafa4eb4431c0e53931a58590eb"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/session.py",
+        "bytes": 4514,
+        "sha256": "31270677ace77274b74c2c365aaa1c984face66a726e9270d4c10361a922394a"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/synthetic.py",
+        "bytes": 1826,
+        "sha256": "0f80c8279d8df3262cc48836646f920865a43ed25d8688a46ed5424bc6626c1e"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/tiled_readback.py",
+        "bytes": 1542,
+        "sha256": "4a32a5d9271bc14139004f9c1abe6d86c77201ff668ca6c0ce9085002069b680"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/wrist_ik.py",
+        "bytes": 1636,
+        "sha256": "e308a111cb8b728767b1eae022257faca2408531d9ef029a8b2c0a42287da9c4"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/source/chopsticks_lab/chopsticks_lab/dual_teleop/wrist_limits.py",
+        "bytes": 2302,
+        "sha256": "a597db16492e2b7e00776c8a1814cc82ab27304ce52b6d05480c08a84c261fd3"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/scripts/teleop/dual_sim.py",
+        "bytes": 104456,
+        "sha256": "76fa72d51651b03fc75d4cbfb9522a84117fe619f89b9aae40538cd8d40bf7b6"
+      },
+      {
+        "path": "/home/dm/Project/chopsticks/assets/source/dex_task_references/manifest.json",
+        "bytes": 11627,
+        "sha256": "032767f5d52e4c1278239516df9c03bf26e430f9ec588431b55eee5e20a92a90"
+      }
+    ],
+    "physics_scenes": [
+      {
+        "path": "/physicsScene",
+        "attributes": {
+          "physics:gravityDirection": "(0, 0, -1)",
+          "physics:gravityMagnitude": "9.8100004196167",
+          "physxScene:bounceThreshold": "0.5",
+          "physxScene:broadphaseType": "MBP",
+          "physxScene:collisionSystem": "PCM",
+          "physxScene:enableCCD": "True",
+          "physxScene:enableEnhancedDeterminism": "False",
+          "physxScene:enableExternalForcesEveryIteration": "False",
+          "physxScene:enableGPUDynamics": "False",
+          "physxScene:enableResidualReporting": "False",
+          "physxScene:enableSceneQuerySupport": "True",
+          "physxScene:enableStabilization": "False",
+          "physxScene:frictionCorrelationDistance": "0.02500000037252903",
+          "physxScene:frictionOffsetThreshold": "0.03999999910593033",
+          "physxScene:frictionType": "patch",
+          "physxScene:gpuCollisionStackSize": "67108864",
+          "physxScene:gpuFoundLostAggregatePairsCapacity": "33554432",
+          "physxScene:gpuFoundLostPairsCapacity": "2097152",
+          "physxScene:gpuHeapCapacity": "67108864",
+          "physxScene:gpuMaxDeformableSurfaceContacts": "1048576",
+          "physxScene:gpuMaxNumPartitions": "8",
+          "physxScene:gpuMaxParticleContacts": "1048576",
+          "physxScene:gpuMaxRigidContactCount": "8388608",
+          "physxScene:gpuMaxRigidPatchCount": "163840",
+          "physxScene:gpuMaxSoftBodyContacts": "1048576",
+          "physxScene:gpuTempBufferCapacity": "16777216",
+          "physxScene:gpuTotalAggregatePairsCapacity": "2097152",
+          "physxScene:invertCollisionGroupFilter": "False",
+          "physxScene:maxBiasCoefficient": "inf",
+          "physxScene:maxPositionIterationCount": "255",
+          "physxScene:maxVelocityIterationCount": "255",
+          "physxScene:minPositionIterationCount": "1",
+          "physxScene:minVelocityIterationCount": "0",
+          "physxScene:reportKinematicKinematicPairs": "False",
+          "physxScene:reportKinematicStaticPairs": "False",
+          "physxScene:solveArticulationContactLast": "False",
+          "physxScene:solverType": "TGS",
+          "physxScene:timeStepsPerSecond": "240",
+          "physxScene:updateType": "Synchronous"
+        }
+      }
+    ],
+    "scope": "loaded USD layers and runtime builders; external textures/meshes tracked by asset manifests; not a portable full-scene archive"
+  },
+  "provenance_capture": "SESSION_START",
+  "collection": {
+    "schema": "s6_scene_spec.v1",
+    "profile": "B",
+    "seed": 43661722,
+    "sampler_version": 2,
+    "objects": {
+      "basket": [
+        -0.553458,
+        0.447046,
+        0.9844999999999999,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "red_cube": [
+        -0.1445917429540587,
+        0.5819966669202866,
+        0.9694999999999999,
+        0.9673521543377444,
+        0.0,
+        0.0,
+        -0.2534360067119997
+      ],
+      "blue_sphere": [
+        -0.06347917917968877,
+        0.4051323572778578,
+        0.972,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blue_cube": [
+        -0.3262584654490981,
+        0.3527169581817241,
+        0.968,
+        0.9974450189582209,
+        0.0,
+        0.0,
+        -0.07143832413651918
+      ],
+      "yellow_cylinder": [
+        -0.0038002092120184615,
+        0.5653904953685706,
+        0.972,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "green_cube": [
+        -0.3492084717885782,
+        0.5636376167410428,
+        0.967,
+        0.9838335299948733,
+        0.0,
+        0.0,
+        -0.17908541330277794
+      ]
+    },
+    "light_scales": {
+      "/World/DualLight": 1.0,
+      "/World/DexPresentation/Key": 1.0,
+      "/World/DexPresentation/Fill": 1.0,
+      "/World/DexPresentation/Rim": 1.0
+    },
+    "signature": "321b1c9c39c7b8858b79f4f2b942ca8f140bd640009aca5e7364212a2b07cd69",
+    "case_id": "0235",
+    "split": "train",
+    "campaign": "/home/dm/Project/chopsticks/logs/collection_campaigns/s6_sorting/operator_baseline_20261021",
+    "candidate_attempt": 0
+  },
+  "replay_initial_state": "episode_initial_state.json",
+  "trajectory_writer": {
+    "written": 37686,
+    "dropped": 0,
+    "peak_queue": 14,
+    "error": null,
+    "worker_encode_write_s": 2.8898053370921843,
+    "finished": true
+  },
+  "control_steps": 13576,
+  "closed_utc": "2026-10-26T02:25:44.767146+00:00",
+  "sha256": {
+    "control.jsonl": "fe2f751c21eeaf30a1a4071c6397c45a2fdba60221f1472785a9ef16b27e850d",
+    "privileged.jsonl": "d86a045e277dfb9762d5b3408794bc590f3edca5dfed4b2d9882ca1b8204da5a",
+    "contacts.jsonl": "23ebdcdd73248ac6e1e6ea5d5a5e02426b95de95fb53e006ec594ae26eda9800",
+    "annotations.jsonl": "1ef7d30042877a0bb10f5faa690d632e21f82d9a53c914d9b1cca1a9c5d3e12f",
+    "inputs.jsonl": "a31512542e1563531c0b3a8bd93aae132cf6aa24bf744f4b7b8997e000884c19",
+    "cameras/frames.jsonl": "7179bda332aa547f93dc00f73a83d1507cd97709612f63024fba6e22bdec311b",
+    "cameras/rig.json": "5a2780697d731bf39d48780a38a68e8efd8c2985baa27b366d23019b19422730",
+    "scene_spec.json": "a1f00ecc958cb6a28bfd4a7aa10a95cd9352301b4576750eb43f86bd67c5f0e0",
+    "replay_contract.json": "f99c3cb5f4fe442337810a92f80ae626b9d7ccfe848f1417195132d825d2e25c",
+    "episode_initial_state.json": "b37ce9a04e04bcab21f1cb75083c9ad89afae77b278f3dd63d14415f2e6db9aa",
+    "cameras/writer_summary.json": "6b48545f59a55122d4cce9aac7594c863275c7e21a9a32046ab40f2b557f4401"
+  },
+  "camera_writer": {
+    "mode": "BOUNDED_ASYNC_LOSSLESS_NPZ_LEVEL1",
+    "written": 1697,
+    "encoder_workers": 2,
+    "capacity_includes_inflight": true,
+    "dropped_steps": [],
+    "peak_queue": 1,
+    "capacity": 16,
+    "worker_write_seconds": 38.14046393200442,
+    "worker_max_write_ms": 61.97805300053005,
+    "worker_mean_write_ms": 22.47522918798139,
+    "raw_bytes_written": 6216721920,
+    "max_queue_age_s": 0.0002928969997810782,
+    "error": null,
+    "finished": true
+  }
+}

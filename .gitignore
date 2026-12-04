@@ -1,0 +1,9 @@
+S6_Reproduction/data/
+S6_Reproduction/model/checkpoints/
+S6_Reproduction/model/cache/
+S6_Reproduction/runs/
+S6_Reproduction/scene/runs/
+.venv/
+__pycache__/
+*.pyc
+.downloads/

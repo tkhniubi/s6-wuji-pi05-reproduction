@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "scope": "SIMULATION_ONLY_UNCALIBRATED_MOUNTS",
+  "startup_profile": "operator_baseline_palms_down_20261022",
+  "source_reference": "logs/operator_baseline_20261021/live_scene.json",
+  "startup_description": "Shared simulation home: left arm mirrors the operator-captured right arm across the robot sagittal plane. Right arm, both hand shapes, camera poses and UI layout are retained. Tracking and recording always start OFF.",
+  "arm_positions_rad": {
+    "left": [
+      0.688230037689209,
+      -0.7258005738258362,
+      -1.0400440692901611,
+      -1.1388098001480103,
+      -1.0515276511583826,
+      0.35474327179064014,
+      -0.04406624298263009
+    ],
+    "right": [
+      -0.688230037689209,
+      -0.7258005738258362,
+      1.0400440692901611,
+      -1.1388098001480103,
+      -2.0900650024414062,
+      -0.35475796461105347,
+      -0.044058896601200104
+    ]
+  },
+  "tracker_rotation_base_from_w_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "gloves": "REDACTED_FOR_PORTABLE_SCENE",
+  "presentation_profile": "configs/teleop/operator_baseline_ui.json",
+  "hand_positions_rad": {
+    "left": [
+      -2.7383451062235054e-10,
+      5.175087580688853e-10,
+      -5.5828220518749916e-11,
+      2.8103908089605056e-11,
+      5.717636433755224e-12,
+      4.419808269373604e-11,
+      -1.902310947654584e-11,
+      8.255905507847938e-12,
+      -1.8809859919644012e-11,
+      6.696738996669893e-11,
+      -1.4141805781964223e-11,
+      -1.0206221853987021e-14,
+      -3.8948639452529576e-11,
+      2.6459936672273976e-11,
+      -6.37441271642003e-12,
+      -2.717399655988162e-12,
+      2.7038529401557376e-11,
+      1.2367527835177583e-10,
+      8.172045505572267e-12,
+      8.482901013573407e-12
+    ],
+    "right": [
+      0.2916333079338074,
+      0.014627757482230663,
+      0.07846783101558685,
+      0.5136984586715698,
+      0.2370244860649109,
+      -0.06397705525159836,
+      0.22359611093997955,
+      0.23069187998771667,
+      0.237370565533638,
+      -0.12120892852544785,
+      0.2753225564956665,
+      0.09145074337720871,
+      0.11288375407457352,
+      -0.24676360189914703,
+      0.3034482002258301,
+      0.17870357632637024,
+      0.09081979840993881,
+      -0.13427285850048065,
+      0.00010405905777588487,
+      0.43793219327926636
+    ]
+  },
+  "arm_mirror": {
+    "source_side": "right",
+    "target_side": "left",
+    "joint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "robot_frame_reflection": "y=0",
+    "world_frame_reflection": "x=-0.35 m (current fixed base transform)",
+    "source_capture": "logs/operator_baseline_20261021/live_scene.json",
+    "verification": "logs/left_arm_mirror_20261022/kinematics.json",
+    "scope": "SIMULATION_ONLY",
+    "palm_correction": {
+      "reason": "Left hand palm normal is -mount Y, right is +mount Y; arm-only reflection inverted the left palm.",
+      "preserved": "Shoulder, elbow and hand mount position; right arm and both finger configurations.",
+      "left_wrist_roll_rad": 3.141592653589793,
+      "verification": "logs/operator_clip_ui_20261022/palm_kinematics.json"
+    }
+  }
+}

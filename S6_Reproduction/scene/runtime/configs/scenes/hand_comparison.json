@@ -1,0 +1,144 @@
+{
+  "scope": "STATIC_VISUAL_COMPARISON_NOT_TELEOP",
+  "mount_policy": "Conceptual alignment; SI mesh scales retained. No verified flange adapter or actuator tuning.",
+  "hands": [
+    {
+      "id": "wuji2",
+      "label": "Wuji Hand 2 Beta2 right, existing official USD baseline",
+      "url": "https://github.com/wuji-technology/wuji-description",
+      "usd": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        0,
+        3.141592653589793
+      ],
+      "root_offset_m": [
+        0,
+        -0.018,
+        0
+      ]
+    },
+    {
+      "id": "sharpa",
+      "label": "Sharpa Wave right",
+      "url": "https://github.com/sharpa-robotics/sharpa-urdf-usd-xml",
+      "repo_dir": "sharpa-urdf-usd-xml",
+      "urdf": "wave_01/right_sharpa_wave/right_sharpa_wave.urdf",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        1.5707963267948966,
+        0
+      ],
+      "root_offset_m": [
+        0,
+        -0.018,
+        0
+      ]
+    },
+    {
+      "id": "revo2",
+      "label": "BrainCo Revo2 right",
+      "url": "https://github.com/BrainCoTech/revo2_description",
+      "repo_dir": "revo2_description",
+      "urdf": "urdf/revo2_right_hand.urdf",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        1.5707963267948966,
+        0
+      ],
+      "root_offset_m": [
+        0,
+        -0.018,
+        0
+      ]
+    },
+    {
+      "id": "shadow",
+      "label": "Shadow Hand E3M5 right, including forearm and wrist",
+      "url": "https://github.com/shadow-robot/sr_common",
+      "repo_dir": "sr_common",
+      "urdf": "GENERATED_FROM_OFFICIAL_XACRO",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "root_offset_m": [
+        0,
+        -0.018,
+        0
+      ]
+    },
+    {
+      "id": "allegro",
+      "label": "Allegro v4 right, four fingers",
+      "url": "https://github.com/simlabrobotics/allegro_hand_ros_v4",
+      "repo_dir": "allegro_hand_ros_v4",
+      "urdf": "src/allegro_hand_description/allegro_hand_description_right.urdf",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        1.5707963267948966,
+        0
+      ],
+      "root_offset_m": [
+        0,
+        -0.113,
+        0
+      ],
+      "joint_positions": {
+        "joint_12.0": 0.263
+      }
+    },
+    {
+      "id": "leap",
+      "label": "LEAP Hand research model, four fingers",
+      "url": "https://github.com/leap-hand/LEAP_Hand_Sim",
+      "repo_dir": "LEAP_Hand_Sim",
+      "urdf": "assets/leap_hand/robot.urdf",
+      "root_rpy_rad": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "root_offset_m": [
+        0,
+        -0.12,
+        0
+      ]
+    },
+    {
+      "id": "revo3",
+      "label": "BrainCo Revo3 right; local preview only, redistribution license pending",
+      "url": "https://github.com/BrainCoTech/brainco-description",
+      "repo_dir": "brainco-description",
+      "urdf": "revo3_system/urdf/revo3_right.urdf",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        1.5707963267948966,
+        0
+      ],
+      "root_offset_m": [
+        0,
+        -0.018,
+        0
+      ]
+    },
+    {
+      "id": "inspire",
+      "label": "Inspire RH56 right; THIRD-PARTY Renesas/dex-urdf derivative, NOT manufacturer URDF",
+      "url": "https://github.com/renesas-rdk/inspire_rh56_hand_description",
+      "repo_dir": "inspire_rh56_hand_description",
+      "urdf": "GENERATED_FROM_THIRD_PARTY_XACRO",
+      "root_rpy_rad": [
+        1.5707963267948966,
+        1.5707963267948966,
+        0
+      ],
+      "root_offset_m": [
+        0,
+        -0.018,
+        0
+      ]
+    }
+  ]
+}

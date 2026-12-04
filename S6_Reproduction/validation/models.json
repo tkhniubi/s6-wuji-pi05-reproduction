@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "path": "scene/robot_reference/models/tianji/urdf/tianji_dual_stand.urdf",
+      "actuated_joints": 14,
+      "mesh_references": 36
+    },
+    {
+      "path": "scene/robot_reference/models/tianji/urdf/tianji_dual_stand_visual.urdf",
+      "actuated_joints": 14,
+      "mesh_references": 18
+    },
+    {
+      "path": "scene/robot_reference/models/tianji/urdf/components/right_arm.urdf",
+      "actuated_joints": 7,
+      "mesh_references": 16
+    },
+    {
+      "path": "scene/robot_reference/models/tianji/urdf/components/central_stand_clean.urdf",
+      "actuated_joints": 0,
+      "mesh_references": 4
+    },
+    {
+      "path": "scene/robot_reference/models/tianji/urdf/components/central_stand.urdf",
+      "actuated_joints": 0,
+      "mesh_references": 4
+    },
+    {
+      "path": "scene/robot_reference/models/tianji/urdf/components/left_arm.urdf",
+      "actuated_joints": 7,
+      "mesh_references": 16
+    },
+    {
+      "path": "scene/robot_reference/models/support/urdf/global_camera_support.urdf",
+      "actuated_joints": 0,
+      "mesh_references": 11
+    },
+    {
+      "path": "scene/robot_reference/models/assemblies/tianji_dual_with_camera_support.urdf",
+      "actuated_joints": 14,
+      "mesh_references": 47
+    },
+    {
+      "path": "scene/robot_reference/wuji_hand2_beta2/urdf/right_with_mount.urdf",
+      "actuated_joints": 20,
+      "mesh_references": 54
+    },
+    {
+      "path": "scene/robot_reference/wuji_hand2_beta2/urdf/left.urdf",
+      "actuated_joints": 20,
+      "mesh_references": 52
+    },
+    {
+      "path": "scene/robot_reference/wuji_hand2_beta2/urdf/right.urdf",
+      "actuated_joints": 20,
+      "mesh_references": 52
+    },
+    {
+      "path": "scene/robot_reference/wuji_hand2_beta2/urdf/left_with_mount.urdf",
+      "actuated_joints": 20,
+      "mesh_references": 54
+    }
+  ],
+  "no_external_meshes": true
+}

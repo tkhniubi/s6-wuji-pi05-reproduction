@@ -1,0 +1,30 @@
+{
+  "schema": "dex_task_config.v1",
+  "task_id": "b6_scissors_card",
+  "title": "双手：右手剪刀、左手硬卡纸沿线裁剪",
+  "parameters": {
+    "center_xy": [
+      -0.35,
+      0.56
+    ],
+    "table_top_z_m": 0.94,
+    "scale": 1.0,
+    "yaw_deg": 0.0,
+    "scissors_yaw_deg": 180.0,
+    "scissors_scale": 1.35,
+    "card_thickness_m": 0.0015,
+    "friction_static": 0.8,
+    "friction_dynamic": 0.6,
+    "restitution": 0.0,
+    "card_width_m": 0.1203,
+    "card_segments": 7,
+    "card_support_height_m": 0.118,
+    "card_support_size_m": [
+      0.06,
+      0.052
+    ],
+    "scissors_support_mode": "u_cradle",
+    "card_support_mode": "upright_slots"
+  },
+  "baseline_id": "scissors_ring_u_slots_20261105"
+}

@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "scene_id": "tianji_wuji2_d405_composite_preview_v0",
+  "units": "SI",
+  "preview_only": true,
+  "usable_for_training": false,
+  "usable_for_robot_safety": false,
+  "authority_policy": {
+    "blocked_frames_file": "configs/frames/frames.placeholder.json",
+    "policy": "PRESERVE_BLOCKED_DO_NOT_PROMOTE",
+    "authoritative_mount_transform_available": false
+  },
+  "identity_status": {
+    "tianji_selected_repository_assembly": "tj_fx_lite_dual_5kg",
+    "tianji_selection_status": "PREFERRED_CANDIDATE_M6S_LITE_CCS_615",
+    "tianji_user_reported_product_model": "CCS",
+    "tianji_user_reported_serial": "REDACTED_FOR_PORTABLE_SCENE",
+    "tianji_historical_read_only_robot_name": "M6S-Lite-CCS-615-B",
+    "tianji_physical_model_from_serial_confirmed": false,
+    "wuji_candidate_revision": "Beta2",
+    "wuji_physical_revision_reported_by_user": "Beta2",
+    "wuji_physical_revision_code_from_photo": "A01",
+    "wuji_revision_evidence_status": "PHOTO_LABEL_A01_MATCHES_OFFICIAL_BETA2_RULE",
+    "wuji_physical_revision_independently_verified": true,
+    "wuji_attachment_revision_status": "PALM_INTERFACE_SHARED_WITH_BETA1_BODY_ASSET_IS_BETA2"
+  },
+  "assets": {
+    "tianji": {
+      "path": "assets/usd/generated/tianji_fx_lite_dual_5kg_no_ee_visual.usd",
+      "expected_default_prim": "/tj_fx_lite_dual_5kg_without_end_effectors",
+      "source_lock": "assets/manifests/tianji_lite_description.lock.json",
+      "source_repository": "http://gitlab.dmrobot.com/track.yao/ros2_ws_tianji.git",
+      "source_commit": "399f69dab5fcfbe89199cefe3237be7fcb7c434d",
+      "mode": "ACTIVE_FIXED_BASE_ARTICULATION"
+    },
+    "wuji": {
+      "path": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd",
+      "expected_default_prim": "/wujihand2_beta2_right_mount",
+      "mode": "REAL_GEOMETRY_RENDER_ONLY_PHYSICS_STRIPPED"
+    },
+    "d405": {
+      "source_visual_mesh_path": "assets/source/upstream/realsense-ros-d405/realsense2_description/meshes/d405.stl",
+      "mechanical_cad_path": "assets/source/realsense_d405/D405_Solid.SLDPRT",
+      "visual_usd_path": "assets/usd/generated/d405_visual.usd",
+      "expected_default_prim": "/D405Visual",
+      "mode": "OFFICIAL_REALSENSE_ROS_MESH_DERIVED_VISUAL_ONLY"
+    }
+  },
+  "physics_policy": {
+    "active_articulation": "TIANJI_ONLY",
+    "wuji_physics": "STRIPPED_IN_COMPOSITION_LAYER",
+    "d405_physics": "VISUAL_ONLY",
+    "cross_articulation_joint": false,
+    "ros_bridge_enabled": false
+  },
+  "transforms": {
+    "world_to_tianji": {
+      "parent": "World",
+      "child": "Tianji",
+      "translation_m": [
+        -0.35,
+        0.0,
+        1.202988386
+      ],
+      "rpy_rad": [
+        0.0,
+        0.0,
+        1.5707963267948966
+      ],
+      "quaternion_wxyz": [
+        0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865475
+      ],
+      "status": "PROVISIONAL_BBOX_PHOTO_DERIVED",
+      "provenance": "stand_mesh_bbox_floor_alignment_plus_photo_layout_not_surveyed"
+    },
+    "ee_to_adapter_distal_face": {
+      "parent": "ee_link_R",
+      "child": "adapter_distal_face",
+      "translation_m": [
+        0.0,
+        -0.018,
+        0.0
+      ],
+      "rpy_rad": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quaternion_wxyz": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "status": "CONCEPT_NOT_VERIFIED",
+      "provenance": "18_mm_adapter_proxy_total_axial_thickness_not_manufacturing_CAD"
+    },
+    "ee_to_r_mount": {
+      "parent": "ee_link_R",
+      "child": "r_mount",
+      "translation_m": [
+        0.0,
+        -0.018,
+        0.0
+      ],
+      "rpy_rad": [
+        1.5707963267948966,
+        0.0,
+        3.141592653589793
+      ],
+      "quaternion_wxyz": [
+        0.0,
+        0.0,
+        0.7071067811865476,
+        0.7071067811865475
+      ],
+      "status": "CONCEPT_NOT_VERIFIED",
+      "provenance": "official_Wuji_mount_geometry_plus_concept_adapter_alignment_not_physical_measurement"
+    },
+    "ee_to_d405_mount": {
+      "parent": "ee_link_R",
+      "child": "d405_mount",
+      "translation_m": [
+        -0.06,
+        -0.045,
+        0.05
+      ],
+      "rpy_rad": [
+        1.5707963267948966,
+        0.0,
+        -0.8726646259971648
+      ],
+      "quaternion_wxyz": [
+        0.6408563820557885,
+        0.6408563820557884,
+        -0.2988362387301198,
+        -0.29883623873011983
+      ],
+      "status": "PROVISIONAL_V1_THUMB_PALM_OFFSET_MOUNT",
+      "provenance": "restored_first_version_hand_r_mount_position_60_50_minus27_mm_thumb_plus_X_palm_plus_Y_original_ee_rpy_90_0_minus50_deg_not_hand_eye_calibrated_not_chopstick_visibility_validated"
+    },
+    "d405_mount_to_optical": {
+      "parent": "d405_mount",
+      "child": "d405_optical_frame",
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rpy_rad": [
+        -1.5707963267948966,
+        0.0,
+        -1.5707963267948966
+      ],
+      "quaternion_wxyz": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "status": "PROVISIONAL_CAMERA_CONVENTION_NOT_CALIBRATED",
+      "provenance": "official_realsense_ros_nominal_optical_joint_convention_but_actual_calibration_absent"
+    }
+  },
+  "adapter_proxy": {
+    "shape": "cylinder",
+    "axis": "Y",
+    "radius_m": 0.035,
+    "axial_length_m": 0.018,
+    "center_in_ee_m": [
+      0.0,
+      -0.009,
+      0.0
+    ],
+    "status": "CONCEPT_NOT_FOR_FABRICATION"
+  },
+  "camera_bracket_proxy": {
+    "frame": "ee_link_R",
+    "status": "CONCEPT_NOT_FOR_FABRICATION",
+    "source": "restored_v1_visual_proxy_from_adapter_to_thumb_palm_offset_camera_not_manufacturing_CAD",
+    "color": [
+      0.18,
+      0.2,
+      0.22
+    ],
+    "segments": [
+      {
+        "name": "VerticalUp",
+        "shape": "cuboid",
+        "size_m": [
+          0.06,
+          0.014,
+          0.014
+        ],
+        "center_in_ee_m": [
+          -0.03,
+          -0.009,
+          0.0
+        ]
+      },
+      {
+        "name": "LateralOut",
+        "shape": "cuboid",
+        "size_m": [
+          0.014,
+          0.014,
+          0.05
+        ],
+        "center_in_ee_m": [
+          -0.06,
+          -0.009,
+          0.025
+        ]
+      },
+      {
+        "name": "ForwardStub",
+        "shape": "cuboid",
+        "size_m": [
+          0.014,
+          0.036,
+          0.014
+        ],
+        "center_in_ee_m": [
+          -0.06,
+          -0.027,
+          0.05
+        ]
+      }
+    ]
+  },
+  "workcell_subset": {
+    "source_config": "configs/workcell/placeholder_geometry.json",
+    "selection_status": "COPIED_UNCALIBRATED_PLACEHOLDER_SUBSET",
+    "static_primitives": [
+      {
+        "path": "/World/Workcell/Floor",
+        "shape": "cuboid",
+        "size": [
+          4.0,
+          4.0,
+          0.05
+        ],
+        "translation": [
+          0.0,
+          0.0,
+          -0.025
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.12,
+          0.13,
+          0.15
+        ]
+      },
+      {
+        "path": "/World/Workcell/Table/Top",
+        "shape": "cuboid",
+        "size": [
+          1.2,
+          0.8,
+          0.04
+        ],
+        "translation": [
+          -0.35,
+          0.65,
+          0.72
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.62,
+          0.42,
+          0.22
+        ]
+      },
+      {
+        "path": "/World/Workcell/Table/LegFrontLeft",
+        "shape": "cuboid",
+        "size": [
+          0.06,
+          0.06,
+          0.7
+        ],
+        "translation": [
+          -0.68,
+          1.15,
+          0.35
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.2,
+          0.2,
+          0.22
+        ]
+      },
+      {
+        "path": "/World/Workcell/Table/LegFrontRight",
+        "shape": "cuboid",
+        "size": [
+          0.06,
+          0.06,
+          0.7
+        ],
+        "translation": [
+          -0.02,
+          1.15,
+          0.35
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.2,
+          0.2,
+          0.22
+        ]
+      },
+      {
+        "path": "/World/Workcell/Table/LegRearLeft",
+        "shape": "cuboid",
+        "size": [
+          0.06,
+          0.06,
+          0.7
+        ],
+        "translation": [
+          -0.68,
+          0.15,
+          0.35
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.2,
+          0.2,
+          0.22
+        ]
+      },
+      {
+        "path": "/World/Workcell/Table/LegRearRight",
+        "shape": "cuboid",
+        "size": [
+          0.06,
+          0.06,
+          0.7
+        ],
+        "translation": [
+          -0.02,
+          0.15,
+          0.35
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.2,
+          0.2,
+          0.22
+        ]
+      },
+      {
+        "path": "/World/Workcell/Task/ChopstickA",
+        "shape": "cylinder",
+        "radius": 0.004,
+        "height": 0.24,
+        "translation": [
+          -0.375,
+          0.68,
+          0.748
+        ],
+        "orientation": [
+          0.70710678,
+          -0.70710678,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.76,
+          0.53,
+          0.27
+        ]
+      },
+      {
+        "path": "/World/Workcell/Task/ChopstickB",
+        "shape": "cylinder",
+        "radius": 0.004,
+        "height": 0.24,
+        "translation": [
+          -0.325,
+          0.68,
+          0.748
+        ],
+        "orientation": [
+          0.70710678,
+          -0.70710678,
+          0.0,
+          0.0
+        ],
+        "color": [
+          0.76,
+          0.53,
+          0.27
+        ]
+      }
+    ],
+    "dynamic_objects": [
+      {
+        "name": "cube",
+        "path": "/World/Workcell/Task/DynamicCube",
+        "shape": "cuboid",
+        "size": [
+          0.04,
+          0.04,
+          0.04
+        ],
+        "translation": [
+          -0.47,
+          0.72,
+          0.9
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.03,
+        "color": [
+          0.85,
+          0.18,
+          0.12
+        ]
+      },
+      {
+        "name": "capsule",
+        "path": "/World/Workcell/Task/DynamicCapsule",
+        "shape": "capsule",
+        "radius": 0.012,
+        "height": 0.05,
+        "translation": [
+          -0.23,
+          0.72,
+          0.92
+        ],
+        "orientation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass": 0.01,
+        "color": [
+          0.2,
+          0.72,
+          0.3
+        ]
+      }
+    ]
+  }
+}

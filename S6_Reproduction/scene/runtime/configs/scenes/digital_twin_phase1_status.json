@@ -1,0 +1,107 @@
+{
+  "schema_version": 2,
+  "units": "SI",
+  "phase": "phase_2_real_asset_composite_preview",
+  "composite_preview_exported": true,
+  "full_calibrated_digital_twin_released": false,
+  "usable_for_training": false,
+  "usable_for_robot_safety": false,
+  "components": {
+    "tianji_dual_arm": {
+      "source_repository": "http://gitlab.dmrobot.com/track.yao/ros2_ws_tianji.git",
+      "source_description": "/home/dm/tianji/ros2_ws_tianji",
+      "source_commit": "399f69dab5fcfbe89199cefe3237be7fcb7c434d",
+      "selected_repository_assembly": "tj_fx_lite_dual_5kg",
+      "selection_status": "PREFERRED_CANDIDATE_M6S_LITE_CCS_615",
+      "user_reported_product_model": "CCS",
+      "user_reported_serial": "REDACTED_FOR_PORTABLE_SCENE",
+      "historical_read_only_robot_name": "M6S-Lite-CCS-615-B",
+      "physical_model_from_serial_confirmed": "REDACTED_FOR_PORTABLE_SCENE",
+      "derived_urdf": "assets/generated/urdf/tianji_fx_lite_dual_5kg_no_ee_visual.urdf",
+      "derived_usd": "assets/usd/generated/tianji_fx_lite_dual_5kg_no_ee_visual.usd",
+      "retained_ab_candidate": "assets/usd/generated/tianji_m6_dual_5kg_no_ee_visual.usd",
+      "asset_initialization": "pass_30_steps_14_joints_20_bodies",
+      "collision_model": "not_authored"
+    },
+    "wuji_hand_2_right": {
+      "asset": "assets/source/upstream/wuji-description/hand2/hand2_beta2/body/usd/right_with_mount/wujihand2_beta2.usd",
+      "candidate_revision": "Beta2",
+      "physical_revision_reported_by_user": "Beta2",
+      "physical_revision_code_read_from_user_photo": "A01",
+      "revision_evidence": "photo_label_A01_matches_official_Beta2_serial_rule",
+      "physical_revision_independently_verified": true,
+      "attachment_revision_status": "palm_interface_shared_with_Beta1_body_asset_is_Beta2",
+      "official_dimensions_mm": [
+        180,
+        80,
+        40
+      ],
+      "local_with_mount_visual_bbox_mm_sorted": [
+        62.99,
+        184.817,
+        210.279
+      ],
+      "local_asset_has_unexpected_scale": false,
+      "standalone_asset_initialization": "pass",
+      "attached_to_tianji_in_preview": true,
+      "preview_mode": "real_geometry_render_only_physics_stripped"
+    },
+    "structural_adapter": {
+      "concept": "configs/mechanical/adapter_concept_v0.json",
+      "visual_proxy_in_composite": true,
+      "manufacturing_cad_available": false,
+      "blocked_by": [
+        "supplier confirmation that the flange drawing revision applies to serial 99B0008A268",
+        "native Tianji flange STEP or controlled equivalent",
+        "physical Wuji Beta2 interface measurement or written cross-version confirmation",
+        "fastener depth tolerance load cable and mechanical review"
+      ]
+    },
+    "wrist_camera": {
+      "planned_model": "RealSense D405",
+      "official_local_cad_verified": true,
+      "official_ros_visual_locked": true,
+      "visual_usd": "assets/usd/generated/d405_visual.usd",
+      "rgb_depth_rendering": "pass_848x480",
+      "placement": "restored_v1_thumb_palm_offset_preview_not_calibrated",
+      "position_in_r_mount_m": [
+        0.06,
+        0.05,
+        -0.027
+      ],
+      "chopstick_task_visibility": "not_verified",
+      "static_camera_hand_geometry": "warn_two_thumb_link_aabb_overlap_candidates_not_proven_mesh_collision",
+      "intrinsics_noise_and_hand_eye_calibration": "blocked"
+    },
+    "central_camera": {
+      "user_supplied_name": "D445",
+      "physical_label_confirmed": false,
+      "official_d445_asset_found": false,
+      "simulation_name": "CentralCamera",
+      "included_as_real_asset_in_composite": false,
+      "next_step": "read physical label; if D455 use the official D455 description"
+    },
+    "workcell": {
+      "table_chopsticks_cube_capsule": "pass",
+      "table_center_m": [
+        -0.35,
+        0.65,
+        0.72
+      ],
+      "table_lateral_alignment": "centered_on_Tianji_shoulder_midline_preview",
+      "measured_layout": false,
+      "composite_preview_usd": "assets/usd/scenes/generated/tianji_wuji2_d405_table_preview.usda",
+      "composite_physics_rgbd_and_static_reopen": "pass"
+    }
+  },
+  "next_release_gate": [
+    "confirm physical Tianji model and flange revision against controlled vendor documentation",
+    "provide native Tianji flange STEP or controlled equivalent",
+    "verify Wuji Beta2 mounting interface against the physical hand",
+    "freeze reviewed adapter CAD and D405 pose",
+    "identify and model the central camera",
+    "measure table robot and camera transforms",
+    "author simplified collision meshes and verified mass properties",
+    "rerun collision visibility contact and calibration acceptance"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schema": "dual_realsense_rgbd.v1",
+  "resolution": [
+    848,
+    480
+  ],
+  "rate_hz": 30,
+  "hardware_record_commit": "9612ab8d3e50ea1201ed684b85f59aeca0db89a5",
+  "mount_status": "SIMULATION_CANDIDATE_NOT_HAND_EYE_CALIBRATED",
+  "projection_status": "RECTIFIED_IDEAL_CENTERED_SQUARE_PIXEL_FROM_MEASURED_FX",
+  "intrinsics_source": {
+    "path": "/home/dm/tianji/realsense/results/acceptance_steps123_20261014_1113/01_queue50/tianji.events.jsonl",
+    "sha256": "51d4e071c1207f51425ef79960b4bcf6a032fca03a9b09a79c0aba5e74d080fa",
+    "date": "2026-10-14"
+  },
+  "streams": {
+    "global": {
+      "model": "D455",
+      "reference_serial": "262422300802",
+      "reference_color_K": [
+        425.96295166015625,
+        0.0,
+        428.23773193359375,
+        0.0,
+        424.9830017089844,
+        234.69248962402344,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "reference_color_D_not_applied": [
+        -0.05212617293000221,
+        0.05629323795437813,
+        -0.00026893321773968637,
+        9.434435924049467e-06,
+        -0.017693066969513893
+      ],
+      "depth_valid_range_m": [
+        0.6,
+        6.0
+      ],
+      "body_size_m": [
+        0.026,
+        0.124,
+        0.029
+      ],
+      "parent": "Link_Stand",
+      "eye_m": [
+        0.085,
+        -0.0115,
+        0.56701165929953
+      ],
+      "target_m": [
+        0.6149192642332049,
+        -0.0115,
+        -0.28103643685689594
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "mount_design": "CENTRAL_BASE_UPRIGHT_LOCKED_TILT_VIDEO6",
+      "mount_visible": false,
+      "base_top_in_parent_m": 0.2,
+      "pitch_down_deg": 58.0,
+      "mount_reference": "User video(6).mp4: central fixed base, upright, forward top, lockable pitch; geometry dimensions unmeasured"
+    },
+    "left_wrist": {
+      "model": "D405",
+      "reference_serial": "262422271869",
+      "reference_color_K": [
+        435.1689453125,
+        0.0,
+        424.1580810546875,
+        0.0,
+        434.353515625,
+        243.94961547851562,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "reference_color_D_not_applied": [
+        -0.05048852041363716,
+        0.051330648362636566,
+        0.0002910982584580779,
+        3.819220728473738e-05,
+        -0.016569703817367554
+      ],
+      "depth_valid_range_m": [
+        0.07,
+        0.5
+      ],
+      "body_size_m": [
+        0.023,
+        0.042,
+        0.042
+      ],
+      "parent": "l_mount",
+      "eye_m": [
+        0,
+        -0.085,
+        0.032
+      ],
+      "target_m": [
+        0.015,
+        -0.01,
+        -0.13
+      ],
+      "up": [
+        0,
+        -1,
+        0
+      ],
+      "palm_sign": -1,
+      "physical_side_verified": false,
+      "intrinsics_date": "2026-10-14"
+    },
+    "right_wrist": {
+      "model": "D405",
+      "reference_serial": "335122270658",
+      "reference_color_K": [
+        436.14251708984375,
+        0.0,
+        425.96807861328125,
+        0.0,
+        435.647705078125,
+        237.69268798828125,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "reference_color_D_not_applied": [
+        -0.0517464317381382,
+        0.06302157044410706,
+        -0.0005329131381586194,
+        0.0006362480926327407,
+        -0.021984826773405075
+      ],
+      "depth_valid_range_m": [
+        0.07,
+        0.5
+      ],
+      "body_size_m": [
+        0.023,
+        0.042,
+        0.042
+      ],
+      "parent": "r_mount",
+      "eye_m": [
+        0,
+        0.085,
+        0.032
+      ],
+      "target_m": [
+        0.015,
+        0.01,
+        -0.13
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "palm_sign": 1,
+      "physical_side_verified": true,
+      "intrinsics_date": "2026-09-05"
+    }
+  },
+  "mount_design": "USER_VIDEO_STEPPED_FLANGE_SHORT_FORK_LOCKED_TILT_V2",
+  "global_mount_status": "USER_VIDEO6_STRUCTURE_SIMULATION_DIMENSIONS_NOT_SURVEYED",
+  "default_capture_modalities": [
+    "rgb"
+  ],
+  "optional_diagnostic_mode": "--camera-mode rgbd",
+  "render_backend": "tiled",
+  "record_resolution_and_rate_note": "848x480 RGB, 30 simulated Hz. Wall-clock rate is measured, not assumed."
+}

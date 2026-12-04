@@ -1,0 +1,6 @@
+{
+  "schema": "dual_glove_bindings.v1",
+  "scope": "SIMULATION_INPUT_ONLY",
+  "sdk_version": "2026.10.12",
+  "gloves": "REDACTED_FOR_PORTABLE_SCENE"
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "dex_openpi_config.v1",
+  "upstream_root": "/home/dm/Project/wuji/wuji-openpi",
+  "upstream_commit": "be6b32540546fb4fdd274f5cc86a7f9a67148a4c",
+  "lerobot_commit": "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5",
+  "name": "pi05_tianji_dex54_lora",
+  "action_dim": 54,
+  "action_horizon": 100,
+  "max_token_len": 256,
+  "batch_size": 1,
+  "num_workers": 0,
+  "num_train_steps": 30000,
+  "warmup_steps": 1000,
+  "peak_lr": 5e-05,
+  "end_lr": 5e-06,
+  "seed": 10414,
+  "pretrained_params": "gs://openpi-assets/checkpoints/pi05_base/params",
+  "paligemma_variant": "gemma_2b_lora",
+  "action_expert_variant": "gemma_300m_lora",
+  "freeze_image_encoder": true,
+  "arm_delta_mask_blocks": [
+    7,
+    -20,
+    7,
+    -20
+  ],
+  "raw_action_units": "absolute_radians_all_54",
+  "sample_hz_simulation": 30,
+  "tested_full_model_training_on_16gb": false,
+  "notes": "Small-batch LoRA starting configuration; memory, task learning and closed-loop performance remain to be measured. Uses independent run directories and dataset-specific statistics."
+}

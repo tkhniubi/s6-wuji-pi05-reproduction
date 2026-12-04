@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "scope": "SIMULATION_ONLY_UNCALIBRATED_MOUNTS",
+  "startup_profile": "dual_straight_palms_forward",
+  "source_reference": "configs/scenes/dex_tasks/home/s6_sorting.json",
+  "startup_description": "Shared task home copied exactly from the verified s6_sorting reference: both arms extend horizontally sideways, shoulder (Link2), elbow (Link4) and wrist (Link6) centers are collinear, palms face robot forward (world +Y), fingers point outward and thumbs upward. This aligns modeled segment geometry, not measured human anatomical joint axes. Full extension is kinematically singular; an elbow swivel plane cannot be identified from collinear centers. Relative takeover remains unchanged.",
+  "arm_positions_rad": {
+    "left": [
+      -1.5707963267948966,
+      0.06807645836963593,
+      0.0,
+      -0.13615291677419497,
+      -1.5707963267948966,
+      0.0,
+      0.06807645840428231
+    ],
+    "right": [
+      1.5707963267948966,
+      0.06807645836963593,
+      0.0,
+      -0.136152916774195,
+      -1.5707963267948966,
+      0.0,
+      0.06807645840428234
+    ]
+  },
+  "tracker_rotation_base_from_w_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "gloves": "REDACTED_FOR_PORTABLE_SCENE"
+}

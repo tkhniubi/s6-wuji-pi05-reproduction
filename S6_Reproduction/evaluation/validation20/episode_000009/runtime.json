@@ -1,0 +1,321 @@
+{
+  "simulation_runtime": {
+    "physics_hz": 240,
+    "control_hz": 60,
+    "camera_hz": 30,
+    "camera_mode": "rgb",
+    "camera_backend": "tiled",
+    "rendering_mode": "performance",
+    "diagnostic_contact_hz": 30,
+    "privileged_hz": 30,
+    "solver_iterations": [
+      16,
+      4
+    ],
+    "viewport_hz": 30,
+    "viewport_resolution": [
+      960,
+      540
+    ],
+    "display_vsync": false,
+    "wrist_posture_bias": 0.04,
+    "tracker_protocol": "sat1",
+    "control_side": "right",
+    "glove_sides": [
+      "right"
+    ],
+    "ik_solver": "constrained_body_qp",
+    "arm_velocity_feedforward": true,
+    "arm_drive": {
+      "stiffness": 400.0,
+      "damping": 40.0,
+      "velocity_limit_sim": 2.4,
+      "velocity_source": "accepted_240Hz_position_segment_derivative"
+    }
+  },
+  "sat1_mapping": {
+    "schema": "sat1_sim.v1",
+    "scope": "SIMULATION_ONLY",
+    "protocol_version": 2,
+    "app_build": 3,
+    "udp_port": 9012,
+    "control_side_default": "right",
+    "glove_confidence_policy": "record",
+    "glove_min_confidence": 0.9,
+    "position_scale": 1.2,
+    "rotation_scale": 1.0,
+    "base_from_world_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "upper_reference": "relative_world_rotation_at_takeover_applied_to_robot_upper_link_orientation",
+    "mapping_ready": {
+      "left": true,
+      "right": true
+    },
+    "mapping_status": "RELATIVE_SIMULATION_MAPPING_SELECTED_PHYSICAL_AXES_NOT_VERIFIED",
+    "shoulder_links": {
+      "left": "Link2_L",
+      "right": "Link2_R"
+    },
+    "elbow_links": {
+      "left": "Link4_L",
+      "right": "Link4_R"
+    },
+    "upper_weight": 0.2,
+    "filter_tau_s": 0.04,
+    "max_joint_speed_rad_s": 2.0,
+    "ik_hz_sim": 60,
+    "physical_hardware_commands": false,
+    "upper_orientation_links": {
+      "left": "Link3_L",
+      "right": "Link3_R"
+    },
+    "max_joint_acceleration_rad_s2": 10.0,
+    "arm_velocity_feedforward": true,
+    "controller_revision": "adaptive_input_boundary_braking_qp_20261022",
+    "validation_status": "CAPTURED_GOAL_PHYSX_AB_PASS_LIVE_HUMAN_ACCEPTANCE_PENDING",
+    "validation_evidence": [
+      "logs/performance_follow_20261022/physx_ab_02/report.json",
+      "logs/performance_follow_20261022/regression_final.log",
+      "logs/performance_follow_20261022/sat1_rgb_integration/summary.json"
+    ],
+    "joint_reference_weight": 0.2,
+    "task_policy": "weighted_body",
+    "task_gain_per_s": 20.0,
+    "position_weight": 4.0,
+    "arm_drive_velocity_limit_rad_s": 2.4,
+    "boundary_braking": true,
+    "velocity_change_weight": 0.1,
+    "max_tracking_distance_m": 0.35,
+    "adaptive_pose_filter": {
+      "min_cutoff_hz": 3.0,
+      "position_beta": 6.0,
+      "rotation_beta": 1.5,
+      "derivative_cutoff_hz": 1.0
+    }
+  },
+  "joint_limits_canonical_rad": [
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.059499740600586,
+      2.059499740600586
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.5306997299194336,
+      0.7853999733924866
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -1.0471998453140259,
+      1.0471998453140259
+    ],
+    [
+      -1.5707999467849731,
+      1.5707999467849731
+    ],
+    [
+      -1.1869999170303345,
+      1.2910000085830688
+    ],
+    [
+      -1.4839998483657837,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.059499740600586,
+      2.059499740600586
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -2.5306997299194336,
+      0.7853999733924866
+    ],
+    [
+      -3.019399642944336,
+      3.019399642944336
+    ],
+    [
+      -1.0471998453140259,
+      1.0471998453140259
+    ],
+    [
+      -1.5707999467849731,
+      1.5707999467849731
+    ],
+    [
+      -1.1869999170303345,
+      1.2910000085830688
+    ],
+    [
+      -1.4839998483657837,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ],
+    [
+      -0.6980000138282776,
+      0.6980000138282776
+    ],
+    [
+      -1.0470000505447388,
+      2.0940001010894775
+    ],
+    [
+      -1.0470000505447388,
+      1.5699999332427979
+    ]
+  ],
+  "source_episode_index": 9,
+  "case_id": "0010",
+  "profile": "A"
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "dex_task_config.v1",
+  "task_id": "s7_red_cube",
+  "title": "单手：仅红色方块入篮（蓝球及其他物体为干扰物）",
+  "parameters": {
+    "table_top_z_m": 0.94,
+    "scale": 1.0,
+    "yaw_deg": 0,
+    "center_xy": [
+      -0.25,
+      0.52
+    ],
+    "loose_body_xy_m": {
+      "basket": [
+        -0.553458,
+        0.447046
+      ],
+      "red_cube": [
+        -0.0508708,
+        0.413179
+      ],
+      "blue_sphere": [
+        0.001725,
+        0.56
+      ],
+      "blue_cube": [
+        -0.3382422,
+        0.5756905
+      ],
+      "yellow_cylinder": [
+        -0.1530347,
+        0.5954892
+      ],
+      "green_cube": [
+        -0.33318,
+        0.3599999
+      ]
+    },
+    "excluded_bodies": [
+      "red_sphere",
+      "orange_cylinder"
+    ],
+    "loose_body_yaw_deg": {
+      "blue_cube": 0.0088937
+    }
+  },
+  "baseline_id": "s7_red_cube_operator_20261030"
+}

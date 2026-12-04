@@ -1,0 +1,73 @@
+{
+  "schema": "s6_scene_spec.v1",
+  "profile": "B",
+  "seed": 33561419,
+  "sampler_version": 2,
+  "objects": {
+    "basket": [
+      -0.553458,
+      0.447046,
+      0.9844999999999999,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "red_cube": [
+      -0.15211616245749507,
+      0.5905290001035584,
+      0.9694999999999999,
+      0.9618398797791428,
+      0.0,
+      0.0,
+      0.2736129486454255
+    ],
+    "blue_sphere": [
+      -0.035989334533273354,
+      0.40339953655005706,
+      0.972,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "blue_cube": [
+      -0.32288510071231763,
+      0.5680574201311817,
+      0.968,
+      0.994700104771334,
+      0.0,
+      0.0,
+      0.10281878022957291
+    ],
+    "yellow_cylinder": [
+      -0.32805146425365006,
+      0.3772238715751616,
+      0.972,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "green_cube": [
+      -0.00406309679096595,
+      0.557111704068889,
+      0.967,
+      0.9667369293687423,
+      0.0,
+      0.0,
+      0.2557727690640566
+    ]
+  },
+  "light_scales": {
+    "/World/DualLight": 1.0,
+    "/World/DexPresentation/Key": 1.0,
+    "/World/DexPresentation/Fill": 1.0,
+    "/World/DexPresentation/Rim": 1.0
+  },
+  "signature": "4d5948c96837bac59b1d233eb56cdef3856022ee33d48a19abeb336df1585fd3",
+  "case_id": "0134",
+  "split": "train",
+  "campaign": "/home/dm/Project/chopsticks/logs/collection_campaigns/s6_sorting/operator_baseline_20261021",
+  "candidate_attempt": 0
+}
