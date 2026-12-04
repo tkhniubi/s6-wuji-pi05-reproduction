@@ -1,5 +1,5 @@
 {
-  "status": "UPLOADING",
+  "status": "COMPLETE",
   "large_payload": "release v1.0.0",
   "tianji_geometry": "INCLUDED_USER_CONFIRMED_REDISTRIBUTION_AUTHORIZATION",
   "original_local_archive_sha256": "9aad2a1afa9b0e6e02e23f82d962082818df72c0edf50783a6f4d7e16209c0dd",
@@ -10,5 +10,9 @@
     "S6_Reproduction/model/code/wuji-openpi/examples/droid/main.py",
     "S6_Reproduction/model/code/wuji-openpi/examples/wuji/README.md",
     "S6_Reproduction/model/code/wuji-openpi/examples/wuji/deploy/main.py"
-  ]
+  ],
+  "release": "https://github.com/tkhniubi/s6-wuji-pi05-reproduction/releases/tag/v1.0.0",
+  "release_parts": 33,
+  "release_payload_bytes": 16911786786,
+  "remote_sha256_verified": true
 }

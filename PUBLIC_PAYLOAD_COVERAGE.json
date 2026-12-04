@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "original_files": 8468,
+  "public_bundle_files": 8471,
+  "missing_original_file_paths": [],
+  "changed_files": [
+    "README.md",
+    "model/code/wuji-openpi/examples/droid/main.py",
+    "model/code/wuji-openpi/examples/wuji/README.md",
+    "model/code/wuji-openpi/examples/wuji/deploy/main.py",
+    "scene/environment/installed_versions.json",
+    "scene/runtime/configs/teleop/pickup_glove.local.example.json",
+    "scene/runtime/source/chopsticks_lab/chopsticks_lab/teleop/video_health.py"
+  ],
+  "unchanged_dataset_and_checkpoint": true
+}

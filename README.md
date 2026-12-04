@@ -6,7 +6,7 @@
 
 300 条 LeRobot 示教（570,006 帧、900 个 RGB 视频），对应 π0.5 第 **40,000 步**权重，固定 **280 条训练 / 20 条验证**。
 
-> **发布进行中**：大型数据与权重正在上传到 [Releases](https://github.com/tkhniubi/s6-wuji-pi05-reproduction/releases)。天机模型已由仓库所有者确认具备公开再分发授权，URDF、网格和派生USD已补齐；仍保留Proprietary标记。以 `PUBLICATION_STATUS.json` 为准。
+> **发布完成**：[数据与权重下载](https://github.com/tkhniubi/s6-wuji-pi05-reproduction/releases/tag/v1.0.0)。全部33个大文件分卷已核对GitHub远端大小与SHA256；天机模型已获仓库所有者公开再分发授权，保留原Proprietary标记。
 
 ## 内容与验证
 
@@ -19,7 +19,7 @@
 
 ## 下载大文件
 
-源码保存在Git中；数据与权重使用Release分卷，避免Git LFS配额。发布完成后：
+源码保存在Git中；数据与权重使用Release分卷，避免Git LFS配额。下载命令：
 
 ```bash
 git clone https://github.com/tkhniubi/s6-wuji-pi05-reproduction.git
