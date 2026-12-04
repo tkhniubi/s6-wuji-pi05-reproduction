@@ -1,0 +1,49 @@
+[INFO][AppLauncher]: Using device: cpu
+[INFO][AppLauncher]: Loading experience file: /home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/vendor/IsaacLab/apps/isaaclab.python.headless.rendering.kit
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-12-04_18-40-25.log[0m
+[36m======================================================================================[0m
+
+[33m18:40:25 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[33m18:40:27 [xform_prim_view.py] WARNING: Fabric mode with Warp fabric-array operations is not supported on CPU devices. While Fabric itself can run on both CPU and GPU, our batch Warp kernels for fabric-array operations require CUDA and are not reliable on the CPU backend. To ensure stability, Fabric is being disabled and execution will fall back to standard USD operations on the CPU. This may impact performance.[0m
+Loading user config located at: '/home/dm/software/isaacsim-5.1.0/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/dm/software/isaacsim-5.1.0/kit/logs/Kit/Isaac-Sim/5.1/kit_20261204_184015.log
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5060 Ti       | Yes: 0 |     | 16311   MB | 10de      | 0          |
+|     |                                  |        |     |            | 2d04      | 562208d1.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: 22.04.5 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.5, Kernel: 6.8.0-136-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101004 (1.21.1.4)
+| Processor: Intel(R) Core(TM) i5-14600K
+| Bare Metal Cores: 14 | Bare Metal Logical Cores: 28
+| Available Cores:  20 
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31810 | Free Memory: 13783
+| Total Page/Swap (MB): 2047 | Free Page/Swap: 2019
+|---------------------------------------------------------------------------------------------|
+2026-12-04T10:40:18Z [3,035ms] [Warning] [gpu.foundation.plugin] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-12-04T10:40:18Z [3,043ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-12-04T10:40:18Z [3,043ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-12-04T10:40:20Z [4,705ms] [Warning] [omni.log] Source: omni.hydra was already registered.
+2026-12-04T10:40:20Z [4,960ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-04T10:40:20Z [4,963ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-04T10:40:22Z [6,803ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+2026-12-04T10:40:22Z [6,875ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-12-04T10:40:22Z [6,875ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-12-04T10:40:22Z [6,875ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+2026-12-04T10:40:25Z [9,940ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 7
+
+2026-12-04T10:40:27Z [12,060ms] [Warning] [omni.physx.plugin] Detected a rigid at /World/Workcell/DexTask/basket with more than 4 velocity iterations being added to a TGS scene.The related behavior changed recently, please consult the changelog. This warning will only print once.
+2026-12-04T10:40:27Z [12,213ms] [Warning] [omni.fabric.plugin] Warning: attribute timeVaryingAttributes not found for bucket id 1c
+
+2026-12-04T10:40:28Z [12,788ms] [Warning] [omni.hydra] Parameter 'texture_wrap_u' of shade node 'usd::rtx_scope0::/__Fabric_StageInfo/MaterialPool/mat_24b2319f/OmniPBR::::OmniPBR::OmniPBR((15))' not available in the MDL representation.
+SCENE_REPORT /home/dm/xhs/outputs/s6_reproduction_20261204/work/policy_scene_smoke/report.json

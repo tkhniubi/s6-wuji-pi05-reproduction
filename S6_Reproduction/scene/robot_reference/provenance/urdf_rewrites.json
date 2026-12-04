@@ -1,0 +1,254 @@
+[
+  {
+    "source": "Project/chopsticks/assets/generated/urdf/tianji_fx_lite_dual_5kg_no_ee_visual.urdf",
+    "destination": "models/tianji/urdf/tianji_dual_stand_visual.urdf",
+    "source_sha256": "a36d34d09233ad5b1ffe6e3e89d09cbbd00d189ef91758cfda45059db370101f",
+    "changes": [
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Base.STL",
+        "portable": "../meshes/stands/tj_fx_lite/Link_Base.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Stand.STL",
+        "portable": "../meshes/stands/tj_fx_lite/Link_Stand.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Base_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Base_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link1_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link1_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link2_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link2_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link3_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link3_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link4_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link4_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link5_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link5_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link6_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link6_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link7_L.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/left/Link7_L.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Base_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Base_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link1_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link1_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link2_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link2_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link3_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link3_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link4_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link4_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link5_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link5_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link6_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link6_R.STL"
+      },
+      {
+        "original": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link7_R.STL",
+        "portable": "../meshes/arms/tj_fx_5kg/right/Link7_R.STL"
+      }
+    ],
+    "joint_definitions_preserved": true,
+    "link_physics_preserved": true
+  },
+  {
+    "source": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_left_arm.urdf",
+    "destination": "models/tianji/urdf/components/left_arm.urdf",
+    "source_sha256": "6c737e4c1daf80a90304cd8ad12bc58dca156540fd887ebaaf19ccbe1671a8db",
+    "changes": [
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Base_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Base_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Base_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Base_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link1_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link1_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link1_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link1_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link2_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link2_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link2_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link2_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link3_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link3_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link3_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link3_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link4_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link4_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link4_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link4_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link5_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link5_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link5_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link5_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link6_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link6_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link6_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link6_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link7_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link7_L.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link7_L.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/left/Link7_L.STL"
+      }
+    ],
+    "joint_definitions_preserved": true,
+    "link_physics_preserved": true
+  },
+  {
+    "source": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_right_arm.urdf",
+    "destination": "models/tianji/urdf/components/right_arm.urdf",
+    "source_sha256": "4e717811389d3750b750a56c0d0ae6aa77af54ac582448064fa223a7c2247099",
+    "changes": [
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Base_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Base_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Base_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Base_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link1_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link1_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link1_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link1_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link2_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link2_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link2_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link2_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link3_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link3_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link3_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link3_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link4_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link4_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link4_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link4_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link5_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link5_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link5_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link5_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link6_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link6_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link6_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link6_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link7_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link7_R.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link7_R.STL",
+        "portable": "../../meshes/arms/tj_fx_5kg/right/Link7_R.STL"
+      }
+    ],
+    "joint_definitions_preserved": true,
+    "link_physics_preserved": true
+  },
+  {
+    "source": "tianji/ros2_ws_tianji/src/daimon_descriptions_component/urdf/stands/tj_fx_lite_stand.urdf",
+    "destination": "models/tianji/urdf/components/central_stand.urdf",
+    "source_sha256": "8acad90048f4049814ac02e91573a609f13203c273476873955dcdf067409283",
+    "changes": [
+      {
+        "original": "package://daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Base.STL",
+        "portable": "../../meshes/stands/tj_fx_lite/Link_Base.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Base.STL",
+        "portable": "../../meshes/stands/tj_fx_lite/Link_Base.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Stand.STL",
+        "portable": "../../meshes/stands/tj_fx_lite/Link_Stand.STL"
+      },
+      {
+        "original": "package://daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Stand.STL",
+        "portable": "../../meshes/stands/tj_fx_lite/Link_Stand.STL"
+      }
+    ],
+    "joint_definitions_preserved": true,
+    "link_physics_preserved": true
+  }
+]

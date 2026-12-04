@@ -1,0 +1,241 @@
+{
+  "schema": "dex_reference_assets.v1",
+  "files": [
+    {
+      "project": "robosuite",
+      "repo": "ARISE-Initiative/robosuite",
+      "commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "source_path": "LICENSE",
+      "local_path": "assets/source/dex_task_references/robosuite/LICENSE",
+      "bytes": 1474,
+      "sha256": "177978cbece0a4c454c2aaec5b3f145b39270814874c43109da9e829c39d9cba"
+    },
+    {
+      "project": "robosuite",
+      "repo": "ARISE-Initiative/robosuite",
+      "commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "source_path": "robosuite/models/assets/arenas/table_arena.xml",
+      "local_path": "assets/source/dex_task_references/robosuite/robosuite/models/assets/arenas/table_arena.xml",
+      "bytes": 4351,
+      "sha256": "855c2fbc0758c6b7cf3ff8b55a12032a9075ed0807e13ef463ccfbf1fb9d327e"
+    },
+    {
+      "project": "robosuite",
+      "repo": "ARISE-Initiative/robosuite",
+      "commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "source_path": "robosuite/models/assets/textures/light-wood.png",
+      "local_path": "assets/source/dex_task_references/robosuite/robosuite/models/assets/textures/light-wood.png",
+      "bytes": 801173,
+      "sha256": "967be64bdb170d36283bc43c2ae5d525ec88f78bc837dc7d0efc9a28d68caad1"
+    },
+    {
+      "project": "robosuite",
+      "repo": "ARISE-Initiative/robosuite",
+      "commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "source_path": "robosuite/models/assets/textures/steel-brushed.png",
+      "local_path": "assets/source/dex_task_references/robosuite/robosuite/models/assets/textures/steel-brushed.png",
+      "bytes": 275192,
+      "sha256": "43f30e7a2d0e8085aa15f58623b1753a003f93e5fe336eeaf65c146f955a81d5"
+    },
+    {
+      "project": "robosuite",
+      "repo": "ARISE-Initiative/robosuite",
+      "commit": "5ce6643f3092639d08f7b0f90ed1c6a84f50552c",
+      "source_path": "robosuite/models/assets/textures/light-gray-floor-tile.png",
+      "local_path": "assets/source/dex_task_references/robosuite/robosuite/models/assets/textures/light-gray-floor-tile.png",
+      "bytes": 73373,
+      "sha256": "a2aae4ba3b38c3ab9851eca9ad6e76cef9357ef75b3e9a4b280f694ca30acbc5"
+    },
+    {
+      "project": "dexmachina",
+      "repo": "MandiZhao/dexmachina",
+      "commit": "adae5bf620c57723d185b2757ee3ce9656927c20",
+      "source_path": "LICENSE",
+      "local_path": "assets/source/dex_task_references/dexmachina/LICENSE",
+      "bytes": 1067,
+      "sha256": "544138fe3eda86dee6c9754c52a80a513cde535b378830081e0c273bd7f44811"
+    },
+    {
+      "project": "dexmachina",
+      "repo": "MandiZhao/dexmachina",
+      "commit": "adae5bf620c57723d185b2757ee3ce9656927c20",
+      "source_path": "dexmachina/assets/arctic/box/box.urdf",
+      "local_path": "assets/source/dex_task_references/dexmachina/dexmachina/assets/arctic/box/box.urdf",
+      "bytes": 2567,
+      "sha256": "a94b8b87d61ef804dcd51cb6c949900fa2a43d726905376fdc3a3d143beffeda"
+    },
+    {
+      "project": "dexmachina",
+      "repo": "MandiZhao/dexmachina",
+      "commit": "adae5bf620c57723d185b2757ee3ce9656927c20",
+      "source_path": "dexmachina/assets/arctic/box/bottom_watertight_tiny.stl",
+      "local_path": "assets/source/dex_task_references/dexmachina/dexmachina/assets/arctic/box/bottom_watertight_tiny.stl",
+      "bytes": 2937984,
+      "sha256": "c9c7c32ee582114120ce28ba0feb607c21f122f1729e742e6d5aad7ce819b0e8"
+    },
+    {
+      "project": "dexmachina",
+      "repo": "MandiZhao/dexmachina",
+      "commit": "adae5bf620c57723d185b2757ee3ce9656927c20",
+      "source_path": "dexmachina/assets/arctic/box/top_watertight_tiny.stl",
+      "local_path": "assets/source/dex_task_references/dexmachina/dexmachina/assets/arctic/box/top_watertight_tiny.stl",
+      "bytes": 2022684,
+      "sha256": "38f5417ec768911212839d3b176d81a606e45a5f11ebc0e00a366cc182f4b69c"
+    },
+    {
+      "project": "pomdar",
+      "repo": "srl-ethz/pomdar_benchmark",
+      "commit": "6eb4131b78e7ccf478f3bfb2a2cb3e25babeedbb",
+      "source_path": "README.md",
+      "local_path": "assets/source/dex_task_references/pomdar/README.md",
+      "bytes": 5413,
+      "sha256": "aefca2c6aa729bfc958ed640802f8893ef6c97af2b9f8e2c14dd3a3f1e7b9701"
+    },
+    {
+      "project": "pomdar",
+      "repo": "srl-ethz/pomdar_benchmark",
+      "commit": "6eb4131b78e7ccf478f3bfb2a2cb3e25babeedbb",
+      "source_path": "sim/tasks/H3_Squeeze.xml",
+      "local_path": "assets/source/dex_task_references/pomdar/sim/tasks/H3_Squeeze.xml",
+      "bytes": 16752,
+      "sha256": "a1832c9ab86def14a8a717ce894d91efe5a4d377e303d605e186315df0ba0ee6"
+    },
+    {
+      "project": "pomdar",
+      "repo": "srl-ethz/pomdar_benchmark",
+      "commit": "6eb4131b78e7ccf478f3bfb2a2cb3e25babeedbb",
+      "source_path": "sim/assets/syringe_barrier.stl",
+      "local_path": "assets/source/dex_task_references/pomdar/sim/assets/syringe_barrier.stl",
+      "bytes": 553584,
+      "sha256": "9e25a144cc5c28faca79aafd6cbb4b91afa15a14056b0ecd79e435267566bbb0"
+    },
+    {
+      "project": "pomdar",
+      "repo": "srl-ethz/pomdar_benchmark",
+      "commit": "6eb4131b78e7ccf478f3bfb2a2cb3e25babeedbb",
+      "source_path": "sim/assets/syringe_rod.stl",
+      "local_path": "assets/source/dex_task_references/pomdar/sim/assets/syringe_rod.stl",
+      "bytes": 507084,
+      "sha256": "b7bc9a0ef44c05b0c1b289fb3acdeee282921fa2da7c7058d7e24de14ae59f4c"
+    },
+    {
+      "project": "twisting_lids",
+      "repo": "ToruOwO/twisting-lids",
+      "commit": "6b0ebdfb3bfad30260bae30e80dc231c9856621c",
+      "source_path": "assets/bottle/VGw9ZtPIrz/model.urdf",
+      "local_path": "assets/source/dex_task_references/twisting_lids/assets/bottle/VGw9ZtPIrz/model.urdf",
+      "bytes": 22899,
+      "sha256": "43689ded97967753b42e28e7c7197f650de0c889ec0262cae642cafa6e7440d7"
+    },
+    {
+      "project": "twisting_lids",
+      "repo": "ToruOwO/twisting-lids",
+      "commit": "6b0ebdfb3bfad30260bae30e80dc231c9856621c",
+      "source_path": "assets/bottle/VGw9ZtPIrz/base.obj",
+      "local_path": "assets/source/dex_task_references/twisting_lids/assets/bottle/VGw9ZtPIrz/base.obj",
+      "bytes": 3753,
+      "sha256": "2f354f4976443a69dfe247fd4ccb98ce2e6e0a604e9bd8268f15a808b2a3f9e7"
+    },
+    {
+      "project": "twisting_lids",
+      "repo": "ToruOwO/twisting-lids",
+      "commit": "6b0ebdfb3bfad30260bae30e80dc231c9856621c",
+      "source_path": "assets/bottle/VGw9ZtPIrz/cap.obj",
+      "local_path": "assets/source/dex_task_references/twisting_lids/assets/bottle/VGw9ZtPIrz/cap.obj",
+      "bytes": 3751,
+      "sha256": "0388314b07435564213d069ec77827ef01d8115312a78a74157312f15f1c739e"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs.xml",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs.xml",
+      "bytes": 4845,
+      "sha256": "fdaad1ab4ebd41e502fd6eb5607252d21a20b9a60d469d510225c897852891a8"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-3/original-3.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-3/original-3.obj",
+      "bytes": 55286,
+      "sha256": "6e762391431bbbee322ab2da2966b8c758624adeb0398c0323f1c6d34bba1ceb"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-4/original-4.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-4/original-4.obj",
+      "bytes": 4591,
+      "sha256": "c03a82e03c8d81625d66146f173050fd148745274e7f02035958796382c8cd55"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-6/original-6.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-6/original-6.obj",
+      "bytes": 114989,
+      "sha256": "f4a8978bb67d644f33a247288ca27951cad5dccf5dbdb1bb79500219ccc14ba2"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-7/original-7.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-7/original-7.obj",
+      "bytes": 97745,
+      "sha256": "201d054da77fbebd0ea4e5e89b35254d28cc3fd53e4ab4e0ce119d56804abba0"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-10/original-10.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-10/original-10.obj",
+      "bytes": 55612,
+      "sha256": "fa1dd53468a2bdad69a838a7a5e3618684a2810fec8906d11091557d616b6896"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-11/original-11.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-11/original-11.obj",
+      "bytes": 4617,
+      "sha256": "738748b82b943ac1e35ee419b9f53e0418ecfd67173551e0a44e93ee140a33e6"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-13/original-13.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-13/original-13.obj",
+      "bytes": 6822,
+      "sha256": "2f89c360435c5f179533b17d18c933a0d777b6040af00af0c31556a5fa3adea9"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-15/original-15.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-15/original-15.obj",
+      "bytes": 115499,
+      "sha256": "8735739c6e2cbe6c6e8950b117a11dab6a1275ae50b228b4cbc61eeb57180bfd"
+    },
+    {
+      "project": "dexjoco",
+      "repo": "brave-eai/dexjoco",
+      "commit": "8d23b0fab23b17a58c4b55f3942e17013aaf8267",
+      "source_path": "dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-16/original-16.obj",
+      "local_path": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-16/original-16.obj",
+      "bytes": 98671,
+      "sha256": "97c601f22736179cca29cd20407521ba0e0f6e4429c06b8f0dab68f6a71175f9"
+    }
+  ],
+  "provenance": "Source code and asset paths inspected using GitHub MCP",
+  "redistribution": "Reference downloads local only; ARCTIC/POMDAR/DexJoCo inherited asset rights require separate review before redistribution"
+}

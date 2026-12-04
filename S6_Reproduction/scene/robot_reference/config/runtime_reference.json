@@ -1,0 +1,31 @@
+{
+  "scope": "CURRENT_SIMULATION_ARM_AND_STAND_REFERENCE",
+  "physics_hz": 240,
+  "ik_hz": 60,
+  "rgb_hz": 30,
+  "arm_drive": {
+    "stiffness": 400.0,
+    "damping": 40.0,
+    "velocity_limit_sim_rad_s_SAT1": 2.4,
+    "velocity_limit_sim_rad_s_legacy_default": 1.2,
+    "parameter_scope": "Isaac Lab actuator units; do not copy numbers directly into raw USD degree-based drives."
+  },
+  "articulation": {
+    "position_solver_iterations": 16,
+    "velocity_solver_iterations": 4,
+    "self_collisions": true
+  },
+  "arm_mesh_approximation": "convexHull except Link5_L/R and Link7_L/R use convexDecomposition",
+  "wrist_convex_decomposition": {
+    "max_convex_hulls": 256,
+    "hull_vertex_limit": 128,
+    "voxel_resolution": 8000000,
+    "error_percentage": 0.01,
+    "min_thickness_m": 1e-05,
+    "shrink_wrap": true,
+    "rest_offset_m": 0.00015,
+    "contact_offset_m": 0.001
+  },
+  "filtered_pairs": "direct parent-child joint bodies; other hand-specific filters need model review",
+  "not_included": "Wuji hands, complete teleoperation app, task props and online control; reference source depends on original project."
+}

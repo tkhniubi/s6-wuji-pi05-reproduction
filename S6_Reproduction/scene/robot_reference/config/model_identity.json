@@ -1,0 +1,17 @@
+{
+  "manufacturer": "天机 / Tianji (Daimon source package)",
+  "simulation_assembly": "tj_fx_lite_dual_5kg",
+  "arm_component": "tj_fx_5kg",
+  "left_arm_urdf_source": "urdf/arms/tj_fx_5kg_left_arm.urdf",
+  "right_arm_urdf_source": "urdf/arms/tj_fx_5kg_right_arm.urdf",
+  "stand_component": "tj_fx_lite_stand",
+  "stand_urdf_source": "urdf/stands/tj_fx_lite_stand.urdf",
+  "movable_joints_per_arm": 7,
+  "movable_joints_total_without_hands": 14,
+  "historical_device_reported_name": "M6S-Lite-CCS-615-B",
+  "physical_geometry_match_supplier_verified": false,
+  "camera_mast_model": "Custom simulation mount; no manufacturer product model assigned",
+  "camera_housing_model": "Intel RealSense D455",
+  "source_commit": "399f69dab5fcfbe89199cefe3237be7fcb7c434d",
+  "current_scene_hand_model_for_context": "Wuji Hand2 Beta2; hands are not part of this arm/stand bundle"
+}

@@ -1,0 +1,69 @@
+{
+  "units": "metres, radians; quaternion order wxyz",
+  "transforms": {
+    "world_to_tianji": {
+      "parent": "World",
+      "child": "Tianji",
+      "translation_m": [
+        -0.35,
+        0.0,
+        1.202988386
+      ],
+      "rpy_rad": [
+        0.0,
+        0.0,
+        1.5707963267948966
+      ],
+      "quaternion_wxyz": [
+        0.7071067811865476,
+        0.0,
+        0.0,
+        0.7071067811865475
+      ],
+      "status": "PROVISIONAL_BBOX_PHOTO_DERIVED",
+      "provenance": "stand_mesh_bbox_floor_alignment_plus_photo_layout_not_surveyed"
+    }
+  },
+  "arm_mounts_from_Link_Stand": {
+    "left": {
+      "parent": "Link_Stand",
+      "child": "Base_L",
+      "xyz": [
+        0.0,
+        0.037,
+        0.14
+      ],
+      "rpy": [
+        -1.5707963267948966,
+        0.0,
+        0.0
+      ]
+    },
+    "right": {
+      "parent": "Link_Stand",
+      "child": "Base_R",
+      "xyz": [
+        0.0,
+        -0.037,
+        0.14
+      ],
+      "rpy": [
+        1.5707963267948966,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "tip_offset_Link7_to_ee": {
+    "xyz_m": [
+      0,
+      -0.087,
+      0
+    ],
+    "rpy_rad": [
+      0,
+      0,
+      0
+    ]
+  }
+}

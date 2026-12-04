@@ -1,0 +1,7 @@
+{
+  "main": "models/tianji/urdf/tianji_dual_stand.urdf",
+  "derived_from": "models/tianji/urdf/tianji_dual_stand_visual.urdf",
+  "changes": "Added exact collision elements from exported vendor components, excluding removed helper box; did not change joints, inertia or visuals.",
+  "collision_elements": 18,
+  "physics_engine_mesh_approximation": "must apply runtime_settings; URDF cannot encode PhysX convex-decomposition parameters"
+}

@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "rsync",
+    "-a",
+    "--partial",
+    "--append-verify",
+    "--info=stats2",
+    "--timeout=90",
+    "-e",
+    "ssh -T -o RemoteCommand=none -o BatchMode=yes -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=3",
+    "gbu-cluster2:/public_hw/home/eng_ywang/TKH/s6/datasets/lerobot/local/s6_sorting_300_20261101/",
+    "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/data/lerobot/local/s6_sorting_300_20261101/"
+  ],
+  "started": 1796379548.1151977
+}

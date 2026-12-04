@@ -1,0 +1,1875 @@
+{
+  "order": "URDF document order; match controls by joint name",
+  "models": {
+    "models/assemblies/tianji_dual_with_camera_support.urdf": [
+      {
+        "name": "base_root_joint",
+        "type": "fixed",
+        "parent": "base_root",
+        "child": "base_link",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "base_to_Link_Base_joint",
+        "type": "fixed",
+        "parent": "base_link",
+        "child": "Link_Base",
+        "origin": {
+          "xyz": "0 0 -1.121",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint_Stand",
+        "type": "fixed",
+        "parent": "Link_Base",
+        "child": "Link_Stand",
+        "origin": {
+          "xyz": "0 0 0.981",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 0"
+        },
+        "limit": {}
+      },
+      {
+        "name": "Joint1_L",
+        "type": "revolute",
+        "parent": "Base_L",
+        "child": "Link1_L",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_L",
+        "type": "revolute",
+        "parent": "Link1_L",
+        "child": "Link2_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_L",
+        "type": "revolute",
+        "parent": "Link2_L",
+        "child": "Link3_L",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_L",
+        "type": "revolute",
+        "parent": "Link3_L",
+        "child": "Link4_L",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_L",
+        "type": "revolute",
+        "parent": "Link4_L",
+        "child": "Link5_L",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_L",
+        "type": "revolute",
+        "parent": "Link5_L",
+        "child": "Link6_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_L",
+        "type": "revolute",
+        "parent": "Link6_L",
+        "child": "Link7_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_L",
+        "type": "fixed",
+        "parent": "Link7_L",
+        "child": "ee_link_L",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "assembly_left_arm_mount_joint",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "Base_L",
+        "origin": {
+          "xyz": "0 0.037 0.14",
+          "rpy": "-1.570796326794897 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint1_R",
+        "type": "revolute",
+        "parent": "Base_R",
+        "child": "Link1_R",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_R",
+        "type": "revolute",
+        "parent": "Link1_R",
+        "child": "Link2_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_R",
+        "type": "revolute",
+        "parent": "Link2_R",
+        "child": "Link3_R",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_R",
+        "type": "revolute",
+        "parent": "Link3_R",
+        "child": "Link4_R",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_R",
+        "type": "revolute",
+        "parent": "Link4_R",
+        "child": "Link5_R",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_R",
+        "type": "revolute",
+        "parent": "Link5_R",
+        "child": "Link6_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_R",
+        "type": "revolute",
+        "parent": "Link6_R",
+        "child": "Link7_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_R",
+        "type": "fixed",
+        "parent": "Link7_R",
+        "child": "ee_link_R",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "assembly_right_arm_mount_joint",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "Base_R",
+        "origin": {
+          "xyz": "0 -0.037 0.14",
+          "rpy": "1.570796326794897 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_01_BackPlate_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_01_BackPlate",
+        "origin": {
+          "xyz": "0.0726263851802 1.73472347598e-18 0.586813582345",
+          "rpy": "0.558505360638 5.55111512313e-17 -1.57079632679"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_02_USBPlugVisual_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_02_USBPlugVisual",
+        "origin": {
+          "xyz": "0.0786409688292 0.0685 0.577188236453",
+          "rpy": "0.558505360638 5.55111512313e-17 -1.57079632679"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_03_Visual_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_03_Visual",
+        "origin": {
+          "xyz": "0.085 -0.0115 0.5670116593",
+          "rpy": "0 1.01229096616 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_04_CollisionEnvelope_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_04_CollisionEnvelope",
+        "origin": {
+          "xyz": "0.0805221822172 1.73472347598e-18 0.574177665712",
+          "rpy": "0 1.01229096616 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_05_BasePlate_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_05_BasePlate",
+        "origin": {
+          "xyz": "0 0 0.204",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_06_BaseScrew_0_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_06_BaseScrew_0",
+        "origin": {
+          "xyz": "-0.048 -0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_07_BaseScrew_1_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_07_BaseScrew_1",
+        "origin": {
+          "xyz": "-0.048 0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_08_BaseScrew_2_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_08_BaseScrew_2",
+        "origin": {
+          "xyz": "0.048 -0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_09_BaseScrew_3_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_09_BaseScrew_3",
+        "origin": {
+          "xyz": "0.048 0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_10_LowerPost_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_10_LowerPost",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_11_Upright_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_11_Upright",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_12_Collar_0_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_12_Collar_0",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_13_CollarScrew_0_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_13_CollarScrew_0",
+        "origin": {
+          "xyz": "0.018 0 0.287",
+          "rpy": "0 1.57079632679 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_14_Collar_1_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_14_Collar_1",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_15_CollarScrew_1_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_15_CollarScrew_1",
+        "origin": {
+          "xyz": "0.018 0 0.334",
+          "rpy": "0 1.57079632679 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_16_ForwardHead_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_16_ForwardHead",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_17_TiltBoss_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_17_TiltBoss",
+        "origin": {
+          "xyz": "0.0797034664584 1.73472347598e-18 0.603794083532",
+          "rpy": "1.57079632679 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_18_TiltBolt_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_18_TiltBolt",
+        "origin": {
+          "xyz": "0.0797034664584 1.73472347598e-18 0.603794083532",
+          "rpy": "1.57079632679 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      }
+    ],
+    "models/support/urdf/global_camera_support.urdf": [
+      {
+        "name": "support_01_BackPlate_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_01_BackPlate",
+        "origin": {
+          "xyz": "0.0726263851802 1.73472347598e-18 0.586813582345",
+          "rpy": "0.558505360638 5.55111512313e-17 -1.57079632679"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_02_USBPlugVisual_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_02_USBPlugVisual",
+        "origin": {
+          "xyz": "0.0786409688292 0.0685 0.577188236453",
+          "rpy": "0.558505360638 5.55111512313e-17 -1.57079632679"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_03_Visual_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_03_Visual",
+        "origin": {
+          "xyz": "0.085 -0.0115 0.5670116593",
+          "rpy": "0 1.01229096616 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_04_CollisionEnvelope_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_04_CollisionEnvelope",
+        "origin": {
+          "xyz": "0.0805221822172 1.73472347598e-18 0.574177665712",
+          "rpy": "0 1.01229096616 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_05_BasePlate_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_05_BasePlate",
+        "origin": {
+          "xyz": "0 0 0.204",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_06_BaseScrew_0_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_06_BaseScrew_0",
+        "origin": {
+          "xyz": "-0.048 -0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_07_BaseScrew_1_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_07_BaseScrew_1",
+        "origin": {
+          "xyz": "-0.048 0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_08_BaseScrew_2_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_08_BaseScrew_2",
+        "origin": {
+          "xyz": "0.048 -0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_09_BaseScrew_3_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_09_BaseScrew_3",
+        "origin": {
+          "xyz": "0.048 0.048 0.2085",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_10_LowerPost_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_10_LowerPost",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_11_Upright_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_11_Upright",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_12_Collar_0_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_12_Collar_0",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_13_CollarScrew_0_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_13_CollarScrew_0",
+        "origin": {
+          "xyz": "0.018 0 0.287",
+          "rpy": "0 1.57079632679 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_14_Collar_1_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_14_Collar_1",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_15_CollarScrew_1_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_15_CollarScrew_1",
+        "origin": {
+          "xyz": "0.018 0 0.334",
+          "rpy": "0 1.57079632679 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_16_ForwardHead_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_16_ForwardHead",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_17_TiltBoss_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_17_TiltBoss",
+        "origin": {
+          "xyz": "0.0797034664584 1.73472347598e-18 0.603794083532",
+          "rpy": "1.57079632679 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "support_18_TiltBolt_fixed",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "support_18_TiltBolt",
+        "origin": {
+          "xyz": "0.0797034664584 1.73472347598e-18 0.603794083532",
+          "rpy": "1.57079632679 -0 0"
+        },
+        "axis": {},
+        "limit": {}
+      }
+    ],
+    "models/tianji/urdf/components/central_stand.urdf": [
+      {
+        "name": "base_root_joint",
+        "type": "fixed",
+        "parent": "base_root",
+        "child": "base_link",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "base_to_Link_Base_joint",
+        "type": "fixed",
+        "parent": "base_link",
+        "child": "Link_Base",
+        "origin": {
+          "xyz": "0 0 -1.121",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint_Stand",
+        "type": "fixed",
+        "parent": "Link_Base",
+        "child": "Link_Stand",
+        "origin": {
+          "xyz": "0 0 0.981",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 0"
+        },
+        "limit": {}
+      }
+    ],
+    "models/tianji/urdf/components/central_stand_clean.urdf": [
+      {
+        "name": "base_root_joint",
+        "type": "fixed",
+        "parent": "base_root",
+        "child": "base_link",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "base_to_Link_Base_joint",
+        "type": "fixed",
+        "parent": "base_link",
+        "child": "Link_Base",
+        "origin": {
+          "xyz": "0 0 -1.121",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint_Stand",
+        "type": "fixed",
+        "parent": "Link_Base",
+        "child": "Link_Stand",
+        "origin": {
+          "xyz": "0 0 0.981",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 0"
+        },
+        "limit": {}
+      }
+    ],
+    "models/tianji/urdf/components/left_arm.urdf": [
+      {
+        "name": "Joint1_L",
+        "type": "revolute",
+        "parent": "Base_L",
+        "child": "Link1_L",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_L",
+        "type": "revolute",
+        "parent": "Link1_L",
+        "child": "Link2_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_L",
+        "type": "revolute",
+        "parent": "Link2_L",
+        "child": "Link3_L",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_L",
+        "type": "revolute",
+        "parent": "Link3_L",
+        "child": "Link4_L",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_L",
+        "type": "revolute",
+        "parent": "Link4_L",
+        "child": "Link5_L",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_L",
+        "type": "revolute",
+        "parent": "Link5_L",
+        "child": "Link6_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_L",
+        "type": "revolute",
+        "parent": "Link6_L",
+        "child": "Link7_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_L",
+        "type": "fixed",
+        "parent": "Link7_L",
+        "child": "ee_link_L",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      }
+    ],
+    "models/tianji/urdf/components/right_arm.urdf": [
+      {
+        "name": "Joint1_R",
+        "type": "revolute",
+        "parent": "Base_R",
+        "child": "Link1_R",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_R",
+        "type": "revolute",
+        "parent": "Link1_R",
+        "child": "Link2_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_R",
+        "type": "revolute",
+        "parent": "Link2_R",
+        "child": "Link3_R",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_R",
+        "type": "revolute",
+        "parent": "Link3_R",
+        "child": "Link4_R",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_R",
+        "type": "revolute",
+        "parent": "Link4_R",
+        "child": "Link5_R",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_R",
+        "type": "revolute",
+        "parent": "Link5_R",
+        "child": "Link6_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_R",
+        "type": "revolute",
+        "parent": "Link6_R",
+        "child": "Link7_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_R",
+        "type": "fixed",
+        "parent": "Link7_R",
+        "child": "ee_link_R",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      }
+    ],
+    "models/tianji/urdf/tianji_dual_stand.urdf": [
+      {
+        "name": "base_root_joint",
+        "type": "fixed",
+        "parent": "base_root",
+        "child": "base_link",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "base_to_Link_Base_joint",
+        "type": "fixed",
+        "parent": "base_link",
+        "child": "Link_Base",
+        "origin": {
+          "xyz": "0 0 -1.121",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint_Stand",
+        "type": "fixed",
+        "parent": "Link_Base",
+        "child": "Link_Stand",
+        "origin": {
+          "xyz": "0 0 0.981",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 0"
+        },
+        "limit": {}
+      },
+      {
+        "name": "Joint1_L",
+        "type": "revolute",
+        "parent": "Base_L",
+        "child": "Link1_L",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_L",
+        "type": "revolute",
+        "parent": "Link1_L",
+        "child": "Link2_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_L",
+        "type": "revolute",
+        "parent": "Link2_L",
+        "child": "Link3_L",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_L",
+        "type": "revolute",
+        "parent": "Link3_L",
+        "child": "Link4_L",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_L",
+        "type": "revolute",
+        "parent": "Link4_L",
+        "child": "Link5_L",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_L",
+        "type": "revolute",
+        "parent": "Link5_L",
+        "child": "Link6_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_L",
+        "type": "revolute",
+        "parent": "Link6_L",
+        "child": "Link7_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_L",
+        "type": "fixed",
+        "parent": "Link7_L",
+        "child": "ee_link_L",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "assembly_left_arm_mount_joint",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "Base_L",
+        "origin": {
+          "xyz": "0 0.037 0.14",
+          "rpy": "-1.570796326794897 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint1_R",
+        "type": "revolute",
+        "parent": "Base_R",
+        "child": "Link1_R",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_R",
+        "type": "revolute",
+        "parent": "Link1_R",
+        "child": "Link2_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_R",
+        "type": "revolute",
+        "parent": "Link2_R",
+        "child": "Link3_R",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_R",
+        "type": "revolute",
+        "parent": "Link3_R",
+        "child": "Link4_R",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_R",
+        "type": "revolute",
+        "parent": "Link4_R",
+        "child": "Link5_R",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_R",
+        "type": "revolute",
+        "parent": "Link5_R",
+        "child": "Link6_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_R",
+        "type": "revolute",
+        "parent": "Link6_R",
+        "child": "Link7_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_R",
+        "type": "fixed",
+        "parent": "Link7_R",
+        "child": "ee_link_R",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "assembly_right_arm_mount_joint",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "Base_R",
+        "origin": {
+          "xyz": "0 -0.037 0.14",
+          "rpy": "1.570796326794897 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      }
+    ],
+    "models/tianji/urdf/tianji_dual_stand_visual.urdf": [
+      {
+        "name": "base_root_joint",
+        "type": "fixed",
+        "parent": "base_root",
+        "child": "base_link",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "base_to_Link_Base_joint",
+        "type": "fixed",
+        "parent": "base_link",
+        "child": "Link_Base",
+        "origin": {
+          "xyz": "0 0 -1.121",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint_Stand",
+        "type": "fixed",
+        "parent": "Link_Base",
+        "child": "Link_Stand",
+        "origin": {
+          "xyz": "0 0 0.981",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 0"
+        },
+        "limit": {}
+      },
+      {
+        "name": "Joint1_L",
+        "type": "revolute",
+        "parent": "Base_L",
+        "child": "Link1_L",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_L",
+        "type": "revolute",
+        "parent": "Link1_L",
+        "child": "Link2_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_L",
+        "type": "revolute",
+        "parent": "Link2_L",
+        "child": "Link3_L",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_L",
+        "type": "revolute",
+        "parent": "Link3_L",
+        "child": "Link4_L",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_L",
+        "type": "revolute",
+        "parent": "Link4_L",
+        "child": "Link5_L",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_L",
+        "type": "revolute",
+        "parent": "Link5_L",
+        "child": "Link6_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_L",
+        "type": "revolute",
+        "parent": "Link6_L",
+        "child": "Link7_L",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_L",
+        "type": "fixed",
+        "parent": "Link7_L",
+        "child": "ee_link_L",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "assembly_left_arm_mount_joint",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "Base_L",
+        "origin": {
+          "xyz": "0 0.037 0.14",
+          "rpy": "-1.570796326794897 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "Joint1_R",
+        "type": "revolute",
+        "parent": "Base_R",
+        "child": "Link1_R",
+        "origin": {
+          "xyz": "0 0 0.1586",
+          "rpy": "0 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint2_R",
+        "type": "revolute",
+        "parent": "Link1_R",
+        "child": "Link2_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.0595",
+          "upper": "2.0595",
+          "effort": "35",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint3_R",
+        "type": "revolute",
+        "parent": "Link2_R",
+        "child": "Link3_R",
+        "origin": {
+          "xyz": "0 0.264 0",
+          "rpy": "-1.5708 0 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint4_R",
+        "type": "revolute",
+        "parent": "Link3_R",
+        "child": "Link4_R",
+        "origin": {
+          "xyz": "0.018 0 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-2.5307",
+          "upper": "0.7854",
+          "effort": "18",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint5_R",
+        "type": "revolute",
+        "parent": "Link4_R",
+        "child": "Link5_R",
+        "origin": {
+          "xyz": "0.018 -0.264 0",
+          "rpy": "-1.5708 0 3.1416"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-3.0194",
+          "upper": "3.0194",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint6_R",
+        "type": "revolute",
+        "parent": "Link5_R",
+        "child": "Link6_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.0472",
+          "upper": "1.0472",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "Joint7_R",
+        "type": "revolute",
+        "parent": "Link6_R",
+        "child": "Link7_R",
+        "origin": {
+          "xyz": "0 0 0",
+          "rpy": "1.5708 -1.5708 0"
+        },
+        "axis": {
+          "xyz": "0 0 1"
+        },
+        "limit": {
+          "lower": "-1.5708",
+          "upper": "1.5708",
+          "effort": "5.5",
+          "velocity": "3.1416"
+        }
+      },
+      {
+        "name": "ee_fixed_joint_R",
+        "type": "fixed",
+        "parent": "Link7_R",
+        "child": "ee_link_R",
+        "origin": {
+          "xyz": "0 -0.087 0",
+          "rpy": "0 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      },
+      {
+        "name": "assembly_right_arm_mount_joint",
+        "type": "fixed",
+        "parent": "Link_Stand",
+        "child": "Base_R",
+        "origin": {
+          "xyz": "0 -0.037 0.14",
+          "rpy": "1.570796326794897 0 0"
+        },
+        "axis": {},
+        "limit": {}
+      }
+    ]
+  }
+}

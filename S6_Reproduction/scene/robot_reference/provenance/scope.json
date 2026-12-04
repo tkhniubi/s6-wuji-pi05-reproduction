@@ -1,0 +1,17 @@
+{
+  "product_code_changed": false,
+  "running_window_interrupted": false,
+  "hardware_commands_sent": 0,
+  "published_to_external_service": false,
+  "excluded": [
+    "SDKs",
+    "device serials",
+    "private IP configuration",
+    "human trajectories",
+    "Wuji/Revo3 hand assets"
+  ],
+  "modified_export_tools": [
+    "validate_bundle.py: expected eight URDFs",
+    "build_preview.py: remove unrelated hands"
+  ]
+}

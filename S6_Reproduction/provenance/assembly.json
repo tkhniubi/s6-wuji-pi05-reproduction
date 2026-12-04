@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-04",
+  "task": "s6_sorting",
+  "checkpoint_step": 40000,
+  "archive_raw240_included": false,
+  "raw240_archive_bytes": 387987134816,
+  "dataset_episodes": 300,
+  "dataset_frames": 570006,
+  "dataset_videos": 900,
+  "source_runtime": "/home/dm/Project/GreatBay/Wuji_openai/s6_act300_inference/runtime/chopsticks",
+  "portable_scene_base": "/home/dm/Project/chopsticks/exports/tianji_wuji_s6_s8_scene_20261109",
+  "hardware_commands": 0,
+  "policy_runtime": "S6 frozen runtime; not S8",
+  "source_modifications": [
+    "portable redacted model identity",
+    "portable launcher and dataset paths"
+  ],
+  "new_closed_loop_task_success_rate_measured": false
+}

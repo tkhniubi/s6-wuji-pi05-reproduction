@@ -1,0 +1,20 @@
+{
+  "dataset_root": "/public_hw/home/eng_ywang/TKH/s6/datasets/lerobot/local/s6_sorting_300_20261101",
+  "expected_episodes": 300,
+  "validation_episodes": 20,
+  "includes_previous_episodes": true,
+  "global_batch": 64,
+  "gpus_per_job": 2,
+  "steps": 40000,
+  "monitor_steps": 2000,
+  "eval_every": 500,
+  "seed": 20261101,
+  "upload_poll_seconds": 7200,
+  "monitor_poll_seconds": 3600,
+  "automatic_submission_enabled": true,
+  "early_stopping": false,
+  "user_confirmed": "2026-11-02: both models single-node 2 H100, global batch64 (32/GPU), 40000 optimizer steps; new smoke/resume must pass before retiring the previous 4-GPU queued formal job.",
+  "deployment_revision": "two_gpu_20261102",
+  "pi05_memory_gib": 128,
+  "act_cache_memory_rounding_gib": 16
+}

@@ -1,0 +1,65 @@
+INFO:datasets:JAX version 0.5.3 available.
+INFO:2026-12-04 18:37:11,290:jax._src.xla_bridge:925: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:jax._src.xla_bridge:Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-12-04 18:37:11,292:jax._src.xla_bridge:925: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:jax._src.xla_bridge:Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:root:Loading model...
+STREAM_RESTORE 1/51 params.PaliGemma.llm.layers.mlp.gating_einsum.value
+STREAM_RESTORE 2/51 params.PaliGemma.llm.layers.mlp.linear.value
+STREAM_RESTORE 3/51 params.PaliGemma.llm.embedder.input_embedding.value
+STREAM_RESTORE 4/51 params.PaliGemma.llm.layers.mlp_1.gating_einsum.value
+STREAM_RESTORE 5/51 params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_0.kernel.value
+STREAM_RESTORE 6/51 params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_1.kernel.value
+STREAM_RESTORE 7/51 params.PaliGemma.llm.layers.attn.attn_vec_einsum.w.value
+STREAM_RESTORE 8/51 params.PaliGemma.llm.layers.attn.q_einsum.w.value
+STREAM_RESTORE 9/51 params.PaliGemma.llm.layers.mlp_1.linear.value
+STREAM_RESTORE 10/51 params.PaliGemma.llm.layers.pre_attention_norm_1.Dense_0.kernel.value
+STREAM_RESTORE 11/51 params.PaliGemma.llm.layers.pre_ffw_norm_1.Dense_0.kernel.value
+STREAM_RESTORE 12/51 params.PaliGemma.llm.layers.attn.attn_vec_einsum_1.w.value
+STREAM_RESTORE 13/51 params.PaliGemma.llm.layers.attn.q_einsum_1.w.value
+STREAM_RESTORE 14/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.key.kernel.value
+STREAM_RESTORE 15/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.out.kernel.value
+STREAM_RESTORE 16/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.query.kernel.value
+STREAM_RESTORE 17/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.value.kernel.value
+STREAM_RESTORE 18/51 params.PaliGemma.llm.layers.attn.kv_einsum.w.value
+STREAM_RESTORE 19/51 params.PaliGemma.llm.layers.attn.kv_einsum_1.w.value
+STREAM_RESTORE 20/51 params.PaliGemma.llm.final_norm_1.Dense_0.kernel.value
+STREAM_RESTORE 21/51 params.PaliGemma.img.head.kernel.value
+STREAM_RESTORE 22/51 params.time_mlp_in.kernel.value
+STREAM_RESTORE 23/51 params.time_mlp_out.kernel.value
+STREAM_RESTORE 24/51 params.PaliGemma.img.embedding.kernel.value
+STREAM_RESTORE 25/51 params.PaliGemma.img.pos_embedding.value
+STREAM_RESTORE 26/51 params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_0.bias.value
+STREAM_RESTORE 27/51 params.PaliGemma.llm.layers.pre_attention_norm_1.Dense_0.bias.value
+STREAM_RESTORE 28/51 params.PaliGemma.llm.layers.pre_ffw_norm_1.Dense_0.bias.value
+STREAM_RESTORE 29/51 params.PaliGemma.llm.layers.pre_attention_norm.scale.value
+STREAM_RESTORE 30/51 params.PaliGemma.llm.layers.pre_ffw_norm.scale.value
+STREAM_RESTORE 31/51 params.action_in_proj.kernel.value
+STREAM_RESTORE 32/51 params.action_out_proj.kernel.value
+STREAM_RESTORE 33/51 params.PaliGemma.img.Transformer.encoderblock.LayerNorm_0.bias.value
+STREAM_RESTORE 34/51 params.PaliGemma.img.Transformer.encoderblock.LayerNorm_0.scale.value
+STREAM_RESTORE 35/51 params.PaliGemma.img.Transformer.encoderblock.LayerNorm_1.bias.value
+STREAM_RESTORE 36/51 params.PaliGemma.img.Transformer.encoderblock.LayerNorm_1.scale.value
+STREAM_RESTORE 37/51 params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_1.bias.value
+STREAM_RESTORE 38/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.key.bias.value
+STREAM_RESTORE 39/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.out.bias.value
+STREAM_RESTORE 40/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.query.bias.value
+STREAM_RESTORE 41/51 params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.value.bias.value
+STREAM_RESTORE 42/51 params.PaliGemma.llm.final_norm_1.Dense_0.bias.value
+STREAM_RESTORE 43/51 params.PaliGemma.img.head.bias.value
+STREAM_RESTORE 44/51 params.PaliGemma.llm.final_norm.scale.value
+STREAM_RESTORE 45/51 params.PaliGemma.img.Transformer.encoder_norm.bias.value
+STREAM_RESTORE 46/51 params.PaliGemma.img.Transformer.encoder_norm.scale.value
+STREAM_RESTORE 47/51 params.PaliGemma.img.embedding.bias.value
+STREAM_RESTORE 48/51 params.action_in_proj.bias.value
+STREAM_RESTORE 49/51 params.time_mlp_in.bias.value
+STREAM_RESTORE 50/51 params.time_mlp_out.bias.value
+STREAM_RESTORE 51/51 params.action_out_proj.bias.value
+INFO:root:Norm stats not found in /home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/model/checkpoints/final40000/assets/pi05_s6_300_v1/local/s6_sorting_300_20261101, skipping.
+INFO:root:Loaded norm stats from /home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/model/checkpoints/final40000/assets/local/s6_sorting_300_20261101
+S6_POLICY_READY {"task": "S6 sorting", "observation_dim": 54, "effective_action_dim": 27, "model_action_dim": 32, "action_units": "rad", "action_space": "absolute_joint_targets", "action_horizon": 100, "control_hz": 30, "canonical_joint_names": ["Joint1_L", "Joint2_L", "Joint3_L", "Joint4_L", "Joint5_L", "Joint6_L", "Joint7_L", "l_thumb_cmc_flex", "l_thumb_cmc_abd", "l_thumb_mcp", "l_thumb_ip", "l_index_finger_mcp_flex", "l_index_finger_mcp_abd", "l_index_finger_pip", "l_index_finger_dip", "l_middle_finger_mcp_flex", "l_middle_finger_mcp_abd", "l_middle_finger_pip", "l_middle_finger_dip", "l_ring_finger_mcp_flex", "l_ring_finger_mcp_abd", "l_ring_finger_pip", "l_ring_finger_dip", "l_pinky_mcp_flex", "l_pinky_mcp_abd", "l_pinky_pip", "l_pinky_dip", "Joint1_R", "Joint2_R", "Joint3_R", "Joint4_R", "Joint5_R", "Joint6_R", "Joint7_R", "r_thumb_cmc_flex", "r_thumb_cmc_abd", "r_thumb_mcp", "r_thumb_ip", "r_index_finger_mcp_flex", "r_index_finger_mcp_abd", "r_index_finger_pip", "r_index_finger_dip", "r_middle_finger_mcp_flex", "r_middle_finger_mcp_abd", "r_middle_finger_pip", "r_middle_finger_dip", "r_ring_finger_mcp_flex", "r_ring_finger_mcp_abd", "r_ring_finger_pip", "r_ring_finger_dip", "r_pinky_mcp_flex", "r_pinky_mcp_abd", "r_pinky_pip", "r_pinky_dip"], "output_joint_names": ["Joint1_R", "Joint2_R", "Joint3_R", "Joint4_R", "Joint5_R", "Joint6_R", "Joint7_R", "r_thumb_cmc_flex", "r_thumb_cmc_abd", "r_thumb_mcp", "r_thumb_ip", "r_index_finger_mcp_flex", "r_index_finger_mcp_abd", "r_index_finger_pip", "r_index_finger_dip", "r_middle_finger_mcp_flex", "r_middle_finger_mcp_abd", "r_middle_finger_pip", "r_middle_finger_dip", "r_ring_finger_mcp_flex", "r_ring_finger_mcp_abd", "r_ring_finger_pip", "r_ring_finger_dip", "r_pinky_mcp_flex", "r_pinky_mcp_abd", "r_pinky_pip", "r_pinky_dip"], "server_id": "d77a57c98fff4183a07f07a7f8f065ad", "checkpoint": "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/model/checkpoints/final40000", "norm_sha256": "0dbf6486b3db244c502b29caf2b59860cc4bfbfa45a68976892fb6bd35c748e2", "num_steps": 10, "backend": "JAX", "policy_family": "pi05", "checkpoint_sha256": "6c4ecafa34044a261520443275657e41e221c1764db543b0208b8537f1187500", "checkpoint_step": 40000, "dataset_id": "local/s6_sorting_300_20261101", "config_name": "pi05_s6_300_v1", "transport": "s6_http_npz.v1", "source_commit": "be6b32540546fb4fdd274f5cc86a7f9a67148a4c", "output_transform": "Unnormalize -> AbsoluteActions(right_arm_7) -> right27", "load_seconds": 36.62009351099999, "warmup_seconds": 15.152507377000006, "warmup_observation": "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/model/fixtures/validation20/episode_000005_frame_000000.npz", "gpu_memory_stats_after_warmup": {"num_allocs": 2741, "bytes_in_use": 6808223744, "peak_bytes_in_use": 7011392768, "largest_alloc_size": 2415919104, "bytes_limit": 12445581312, "bytes_reserved": 0, "peak_bytes_reserved": 0, "largest_free_block_bytes": 0, "pool_bytes": 8592031744, "peak_pool_bytes": 8592031744}}
+INFO:root:"POST /infer HTTP/1.1" 200 -
+INFO:root:"POST /infer HTTP/1.1" 200 -
+INFO:root:"POST /infer HTTP/1.1" 200 -
+INFO:root:"POST /infer HTTP/1.1" 200 -
+INFO:root:"POST /infer HTTP/1.1" 200 -

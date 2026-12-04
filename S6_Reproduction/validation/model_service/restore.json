@@ -1,0 +1,494 @@
+{
+  "status": "PASS_ALL_LEAVES",
+  "source": "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/model/checkpoints/final40000/params",
+  "seconds": 36.19317200699999,
+  "leaves": [
+    {
+      "path": "params.PaliGemma.llm.layers.mlp.gating_einsum.value",
+      "shape": [
+        18,
+        2,
+        2048,
+        16384
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 4
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.mlp.linear.value",
+      "shape": [
+        18,
+        16384,
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.llm.embedder.input_embedding.value",
+      "shape": [
+        257152,
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.mlp_1.gating_einsum.value",
+      "shape": [
+        18,
+        2,
+        1024,
+        4096
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_0.kernel.value",
+      "shape": [
+        27,
+        1152,
+        4304
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_1.kernel.value",
+      "shape": [
+        27,
+        4304,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.attn.attn_vec_einsum.w.value",
+      "shape": [
+        18,
+        8,
+        256,
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.attn.q_einsum.w.value",
+      "shape": [
+        18,
+        8,
+        2048,
+        256
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.mlp_1.linear.value",
+      "shape": [
+        18,
+        4096,
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 2
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.pre_attention_norm_1.Dense_0.kernel.value",
+      "shape": [
+        18,
+        1024,
+        3072
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.pre_ffw_norm_1.Dense_0.kernel.value",
+      "shape": [
+        18,
+        1024,
+        3072
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.attn.attn_vec_einsum_1.w.value",
+      "shape": [
+        18,
+        8,
+        256,
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.attn.q_einsum_1.w.value",
+      "shape": [
+        18,
+        8,
+        1024,
+        256
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.key.kernel.value",
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.out.kernel.value",
+      "shape": [
+        27,
+        16,
+        72,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.query.kernel.value",
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.value.kernel.value",
+      "shape": [
+        27,
+        1152,
+        16,
+        72
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.attn.kv_einsum.w.value",
+      "shape": [
+        18,
+        2,
+        1,
+        2048,
+        256
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.attn.kv_einsum_1.w.value",
+      "shape": [
+        18,
+        2,
+        1,
+        1024,
+        256
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.final_norm_1.Dense_0.kernel.value",
+      "shape": [
+        1024,
+        3072
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.head.kernel.value",
+      "shape": [
+        1152,
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.time_mlp_in.kernel.value",
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.time_mlp_out.kernel.value",
+      "shape": [
+        1024,
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.embedding.kernel.value",
+      "shape": [
+        14,
+        14,
+        3,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.pos_embedding.value",
+      "shape": [
+        1,
+        256,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_0.bias.value",
+      "shape": [
+        27,
+        4304
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.pre_attention_norm_1.Dense_0.bias.value",
+      "shape": [
+        18,
+        3072
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.pre_ffw_norm_1.Dense_0.bias.value",
+      "shape": [
+        18,
+        3072
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.pre_attention_norm.scale.value",
+      "shape": [
+        18,
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.layers.pre_ffw_norm.scale.value",
+      "shape": [
+        18,
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.action_in_proj.kernel.value",
+      "shape": [
+        32,
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.action_out_proj.kernel.value",
+      "shape": [
+        1024,
+        32
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.LayerNorm_0.bias.value",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.LayerNorm_0.scale.value",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.LayerNorm_1.bias.value",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.LayerNorm_1.scale.value",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MlpBlock_0.Dense_1.bias.value",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.key.bias.value",
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.out.bias.value",
+      "shape": [
+        27,
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.query.bias.value",
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoderblock.MultiHeadDotProductAttention_0.value.bias.value",
+      "shape": [
+        27,
+        16,
+        72
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.final_norm_1.Dense_0.bias.value",
+      "shape": [
+        3072
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.head.bias.value",
+      "shape": [
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.llm.final_norm.scale.value",
+      "shape": [
+        2048
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoder_norm.bias.value",
+      "shape": [
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.Transformer.encoder_norm.scale.value",
+      "shape": [
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.PaliGemma.img.embedding.bias.value",
+      "shape": [
+        1152
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.action_in_proj.bias.value",
+      "shape": [
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.time_mlp_in.bias.value",
+      "shape": [
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.time_mlp_out.bias.value",
+      "shape": [
+        1024
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    },
+    {
+      "path": "params.action_out_proj.bias.value",
+      "shape": [
+        32
+      ],
+      "dtype": "bfloat16",
+      "chunks_read": 1
+    }
+  ]
+}

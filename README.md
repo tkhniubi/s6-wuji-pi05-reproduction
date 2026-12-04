@@ -6,7 +6,7 @@
 
 300 条 LeRobot 示教（570,006 帧、900 个 RGB 视频），对应 π0.5 第 **40,000 步**权重，固定 **280 条训练 / 20 条验证**。
 
-> **发布进行中**：大型数据与权重正在上传到 [Releases](https://github.com/tkhniubi/s6-wuji-pi05-reproduction/releases)。天机模型标注 Proprietary，公开再分发授权仍待确认，当前源码快照不包含其几何资产，不能视为完整可运行场景。以 `PUBLICATION_STATUS.json` 为准。
+> **发布进行中**：大型数据与权重正在上传到 [Releases](https://github.com/tkhniubi/s6-wuji-pi05-reproduction/releases)。天机模型已由仓库所有者确认具备公开再分发授权，URDF、网格和派生USD已补齐；仍保留Proprietary标记。以 `PUBLICATION_STATUS.json` 为准。
 
 ## 内容与验证
 
@@ -40,6 +40,6 @@ python3 download_release.py --component s6_pi05_40000
 
 ## 许可边界
 
-原创复现代码采用Apache-2.0；第三方源码保留各自许可。π0.5衍生权重受随附Gemma条款约束，不能视为全包统一Apache许可；天机Proprietary资产需要另行授权。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[NOTICE](NOTICE) 和 [LICENSE_GEMMA.txt](LICENSE_GEMMA.txt)。
+原创复现代码采用Apache-2.0；第三方源码保留各自许可。π0.5衍生权重受随附Gemma条款约束，不能视为全包统一Apache许可；天机Proprietary资产已获本次公开再分发授权，但不改为Apache许可。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)、[NOTICE](NOTICE) 和 [LICENSE_GEMMA.txt](LICENSE_GEMMA.txt)。
 
 LeRobot是训练数据组织格式；URDF描述机器人关节与几何；H8表示每执行8个30 Hz动作重新预测一次。

@@ -7,7 +7,7 @@ The Apache-2.0 license at the repository root applies to original reproduction g
 - Isaac Lab retains its BSD license and additional included third-party notices.
 - Wuji Hand 2 Beta2 URDF/meshes retain upstream MIT notices, commit `4c1073d0a3ad1daaf6546d219db751d8448d3888`.
 - RealSense and other included assets retain their own notices.
-- Tianji models are marked Proprietary upstream. Public redistribution authorization is pending; those geometry files are not in this initial source commit. Any subsequent authorized redistribution will retain that original license status.
+- Tianji models are marked Proprietary upstream. The repository owner explicitly confirmed public redistribution authorization on 2026-12-04. URDF, meshes and derived USD are included under that authorization, retaining their original license status; see REDISTRIBUTION_AUTHORIZATION.json.
 - LeRobot demonstrations are project-generated simulated observations and joint targets. A separate data reuse license has not been asserted by this publication; public accessibility alone does not replace applicable rights and source-asset terms.
 
 Fine-tuning and portable-launcher changes are documented in the included README and validation files. No upstream endorsement is implied.

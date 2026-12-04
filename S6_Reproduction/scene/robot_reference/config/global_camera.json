@@ -1,0 +1,59 @@
+{
+  "resolution": [
+    848,
+    480
+  ],
+  "rate_hz": 30,
+  "stream": {
+    "model": "D455",
+    "reference_color_K": [
+      425.96295166015625,
+      0.0,
+      428.23773193359375,
+      0.0,
+      424.9830017089844,
+      234.69248962402344,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reference_color_D_not_applied": [
+      -0.05212617293000221,
+      0.05629323795437813,
+      -0.00026893321773968637,
+      9.434435924049467e-06,
+      -0.017693066969513893
+    ],
+    "depth_valid_range_m": [
+      0.6,
+      6.0
+    ],
+    "body_size_m": [
+      0.026,
+      0.124,
+      0.029
+    ],
+    "parent": "Link_Stand",
+    "eye_m": [
+      0.085,
+      -0.0115,
+      0.56701165929953
+    ],
+    "target_m": [
+      0.6149192642332049,
+      -0.0115,
+      -0.28103643685689594
+    ],
+    "up": [
+      0,
+      0,
+      1
+    ],
+    "mount_design": "CENTRAL_BASE_UPRIGHT_LOCKED_TILT_VIDEO6",
+    "mount_visible": false,
+    "base_top_in_parent_m": 0.2,
+    "pitch_down_deg": 58.0,
+    "mount_reference": "User video(6).mp4: central fixed base, upright, forward top, lockable pitch; geometry dimensions unmeasured"
+  },
+  "scope": "Simulation mount geometry; no physical hand-eye calibration"
+}

@@ -1,0 +1,68 @@
++ set -euo pipefail
++++ dirname /home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/run_scene.sh
+++ cd /home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene
+++ pwd
++ bundle_root=/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene
++ sim_install=/home/dm/software/isaacsim-5.1.0
++ [[ -z /home/dm/software/isaacsim-5.1.0 ]]
++ [[ ! -f /home/dm/software/isaacsim-5.1.0/python.sh ]]
++ export TERM=xterm PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
++ TERM=xterm
++ PYTHONDONTWRITEBYTECODE=1
++ OPENBLAS_NUM_THREADS=1
++ OMP_NUM_THREADS=1
++ export ROS_LOCALHOST_ONLY=1 ROS_DOMAIN_ID=232
++ ROS_LOCALHOST_ONLY=1
++ ROS_DOMAIN_ID=232
++ export ISAACLAB_PATH=/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/vendor/IsaacLab
++ ISAACLAB_PATH=/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/vendor/IsaacLab
++ [[ -n /home/dm/miniconda3/envs/chopsticks ]]
++ [[ -x /home/dm/miniconda3/envs/chopsticks/bin/python ]]
++ set +u
++ source /home/dm/software/isaacsim-5.1.0/setup_conda_env.sh
+++++ dirname /home/dm/software/isaacsim-5.1.0/setup_conda_env.sh
++++ cd /home/dm/software/isaacsim-5.1.0
++++ pwd
+++ SCRIPT_DIR=/home/dm/software/isaacsim-5.1.0
+++ '[' -n '' ']'
++++ realpath -s /home/dm/software/isaacsim-5.1.0
+++ MY_DIR=/home/dm/software/isaacsim-5.1.0
+++ export CARB_APP_PATH=/home/dm/software/isaacsim-5.1.0/kit
+++ CARB_APP_PATH=/home/dm/software/isaacsim-5.1.0/kit
+++ export EXP_PATH=/home/dm/software/isaacsim-5.1.0/apps
+++ EXP_PATH=/home/dm/software/isaacsim-5.1.0/apps
+++ export ISAAC_PATH=/home/dm/software/isaacsim-5.1.0
+++ ISAAC_PATH=/home/dm/software/isaacsim-5.1.0
+++ cd /home/dm/software/isaacsim-5.1.0
+++ . ./setup_python_env.sh
++++++ dirname ./setup_python_env.sh
+++++ cd .
+++++ pwd
++++ SCRIPT_DIR=/home/dm/software/isaacsim-5.1.0
++++ export PYTHONPATH=:/home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11:/home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11/site-packages:/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
++++ PYTHONPATH=:/home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11:/home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11/site-packages:/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
++++ export LD_LIBRARY_PATH=:/home/dm/software/isaacsim-5.1.0/.:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot.schema/plugins/lib:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/plugins:/home/dm/software/isaacsim-5.1.0/kit/libs/iray:/home/dm/software/isaacsim-5.1.0/kit/plugins:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/kit/plugins/carb_gfx:/home/dm/software/isaacsim-5.1.0/kit/plugins/rtx:/home/dm/software/isaacsim-5.1.0/kit/plugins/gpu.foundation
++++ LD_LIBRARY_PATH=:/home/dm/software/isaacsim-5.1.0/.:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot.schema/plugins/lib:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/plugins:/home/dm/software/isaacsim-5.1.0/kit/libs/iray:/home/dm/software/isaacsim-5.1.0/kit/plugins:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/kit/plugins/carb_gfx:/home/dm/software/isaacsim-5.1.0/kit/plugins/rtx:/home/dm/software/isaacsim-5.1.0/kit/plugins/gpu.foundation
+++ cd /home/dm/xhs
++++ echo :/home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11:/home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11/site-packages:/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
++++ tr : '\n'
++++ grep -v /home/dm/software/isaacsim-5.1.0/kit/python/lib/python3.11
++++ tr '\n' :
++++ sed 's/:$//'
+++ export PYTHONPATH=:/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
+++ PYTHONPATH=:/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
++ set -u
++ [[ -r /home/dm/miniconda3/envs/chopsticks/lib/libstdc++.so.6 ]]
++ export LD_PRELOAD=/home/dm/miniconda3/envs/chopsticks/lib/libstdc++.so.6
++ LD_PRELOAD=/home/dm/miniconda3/envs/chopsticks/lib/libstdc++.so.6
++ sim_python=/home/dm/miniconda3/envs/chopsticks/bin/python
++ export PYTHONPATH=/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/vendor/IsaacLab/source/isaaclab:/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/runtime/source/chopsticks_lab::/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
++ PYTHONPATH=/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/vendor/IsaacLab/source/isaaclab:/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/runtime/source/chopsticks_lab::/home/dm/software/isaacsim-5.1.0/python_packages:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.simulation_app:/home/dm/software/isaacsim-5.1.0/extsDeprecated/omni.isaac.kit:/home/dm/software/isaacsim-5.1.0/kit/kernel/py:/home/dm/software/isaacsim-5.1.0/kit/plugins/bindings-python:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.robot_motion.lula/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/isaacsim.asset.exporter.urdf/pip_prebundle:/home/dm/software/isaacsim-5.1.0/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.core_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.isaac.ml_archive/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.compute/pip_prebundle:/home/dm/software/isaacsim-5.1.0/exts/omni.pip.cloud/pip_prebundle
++ exec /home/dm/miniconda3/envs/chopsticks/bin/python /home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/scripts/scene.py --headless --seconds 1 --output /home/dm/xhs/outputs/s6_reproduction_20261204/work/scene_smoke
+Traceback (most recent call last):
+  File "/home/dm/xhs/outputs/s6_reproduction_20261204/S6_Reproduction/scene/scripts/scene.py", line 23, in <module>
+    a.output=(a.output or ROOT/'runs'/f'{a.task}_{time.time_ns()}').resolve();a.output.mkdir(parents=True,exist_ok=False)
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dm/miniconda3/envs/chopsticks/lib/python3.11/pathlib.py", line 1116, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/home/dm/xhs/outputs/s6_reproduction_20261204/work/scene_smoke'

@@ -1,0 +1,157 @@
+{
+  "date": "2026-10-29",
+  "status": "PASS",
+  "current_session": "20261029_094459_166809",
+  "task": "s6_sorting",
+  "generated_visual_urdf_sha256": "a36d34d09233ad5b1ffe6e3e89d09cbbd00d189ef91758cfda45059db370101f",
+  "generated_urdf_matches_portable_except_mesh_paths": true,
+  "all_vendor_lock_hashes_match": [
+    {
+      "source": "src/daimon_descriptions/daimon_robot_description/assemblies/tj_fx_lite_dual_5kg.yaml",
+      "sha256": "68260b2a671f87797b1ae91aaedc63a1c073c62148bbed513249cbd8be895a3f",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/config/components.yaml",
+      "sha256": "5ee02a49745463a0ad4cc3da56346ba18592df81212a9872da5facd3597893fe",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/urdf/stands/tj_fx_lite_stand.urdf",
+      "sha256": "8acad90048f4049814ac02e91573a609f13203c273476873955dcdf067409283",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_left_arm.urdf",
+      "sha256": "6c737e4c1daf80a90304cd8ad12bc58dca156540fd887ebaaf19ccbe1671a8db",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_right_arm.urdf",
+      "sha256": "4e717811389d3750b750a56c0d0ae6aa77af54ac582448064fa223a7c2247099",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Base.STL",
+      "sha256": "95b3f71bb8c0c1236a62dd622a2973252be0817880d13bdda1daabc6e1e11433",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Stand.STL",
+      "sha256": "5b550a122b8f819a5237fff1bba3568ccf4a56ce19305de0e897fbdb72148113",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Base_L.STL",
+      "sha256": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link1_L.STL",
+      "sha256": "d34b22db1280e233435425c8ecc94f4323652458dbae6a767cd04ed18c9b1f81",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link2_L.STL",
+      "sha256": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link3_L.STL",
+      "sha256": "4acee6cf5846c46485758edef05659f7b34d2854c0df2fbf5df630a537401b56",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link4_L.STL",
+      "sha256": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link5_L.STL",
+      "sha256": "f69eaea9cfe6ff92ef49cd7b77ac576a3a1d67aa1e80c8b6ba42dc92833b3884",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link6_L.STL",
+      "sha256": "370d1ca5e176d3661d72acb06805b9e7066380358995ff44612b0f114127820d",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link7_L.STL",
+      "sha256": "9a304a3eddd05288f92318b3bdab57fe43e6ced8b45ab5c6fe9ed682e85e68e6",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Base_R.STL",
+      "sha256": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link1_R.STL",
+      "sha256": "3e64da8f8dfbd1d1ed4ff9deb41d5ba6a48f28f2fdb7c31cdf68e1ddec191a76",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link2_R.STL",
+      "sha256": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link3_R.STL",
+      "sha256": "5f447ce4639dff4a9ba0e5b6ee1cdead0ad5a06f87f325fae9a0e78cc90d3440",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link4_R.STL",
+      "sha256": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link5_R.STL",
+      "sha256": "5c2b41a04aa6116813990720d07ac9c73b54da427c7bfd004fd6c1441f60a17b",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link6_R.STL",
+      "sha256": "b358d960a7b48bc01a91ba8595601ba8636eaef6374c440ee47b59d3d94d96c3",
+      "status": "PASS"
+    },
+    {
+      "source": "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link7_R.STL",
+      "sha256": "b5800d74d62b8749c6449d8cef9a4ab9e6a78fe32bf2277ee29ca27d4e55a0ff",
+      "status": "PASS"
+    }
+  ],
+  "current_loaded_usd_layers": [
+    {
+      "path": "assets/usd/generated/tianji_fx_lite_dual_5kg_no_ee_visual.usd",
+      "bytes": 2168,
+      "sha256": "0491c59c37cc8e9edc03d59ad5e40a1030c664246da16c9a66c8df4a94fb2dff"
+    },
+    {
+      "path": "assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_physics.usd",
+      "bytes": 5442,
+      "sha256": "c779e1035cc66972aea71d1fdf58af78e2ba1c00d862678011499baceeb6bd65"
+    },
+    {
+      "path": "assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_base.usd",
+      "bytes": 42395092,
+      "sha256": "540348658ad343103ca28fddb908b240345affb23a29d3b2b71f8767839355d2"
+    },
+    {
+      "path": "assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_sensor.usd",
+      "bytes": 681,
+      "sha256": "fc2b69afc1ca146c97574434b7da833679daa684911d466a57f6d18818a7f5d8"
+    },
+    {
+      "path": "assets/usd/generated/configuration/tianji_fx_lite_dual_5kg_no_ee_visual_robot.usd",
+      "bytes": 2314,
+      "sha256": "fc2a98aedb1452271d0a2272c49b62ef5583e92326afc02ff9889b925c151942"
+    }
+  ],
+  "scene_constructor_unchanged_since_checked_export": true,
+  "mount_constructor_unchanged_since_checked_export": true,
+  "camera_geometry_functions_unchanged_since_checked_export": true,
+  "camera_geometry_configuration_matches": true,
+  "reuse": "Selected arm, stand and camera-support assets from verified 2026-10-23 export; rechecked against current inputs."
+}

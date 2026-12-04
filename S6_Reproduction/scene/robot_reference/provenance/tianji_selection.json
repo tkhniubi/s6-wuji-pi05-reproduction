@@ -1,0 +1,77 @@
+{
+  "assembly_reference": "tj_fx_lite_dual_5kg",
+  "derived_assembly": "tj_fx_lite_dual_5kg_without_end_effectors",
+  "source_commit": "399f69dab5fcfbe89199cefe3237be7fcb7c434d",
+  "components": {
+    "stand": "urdf/stands/tj_fx_lite_stand.urdf",
+    "left_arm": "urdf/arms/tj_fx_5kg_left_arm.urdf",
+    "right_arm": "urdf/arms/tj_fx_5kg_right_arm.urdf"
+  },
+  "mounts": {
+    "left": {
+      "parent": "Link_Stand",
+      "child": "Base_L",
+      "xyz": [
+        0.0,
+        0.037,
+        0.14
+      ],
+      "rpy": [
+        -1.5707963267948966,
+        0.0,
+        0.0
+      ]
+    },
+    "right": {
+      "parent": "Link_Stand",
+      "child": "Base_R",
+      "xyz": [
+        0.0,
+        -0.037,
+        0.14
+      ],
+      "rpy": [
+        1.5707963267948966,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "expected": {
+    "root_link": "base_root",
+    "right_tip_link": "ee_link_R",
+    "left_tip_link": "ee_link_L",
+    "link_count": 22,
+    "joint_count": 21
+  },
+  "geometry_cleanup": {
+    "strip_link_geometry": [
+      {
+        "link": "base_link",
+        "expected_visual_count": 1,
+        "expected_collision_count": 1,
+        "expected_origin_xyz": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "expected_origin_rpy": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "expected_box_size": [
+          0.08,
+          0.08,
+          1.2
+        ],
+        "reason": "upstream semi-transparent kinematics helper box; preserve link, inertial, and fixed joints"
+      }
+    ]
+  },
+  "identity_status": {
+    "selection_basis": "historical read-only robot name M6S-Lite-CCS-615-B plus local assembly naming",
+    "serial_to_exact_geometry_verified_by_supplier": false,
+    "physical_machine_geometry_match": "NOT VERIFIED"
+  }
+}

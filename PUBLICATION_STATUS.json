@@ -1,7 +1,7 @@
 {
   "status": "UPLOADING",
   "large_payload": "release v1.0.0",
-  "tianji_geometry": "PENDING_REDISTRIBUTION_AUTHORIZATION",
+  "tianji_geometry": "INCLUDED_USER_CONFIRMED_REDISTRIBUTION_AUTHORIZATION",
   "original_local_archive_sha256": "9aad2a1afa9b0e6e02e23f82d962082818df72c0edf50783a6f4d7e16209c0dd",
   "public_source_redactions": [
     "S6_Reproduction/scene/runtime/source/chopsticks_lab/chopsticks_lab/teleop/video_health.py",

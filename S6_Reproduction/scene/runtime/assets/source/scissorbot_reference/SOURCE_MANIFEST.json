@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/jiangranlv/ScissorBot",
+  "commit": "99614c1ea2b99b06702d9479fe0ca1d4656fbb12",
+  "license": "CC BY-NC 4.0 (repository README)",
+  "use": "Local research CAD reuse and cutting source review; original solver not installed or executed",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2047,
+      "sha256": "72a9db6b59dba6d7c22d7562c8e25e33596e5a00e32ef62815f3a163227c4457"
+    },
+    {
+      "path": "src/cutting.py",
+      "bytes": 34433,
+      "sha256": "95f6e36a84e7d693d17c7b83af4619db722a93d93e5bfd43928ede54e85ecde9"
+    },
+    {
+      "path": "config/paper_cutting_game_realworld_fast.yaml",
+      "bytes": 4806,
+      "sha256": "7be8c198e617350da6f04db1344dc2ffddd913bad1d0e1fb83b377af81c76809"
+    },
+    {
+      "path": "assets/scissor/only_scissors/meshes/link_r.STL",
+      "bytes": 12384,
+      "sha256": "021ce00c5eb9addddb35532731cab23eb174d05a747d529d8bacc6162fb6b0f4"
+    },
+    {
+      "path": "assets/scissor/only_scissors/meshes/link_l.STL",
+      "bytes": 12384,
+      "sha256": "e517ddccd3495cb9d178204eef890228d7e5d1dfb69bb3f4000be4dfd6e33314"
+    },
+    {
+      "path": "assets/scissor/only_scissors/urdf/only_scissors.urdf",
+      "bytes": 2358,
+      "sha256": "0a6dcd4a118e6c15c20aa568388691d3e5be91128139143ae0a9183a3400e88b"
+    }
+  ]
+}
