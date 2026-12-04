@@ -1,0 +1,20 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/tongs_10_pivot.npz",
+  "bounds": [
+    [
+      -0.07725519019365311,
+      -0.013450214653724946,
+      -0.0049977898597717285
+    ],
+    [
+      -0.041255190193653105,
+      0.011006459593772888,
+      0.0050612399354577065
+    ]
+  ],
+  "vertices": 47,
+  "faces": 90,
+  "source": "SPLIT_FROM_EXISTING_DEXJOCO_MESH",
+  "sha256": "dec1bdf13f3aeef1f6556898a03c2d53f1300621329272ddbfd066ae049f7eda",
+  "convex": true
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source_repository": "http://gitlab.dmrobot.com/track.yao/ros2_ws_tianji.git",
+  "source_commit": "399f69dab5fcfbe89199cefe3237be7fcb7c434d",
+  "source_root_env": "TIANJI_ROS_WS",
+  "source_root_default": "/home/dm/tianji/ros2_ws_tianji",
+  "assembly_reference": "m6_dual_5kg",
+  "derived_assembly": "m6_dual_5kg_without_end_effectors",
+  "component_root": "src/daimon_descriptions_component",
+  "components": {
+    "stand": "urdf/stands/m6_stand.urdf",
+    "left_arm": "urdf/arms/tj_fx_5kg_left_arm.urdf",
+    "right_arm": "urdf/arms/tj_fx_5kg_right_arm.urdf"
+  },
+  "mounts": {
+    "left": {
+      "parent": "base_link",
+      "child": "Base_L",
+      "xyz": [0.0, 0.047, 0.0],
+      "rpy": [-1.5707963267948966, 0.0, 0.0]
+    },
+    "right": {
+      "parent": "base_link",
+      "child": "Base_R",
+      "xyz": [0.0, -0.047, 0.0],
+      "rpy": [1.5707963267948966, 0.0, 0.0]
+    }
+  },
+  "expected": {
+    "root_link": "base_link",
+    "right_tip_link": "ee_link_R",
+    "left_tip_link": "ee_link_L",
+    "link_count_without_dummy_root": 19,
+    "joint_count_without_dummy_root": 18
+  },
+  "sha256": {
+    "src/daimon_descriptions_component/config/components.yaml": "5ee02a49745463a0ad4cc3da56346ba18592df81212a9872da5facd3597893fe",
+    "src/daimon_descriptions_component/urdf/stands/m6_stand.urdf": "ee21874148b20976ff716f1a79390ff4b7d7acd5eb90506f54c57ecbf0ffef26",
+    "src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_left_arm.urdf": "6c737e4c1daf80a90304cd8ad12bc58dca156540fd887ebaaf19ccbe1671a8db",
+    "src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_right_arm.urdf": "4e717811389d3750b750a56c0d0ae6aa77af54ac582448064fa223a7c2247099",
+    "src/daimon_descriptions_component/meshes/stands/m6/stand_base_link.STL": "7da997a8f6e602e6a4488295d83288f2183d5c1dd16503cbf15a258d8d688e99",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link7_R.STL": "b5800d74d62b8749c6449d8cef9a4ab9e6a78fe32bf2277ee29ca27d4e55a0ff"
+  },
+  "notes": [
+    "The vendor assembly includes legacy grippers on both arms; this derived assembly intentionally excludes both.",
+    "Source visual meshes are also used as collision meshes upstream and are not accepted as final simulation collision geometry.",
+    "Remote GitLab head was not verified because repository authentication was unavailable."
+  ]
+}
+

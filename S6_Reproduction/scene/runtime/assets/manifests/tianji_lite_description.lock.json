@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "source_repository": "http://gitlab.dmrobot.com/track.yao/ros2_ws_tianji.git",
+  "source_commit": "399f69dab5fcfbe89199cefe3237be7fcb7c434d",
+  "source_root_env": "TIANJI_ROS_WS",
+  "source_root_default": "/home/dm/tianji/ros2_ws_tianji",
+  "assembly_reference": "tj_fx_lite_dual_5kg",
+  "assembly_reference_path": "src/daimon_descriptions/daimon_robot_description/assemblies/tj_fx_lite_dual_5kg.yaml",
+  "derived_assembly": "tj_fx_lite_dual_5kg_without_end_effectors",
+  "require_all_referenced_meshes_locked": true,
+  "component_root": "src/daimon_descriptions_component",
+  "components": {
+    "stand": "urdf/stands/tj_fx_lite_stand.urdf",
+    "left_arm": "urdf/arms/tj_fx_5kg_left_arm.urdf",
+    "right_arm": "urdf/arms/tj_fx_5kg_right_arm.urdf"
+  },
+  "mounts": {
+    "left": {
+      "parent": "Link_Stand",
+      "child": "Base_L",
+      "xyz": [0.0, 0.037, 0.14],
+      "rpy": [-1.5707963267948966, 0.0, 0.0]
+    },
+    "right": {
+      "parent": "Link_Stand",
+      "child": "Base_R",
+      "xyz": [0.0, -0.037, 0.14],
+      "rpy": [1.5707963267948966, 0.0, 0.0]
+    }
+  },
+  "geometry_cleanup": {
+    "strip_link_geometry": [
+      {
+        "link": "base_link",
+        "expected_visual_count": 1,
+        "expected_collision_count": 1,
+        "expected_origin_xyz": [0.0, 0.0, 0.5],
+        "expected_origin_rpy": [0.0, 0.0, 0.0],
+        "expected_box_size": [0.08, 0.08, 1.2],
+        "reason": "upstream semi-transparent kinematics helper box; preserve link, inertial, and fixed joints"
+      }
+    ]
+  },
+  "expected": {
+    "root_link": "base_root",
+    "right_tip_link": "ee_link_R",
+    "left_tip_link": "ee_link_L",
+    "link_count": 22,
+    "joint_count": 21
+  },
+  "sha256": {
+    "src/daimon_descriptions/daimon_robot_description/assemblies/tj_fx_lite_dual_5kg.yaml": "68260b2a671f87797b1ae91aaedc63a1c073c62148bbed513249cbd8be895a3f",
+    "src/daimon_descriptions_component/config/components.yaml": "5ee02a49745463a0ad4cc3da56346ba18592df81212a9872da5facd3597893fe",
+    "src/daimon_descriptions_component/urdf/stands/tj_fx_lite_stand.urdf": "8acad90048f4049814ac02e91573a609f13203c273476873955dcdf067409283",
+    "src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_left_arm.urdf": "6c737e4c1daf80a90304cd8ad12bc58dca156540fd887ebaaf19ccbe1671a8db",
+    "src/daimon_descriptions_component/urdf/arms/tj_fx_5kg_right_arm.urdf": "4e717811389d3750b750a56c0d0ae6aa77af54ac582448064fa223a7c2247099",
+    "src/daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Base.STL": "95b3f71bb8c0c1236a62dd622a2973252be0817880d13bdda1daabc6e1e11433",
+    "src/daimon_descriptions_component/meshes/stands/tj_fx_lite/Link_Stand.STL": "5b550a122b8f819a5237fff1bba3568ccf4a56ce19305de0e897fbdb72148113",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Base_L.STL": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link1_L.STL": "d34b22db1280e233435425c8ecc94f4323652458dbae6a767cd04ed18c9b1f81",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link2_L.STL": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link3_L.STL": "4acee6cf5846c46485758edef05659f7b34d2854c0df2fbf5df630a537401b56",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link4_L.STL": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link5_L.STL": "f69eaea9cfe6ff92ef49cd7b77ac576a3a1d67aa1e80c8b6ba42dc92833b3884",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link6_L.STL": "370d1ca5e176d3661d72acb06805b9e7066380358995ff44612b0f114127820d",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/left/Link7_L.STL": "9a304a3eddd05288f92318b3bdab57fe43e6ced8b45ab5c6fe9ed682e85e68e6",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Base_R.STL": "268a09e335f69f1509be7cc47e2c039e00647f8fb49c7fafadcf53f164532baa",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link1_R.STL": "3e64da8f8dfbd1d1ed4ff9deb41d5ba6a48f28f2fdb7c31cdf68e1ddec191a76",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link2_R.STL": "75e99bb1a7d2ef0d5c4e5bfc30afc5e396acfa6b5cfd3ad9973b01d551550ed0",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link3_R.STL": "5f447ce4639dff4a9ba0e5b6ee1cdead0ad5a06f87f325fae9a0e78cc90d3440",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link4_R.STL": "aafd2b1869e350979c38f540e4f8c38a948dd3abb043cd66034d87066737ea54",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link5_R.STL": "5c2b41a04aa6116813990720d07ac9c73b54da427c7bfd004fd6c1441f60a17b",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link6_R.STL": "b358d960a7b48bc01a91ba8595601ba8636eaef6374c440ee47b59d3d94d96c3",
+    "src/daimon_descriptions_component/meshes/arms/tj_fx_5kg/right/Link7_R.STL": "b5800d74d62b8749c6449d8cef9a4ab9e6a78fe32bf2277ee29ca27d4e55a0ff"
+  },
+  "identity_status": {
+    "selection_basis": "historical read-only robot name M6S-Lite-CCS-615-B plus local assembly naming",
+    "serial_to_exact_geometry_verified_by_supplier": false,
+    "physical_machine_geometry_match": "NOT VERIFIED"
+  },
+  "notes": [
+    "This is a preferred simulation candidate, not supplier confirmation that serial 99B0008A268 exactly matches these meshes.",
+    "The upstream Lite stand base_link contains a translucent 0.08 x 0.08 x 1.2 m helper box; the locked cleanup removes only that visual and collision while retaining the frame, inertial, and fixed joints.",
+    "The vendor assembly includes legacy grippers on both arms; this derived assembly intentionally excludes both.",
+    "Source high-detail collision meshes are not accepted as final simulation collision geometry."
+  ]
+}

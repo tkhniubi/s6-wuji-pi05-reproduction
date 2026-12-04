@@ -1,0 +1,20 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/tongs_10_jaw.npz",
+  "bounds": [
+    [
+      -0.09422945976257324,
+      -0.000986219965852797,
+      -0.004910151935846516
+    ],
+    [
+      -0.07725519019365311,
+      0.010697334629792265,
+      0.004090455403681956
+    ]
+  ],
+  "vertices": 26,
+  "faces": 48,
+  "source": "SPLIT_FROM_EXISTING_DEXJOCO_MESH",
+  "sha256": "58622e023df57adfe6254a250b022f83f46b1f6fcd8d55b1603af6f5169343b0",
+  "convex": true
+}

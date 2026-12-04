@@ -1,0 +1,20 @@
+{
+  "path": "assets/generated/dex_tasks/scissors_profiles/c5f72c7c62a329a11e27/scissors_tang_r_open.npz",
+  "bounds": [
+    [
+      -0.03646828517778427,
+      0.014997805176149188,
+      -0.0075
+    ],
+    [
+      -0.021344684568358634,
+      0.03199241358008576,
+      -0.0014999999999999996
+    ]
+  ],
+  "vertices": 8,
+  "faces": 12,
+  "source": "ORIGINAL_EXTERNAL_TAPERED_TANG_V2",
+  "sha256": "9684088a335dbb6992de7601cdd2e15eb7940f84cb21b21f3352c8df49bbf155",
+  "convex": true
+}

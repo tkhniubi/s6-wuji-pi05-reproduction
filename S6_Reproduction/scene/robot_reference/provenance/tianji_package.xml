@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>daimon_descriptions_component</name>
+  <version>0.1.0</version>
+  <description>Standalone URDF components for Daimon robot arms, stands, and end effectors.</description>
+  <maintainer email="ubuntu@todo.todo">ubuntu</maintainer>
+  <license>Proprietary</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

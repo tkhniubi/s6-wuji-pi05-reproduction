@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/lab_bottle.npz",
+  "bounds": [
+    [
+      -0.03,
+      -0.03,
+      -0.07
+    ],
+    [
+      0.03,
+      0.03,
+      0.07
+    ]
+  ],
+  "vertices": 674,
+  "faces": 1344,
+  "source": "ORIGINAL_PARAMETRIC_CAD",
+  "sha256": "7119bef3afb10521c95d86c4142343964a798af1616304c619ceed8862d8bddf"
+}

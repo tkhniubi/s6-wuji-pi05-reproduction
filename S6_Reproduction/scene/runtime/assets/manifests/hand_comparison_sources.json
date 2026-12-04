@@ -1,0 +1,14 @@
+{
+  "date": "2026-09-17",
+  "policy": "Local comparison only. No automatic publishing of upstream assets or derivative USDs.",
+  "sources": [
+    {"id":"wuji2","repository":"https://github.com/wuji-technology/wuji-description","commit":"4c1073d0a3ad1daaf6546d219db751d8448d3888","license":"MIT","source_class":"manufacturer; existing vendored USD"},
+    {"id":"sharpa","repository":"https://github.com/sharpa-robotics/sharpa-urdf-usd-xml","commit":"0d19cac602f46456b819e4b6a2c09a74982c9a3e","license":"Apache-2.0","source_class":"manufacturer"},
+    {"id":"revo2","repository":"https://github.com/BrainCoTech/revo2_description","commit":"92cc697c7fa691db59404ce52344f3969a5ef7a6","license":"Apache-2.0","source_class":"manufacturer"},
+    {"id":"revo3","repository":"https://github.com/BrainCoTech/brainco-description","commit":"f332a6f0dc944e26b82976b637074b03f7ee8a2c","license":"NOT PROVIDED; README says pending public release; do not redistribute","source_class":"manufacturer"},
+    {"id":"shadow","repository":"https://github.com/shadow-robot/sr_common","commit":"172c3d9c3715ee75eb10dfe4ee57e26a342b4529","license":"BSD-3-Clause","source_class":"manufacturer; hand_e E3M5 right"},
+    {"id":"allegro","repository":"https://github.com/simlabrobotics/allegro_hand_ros_v4","commit":"b19b18ea130c4fbe343f2c178eec6cb55186a4ac","license":"BSD-2-Clause","source_class":"manufacturer"},
+    {"id":"leap","repository":"https://github.com/leap-hand/LEAP_Hand_Sim","commit":"150bc3d4b61fd6619193ba5a8ef209f3609ced89","license":"MIT","source_class":"original research team"},
+    {"id":"inspire","repository":"https://github.com/renesas-rdk/inspire_rh56_hand_description","commit":"39bfca04a69912e6561628156d1c63e37698eb75","license":"README claims Apache-2.0; reference notice attributes Inspire STEP and dex-urdf changes; review before redistribution","source_class":"THIRD PARTY, not manufacturer URDF"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "upstream": "https://github.com/realsenseai/realsense-ros",
+  "revision": "9a11121700cb4780e273e34141f6402fe184321d",
+  "tag": "4.58.4",
+  "license": "Apache-2.0",
+  "files": {
+    "LICENSE": {
+      "sha256": "7092398b52290edddcb41c6e2297f4c6343eb315ea6c83edfdbeea2a73adfbdb",
+      "bytes": 10758
+    },
+    "realsense2_description/meshes/d455.stl": {
+      "sha256": "47e8321db7cb42291810c69329ab10b601108d651dfcac28bfc12469fa142fa6",
+      "bytes": 2558184
+    },
+    "realsense2_description/urdf/_d455.urdf.xacro": {
+      "sha256": "c921a2bed11f59dfb16d81dcc3358257eee5bd0c3a0f3a1081a4109a9f9b76e4",
+      "bytes": 9429
+    }
+  },
+  "runtime_transform": "STL millimeters, Rz(pi/2) Rx(pi/2), nominal RGB optical offset from xacro; see dual_teleop/cameras.py",
+  "D405_visual": "reuse existing assets/usd/generated/d405_visual.usd from pinned upstream; not modified"
+}

@@ -1,0 +1,20 @@
+{
+  "path": "assets/generated/dex_tasks/scissors_profiles/61eaf710ac70a2b8e46c/scissors_grip_r_15.npz",
+  "bounds": [
+    [
+      -0.07251851851851851,
+      0.013629629629629636,
+      -0.008203703703703703
+    ],
+    [
+      -0.06637909570818404,
+      0.016230833923178013,
+      -0.0007962962962962962
+    ]
+  ],
+  "vertices": 16,
+  "faces": 28,
+  "source": "ORIGINAL_WUJI_ACCESS_LOOP_V2",
+  "sha256": "b92a07f6ed84d513dd740055b8f3177451fcccd9a8baf05d8f83a82994ed6f53",
+  "convex": true
+}

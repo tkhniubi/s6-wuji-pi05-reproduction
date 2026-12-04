@@ -1,0 +1,14 @@
+[
+  {
+    "component": "s6_lerobot300",
+    "status": "PASS",
+    "entries": 1214,
+    "seconds": 3.6701370769999357
+  },
+  {
+    "component": "s6_pi05_40000",
+    "status": "PASS",
+    "entries": 26,
+    "seconds": 11.636176105000004
+  }
+]

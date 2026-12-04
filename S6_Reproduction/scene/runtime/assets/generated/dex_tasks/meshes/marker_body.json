@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/marker_body.npz",
+  "bounds": [
+    [
+      -0.07,
+      -0.013,
+      -0.013
+    ],
+    [
+      0.07,
+      0.013,
+      0.013
+    ]
+  ],
+  "vertices": 578,
+  "faces": 1152,
+  "source": "ORIGINAL_PARAMETRIC_CAD",
+  "sha256": "9344475748c1c3d159f6973df452171c30275de29f8d8bdfb3186214e2450568"
+}

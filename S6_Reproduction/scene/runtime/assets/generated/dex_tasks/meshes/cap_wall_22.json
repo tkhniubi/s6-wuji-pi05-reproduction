@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/cap_wall_22.npz",
+  "bounds": [
+    [
+      -0.0275,
+      0.012990381056766575,
+      -0.009500000000000008
+    ],
+    [
+      0.0275,
+      0.018352590699492292,
+      -0.0038822856765378232
+    ]
+  ],
+  "vertices": 8,
+  "faces": 12,
+  "source": "ORIGINAL_CONVEX_HOLLOW_CAP_SECTOR",
+  "sha256": "c1c5dde65b5bcb3f6b3d8a1ec12e5e6638ca7c477d01d690e1e624902659e752"
+}

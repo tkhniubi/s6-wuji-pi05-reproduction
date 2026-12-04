@@ -1,0 +1,20 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/scissors_grip_r_26_open.npz",
+  "bounds": [
+    [
+      -0.0589672519906552,
+      0.01664874018682234,
+      -0.008203703703703703
+    ],
+    [
+      -0.051596933257418584,
+      0.022864356202238943,
+      -0.0007962962962962962
+    ]
+  ],
+  "vertices": 16,
+  "faces": 28,
+  "source": "ORIGINAL_WUJI_ACCESS_LOOP_V2",
+  "sha256": "d3a7d443645cfdcc97fb85f0e6b3fc077a15c64ae4067d143b40a93449351c11",
+  "convex": true
+}

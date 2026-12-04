@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/marker_cap_visual.npz",
+  "bounds": [
+    [
+      -0.0275,
+      -0.019,
+      -0.019
+    ],
+    [
+      0.0325,
+      0.019,
+      0.019
+    ]
+  ],
+  "vertices": 386,
+  "faces": 768,
+  "source": "ORIGINAL_PARAMETRIC_CAD_VISUAL",
+  "sha256": "b359884441ce21132a8fae7c45bacfe931c1beedf1469a7f12e07d116ca58850"
+}

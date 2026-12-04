@@ -1,0 +1,20 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/tongs_10_shaft.npz",
+  "bounds": [
+    [
+      -0.041255190193653105,
+      -0.028976669535040855,
+      -0.0049977898597717285
+    ],
+    [
+      0.08353106677532196,
+      -0.004783984696506717,
+      0.0050612399354577065
+    ]
+  ],
+  "vertices": 46,
+  "faces": 88,
+  "source": "SPLIT_FROM_EXISTING_DEXJOCO_MESH",
+  "sha256": "ca7bf399c9a6453a32c0e77ef69bc6316bec48528410d891aaedfaf83b64ebaa",
+  "convex": true
+}

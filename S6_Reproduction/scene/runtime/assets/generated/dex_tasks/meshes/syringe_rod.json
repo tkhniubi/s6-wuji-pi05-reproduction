@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/syringe_rod.npz",
+  "bounds": [
+    [
+      -0.04899999871850014,
+      -0.011500000022351742,
+      -0.01149812527000904
+    ],
+    [
+      0.059475794434547424,
+      0.011500000022351742,
+      0.01149812527000904
+    ]
+  ],
+  "vertices": 5072,
+  "faces": 10140,
+  "source": "assets/source/dex_task_references/pomdar/sim/assets/syringe_rod.stl",
+  "sha256": "d002376073d4c5a166b55e3913afe9e68674fb7d91595a4dc0ec35d70d7ce2ae"
+}

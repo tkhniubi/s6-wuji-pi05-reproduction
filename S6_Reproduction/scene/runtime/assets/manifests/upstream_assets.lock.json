@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "assets": {
+    "wuji_hand2_beta2": {
+      "repository": "https://github.com/wuji-technology/wuji-description.git",
+      "commit": "4c1073d0a3ad1daaf6546d219db751d8448d3888",
+      "license": "MIT",
+      "variant": "hand2/hand2_beta2/body/usd/right_with_mount",
+      "entrypoint": "wujihand2_beta2.usd",
+      "attachment_variant": "hand2/hand2_beta2/attachment",
+      "attachment_sha256": {
+        "wuji-hand2-description-right-mount_beta2.pdf": "18cb18f7a07f9ec1468c3dca34f92bf5a2e55a798fac2061305a038f56802352",
+        "wuji-hand2-description-right-mount_beta2_step.STEP": "b337ce33d6f5fa61d7187e8b07560a90236001387e0bc61775b685b11dedc51f"
+      },
+      "runtime_directory_sha256": {
+        ".asset_hash": "bae9ec01853acbd37ffaca17ba001ec6dc12c1768365f0b905fb8f8dd0cda669",
+        "config.yaml": "87ec9ee4f2a2b9005cc2e45e5128505019555a2d8450e23182889d399a6bc0cf",
+        "configuration/wujihand2_beta2_base.usd": "9536e428c60cb26accc7c601385aaa4bcbb719504d4582c8d7c4a0f71dc75d1f",
+        "configuration/wujihand2_beta2_physics.usd": "55a32fc5fa3c30577fb3a2057084415b0a70d077f6da462565adfdf38f0e8159",
+        "configuration/wujihand2_beta2_robot.usd": "6baec8af4bcfc9e8b122ea5db299d8747c7b83a8ad83734262eeb8d6a8bba51c",
+        "configuration/wujihand2_beta2_sensor.usd": "fc86bb0469e9c3b9f61b2ba9f6786787981460681fa921f6703f9e539e8cb18b",
+        "textures/wuji_logo_official_hires.png": "367455d13ec66b223c6c2225f56cb306b8cc9f5bbe229e3d498c339df54e828f",
+        "wujihand2_beta2.usd": "d77125ac82069c2b6003e86b5c53d523da634d969df13d71a11a5713a1839734"
+      }
+    },
+    "realsense_d405": {
+      "source_page": "https://dev.realsenseai.com/docs/cad-files/",
+      "download_url": "https://dev.realsenseai.com/download/41950/",
+      "archive_sha256": "31d176bd773f0e25c76c0af2d68c0575fdb550bceb60ffe9da72f92f2a53ca73",
+      "archive_size_bytes": 15041868,
+      "member": "D405_Solid.SLDPRT",
+      "member_sha256": "745aaeaf2d2396726631c57a9cccb4a67f29d5b77f2e15bd47dde23117389d76",
+      "redistribution_status": "not_reviewed_store_local_only"
+    },
+    "realsense_ros_d405_visual": {
+      "repository": "https://github.com/realsenseai/realsense-ros.git",
+      "tag": "4.58.4",
+      "commit": "9a11121700cb4780e273e34141f6402fe184321d",
+      "license": "Apache-2.0",
+      "vendored_root": "assets/source/upstream/realsense-ros-d405",
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "files_sha256": {
+        "LICENSE": "7092398b52290edddcb41c6e2297f4c6343eb315ea6c83edfdbeea2a73adfbdb",
+        "NOTICE.md": "da7bc58b3a30decbf86926d6938cbd15e4252fd2b674a25223f84110b6af344a",
+        "realsense2_description/meshes/d405.stl": "a248f41149d12b28311829feecbe7a80cf1481fd05e0f5df2c4c7ecd556edd48",
+        "realsense2_description/urdf/_d405.urdf.xacro": "81118e87388c06e4cf1b3dc8b114096de21c1b235bd283dafad84d2bd97aebb1"
+      },
+      "visual": {
+        "mesh": "realsense2_description/meshes/d405.stl",
+        "format": "binary_stl",
+        "source_units": "millimeters",
+        "scale_to_meters": [
+          0.001,
+          0.001,
+          0.001
+        ],
+        "origin_xyz_m": [
+          0.0038,
+          -0.009,
+          0.0
+        ],
+        "origin_rpy_rad": [
+          1.5707963267948966,
+          0.0,
+          1.5707963267948966
+        ],
+        "expected_triangle_count": 3892,
+        "expected_source_bbox_min_mm": [
+          -21.09000015258789,
+          -21.0,
+          -23.0
+        ],
+        "expected_source_bbox_max_mm": [
+          21.0,
+          21.0,
+          0.0
+        ],
+        "output": "assets/usd/generated/d405_visual.usd",
+        "default_prim": "/D405Visual",
+        "role": "visual_only"
+      },
+      "dynamics_status": "not_authored_upstream_mass_and_inertia_are_marked_unreliable"
+    }
+  }
+}

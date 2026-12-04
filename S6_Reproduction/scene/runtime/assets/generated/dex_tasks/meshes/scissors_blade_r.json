@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/scissors_blade_r.npz",
+  "bounds": [
+    [
+      -0.029942108318209648,
+      -0.00977593008428812,
+      -0.003150000026077032
+    ],
+    [
+      0.08689272403717041,
+      0.014981457032263279,
+      -0.00014999997392273464
+    ]
+  ],
+  "vertices": 121,
+  "faces": 246,
+  "source": "assets/source/scissorbot_reference/assets/scissor/only_scissors/meshes/link_r.STL",
+  "sha256": "1f8940138dc157692c2f28529ac66b36164a2400639e0ef691ff0d31ac30a285"
+}

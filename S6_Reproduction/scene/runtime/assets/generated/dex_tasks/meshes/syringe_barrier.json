@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/syringe_barrier.npz",
+  "bounds": [
+    [
+      -4.004116316700945e-17,
+      -0.03150555491447449,
+      -0.011505553498864174
+    ],
+    [
+      0.029999999329447746,
+      0.03150555491447449,
+      0.03519999980926514
+    ]
+  ],
+  "vertices": 5533,
+  "faces": 11070,
+  "source": "assets/source/dex_task_references/pomdar/sim/assets/syringe_barrier.stl",
+  "sha256": "5c5a5c3b3acf2a8ef74b24821c8a6e25343b316c207adec136a305ef8e56f0f3"
+}

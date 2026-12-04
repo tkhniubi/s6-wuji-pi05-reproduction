@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/wuji-technology/wuji-description",
+  "commit": "4c1073d0a3ad1daaf6546d219db751d8448d3888",
+  "license": "MIT",
+  "variant": "hand2/hand2_beta2/body/usd/left_with_mount/",
+  "files": {
+    ".asset_hash": {
+      "sha256": "d9de3b1123457a30ac17f7af499602f7a13acb49897818b2a6df5d0f9e0bdcf5",
+      "bytes": 32
+    },
+    "config.yaml": {
+      "sha256": "2bc8ecd0a79c11e7e69f55ffea02a8ea3ea24d53c722bf0b4b8a400abd789ddd",
+      "bytes": 1384
+    },
+    "configuration/wujihand2_beta2_base.usd": {
+      "sha256": "1236a1c1615fb4f799ccc3b85752238ea30da760c3b140b064681ad1fef63edf",
+      "bytes": 8314739
+    },
+    "configuration/wujihand2_beta2_physics.usd": {
+      "sha256": "8538f804a262bfecf6b82ad32bace575e535c856de799de5e7b5211658689be2",
+      "bytes": 14326
+    },
+    "configuration/wujihand2_beta2_robot.usd": {
+      "sha256": "acc26b3a378a1fa1b1fdac04917dc407d0abc7da26d4d94c2c8e6d2c3f05937c",
+      "bytes": 2654
+    },
+    "configuration/wujihand2_beta2_sensor.usd": {
+      "sha256": "033665c8f282d7bfcc301e80ec02b333c4c4cb9d4f7239fb06fcf28ae5af2ffd",
+      "bytes": 666
+    },
+    "textures/wuji_logo_official_hires.png": {
+      "sha256": "367455d13ec66b223c6c2225f56cb306b8cc9f5bbe229e3d498c339df54e828f",
+      "bytes": 65976
+    },
+    "wujihand2_beta2.usd": {
+      "sha256": "7d13386f6f2ce28300bc4c210dd3b45c8045a4a91c79b4ad7235f895472cbc94",
+      "bytes": 1474
+    }
+  }
+}

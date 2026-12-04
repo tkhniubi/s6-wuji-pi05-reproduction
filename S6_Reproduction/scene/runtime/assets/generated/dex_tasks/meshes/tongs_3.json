@@ -1,0 +1,19 @@
+{
+  "path": "assets/generated/dex_tasks/meshes/tongs_3.npz",
+  "bounds": [
+    [
+      -0.09422946,
+      -0.01297881,
+      -0.004997789999999999
+    ],
+    [
+      0.08353107,
+      0.02700432,
+      0.00506124
+    ]
+  ],
+  "vertices": 562,
+  "faces": 502,
+  "source": "assets/source/dex_task_references/dexjoco/dexjoco/dexjoco/sim/envs/xmls/tongs/textured_objs/original-3/original-3.obj",
+  "sha256": "41d9a1470f4e011fa96759340797558adeae3dc2f8198c204d1ceb7890bde5ec"
+}
